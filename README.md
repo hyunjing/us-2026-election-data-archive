@@ -2,7 +2,11 @@
 
 Personal archive of unofficial results for the November 3, 2026 US general election, collected from state election offices' public results feeds. Layout of the CSV files follows https://github.com/pushbuild/us-2026-election-results (CC0). The `data/` files are converted by us from the official originals in `raw/`, not copied from that repository. Its CSV files are kept separately in `third_party_pushbuild/` for comparison only.
 
-Latest capture: 2026-11-28 16:09 UTC (2026-11-29 01:09 KST). The AZ, GA, CA and PA originals were byte-identical in every capture from 2026-11-26 22:03 UTC through this one, except CA (see below). Counting continues after election night and states certify later, so these figures are unofficial and can change.
+Latest capture: 2026-11-28 16:09 UTC (2026-11-29 01:09 KST). Counting continues after election night and states certify later, so these figures are unofficial and can change.
+
+What was checked, and what was not: `provenance/occurrence_ledger.json` lists 25 captures from 2026-11-26 22:03 UTC to 2026-11-27 22:02 UTC. In those 25 captures the AZ, GA and PA files and the PushBuild copies had one SHA-256 each. CA had two versions (it changed at the 2026-11-27 20:01 UTC capture). Two later captures, 2026-11-28 15:08 UTC and 16:09 UTC, are listed in `provenance/source_time_hash*.csv`; the AZ, GA and PA hashes in them are the same, and CA is a third version. Captures between 2026-11-27 22:02 UTC and 2026-11-28 15:08 UTC are not in this repository and were not checked here. Earlier captures before 2026-11-26 22:03 UTC are also not included.
+
+`provenance/sha256_to_repo_path.csv` maps each SHA-256 in the ledger to the file in this repository. The `object` and `extract` paths inside `occurrence_ledger.json` are paths in the original private archive, not links into this repository. Those object and extract files are not published here.
 
 ## Folders
 
@@ -11,7 +15,7 @@ Latest capture: 2026-11-28 16:09 UTC (2026-11-29 01:09 KST). The AZ, GA, CA and 
 | `data/` | CSV converted from the official originals: `az.csv`, `ga.csv` (state and county rows), `ca.csv` (statewide only, 8 offices) |
 | `raw/` | Original public-source files as collected. AZ and GA are gzip-compressed copies of the exact bytes (SHA-256 of the uncompressed file is in `provenance/`). CA files are a JSONL we assembled from 8 API responses, so they are not single HTTP bodies. PA is the state's supplemental board PDF. Tarrant County PDF is the county reconciliation report. |
 | `third_party_pushbuild/` | CSV files from the PushBuild repository (AZ, GA, MI, NV, PA), kept only for comparison. These are third-party data, not our collection. NV has candidate names only and no votes. |
-| `provenance/` | Source URLs, capture times, SHA-256 hashes, which capture used which file, and the hourly change log |
+| `provenance/` | Source URLs, capture times, SHA-256 hashes, which capture used which file (`occurrence_ledger.json`, with `sha256_to_repo_path.csv` to find the file in this repository), and the change log |
 
 ## Columns of `data/*.csv`
 
