@@ -1,0 +1,10 @@
+{
+  "source": "https://github.com/pushbuild/us-2026-election-results",
+  "archive_url": "https://codeload.github.com/pushbuild/us-2026-election-results/tar.gz/e942083adc31f8d2e07bf521ba8c970b9e11e668",
+  "commit": "e942083adc31f8d2e07bf521ba8c970b9e11e668",
+  "commit_time": "2026-11-04T17:18:17Z",
+  "dataset_label": "November 4, 2026, 12:11 PM ET",
+  "retrieved_utc": "2026-11-28T16:52:18.642233+00:00",
+  "classification": "third-party unofficial historical snapshot; not nationwide complete official results",
+  "prior_recovery_record": "2026-11-17 10:32 KST handoff recorded 40 CSV /129414 rows; this is a fresh recovery of same fixed commit, not that original ZIP"
+}
