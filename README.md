@@ -25,6 +25,15 @@ Latest capture: 2026-11-28 16:09 UTC (2026-11-29 01:09 KST). The AZ, GA, CA and 
 - `sourceUpdatedAt` for AZ and GA is the export file's own `createdAt`. `fetchedAt` is the capture time of the file used (UTC).
 - NV has no results in our collection: the PushBuild NV file lists candidate names only.
 
+## Collection method (수집 방법)
+
+1. Source: each state's public results feed, fetched over HTTPS. AZ and GA: the Enhanced Voting ENR JSON export (URLs in `data/*.csv` and `provenance/source_time_hash.csv`). CA: the Secretary of State's results API, one call per statewide office (8 offices, URLs in `provenance/ca_combined_source_urls.txt`). PA: the Department of State supplemental board PDF. Tarrant County TX: the county's reconciliation report PDF.
+2. Schedule: about once an hour, starting 2026-11-26 22:03 UTC. Some scheduled runs did not happen (see Limits), so there are gaps.
+3. Storage: each fetched file is saved as received and its SHA-256 and size are recorded with the capture time (`provenance/source_time_hash*.csv`). A file that did not change between captures is stored once; `provenance/occurrence_ledger.json` shows which capture used which file. CA is the exception: our script joins 8 API responses into one JSONL file, so that file is not a single HTTP body.
+4. Change detection: after each capture the vote counts were compared with the previous capture (`provenance/changes.csv`, `provenance/intervals.csv`). Only changes between the saved captures are visible.
+5. Conversion: a script turns the original files into `data/*.csv` using the rules above, with no values added.
+6. 수집 방법 요약: 각 주 선거관리기관의 공개 결과 파일을 약 1시간마다 내려받아 원본 그대로 저장하고 SHA-256과 수집 시각을 기록했습니다. 변환 CSV는 그 원본에서만 만들었고, 원본에 없는 값은 비워 두었습니다. PushBuild 파일은 비교용으로 따로 두었습니다.
+
 ## Limits
 
 - Collection is hourly with gaps. The scheduled 2026-11-25 09:21 KST and 2026-11-28 09:02 KST captures are missing, and changes between captures are not all guaranteed to be detected.
