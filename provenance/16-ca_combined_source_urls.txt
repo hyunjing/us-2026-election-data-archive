@@ -1,8 +1,0 @@
-https://api.sos.ca.gov/returns/governor
-https://api.sos.ca.gov/returns/lieutenant-governor
-https://api.sos.ca.gov/returns/secretary-of-state
-https://api.sos.ca.gov/returns/controller
-https://api.sos.ca.gov/returns/treasurer
-https://api.sos.ca.gov/returns/attorney-general
-https://api.sos.ca.gov/returns/insurance-commissioner
-https://api.sos.ca.gov/returns/superintendent-of-public-instruction
