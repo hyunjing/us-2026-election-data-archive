@@ -1,0 +1,124 @@
+[
+  {
+    "sha": "feb85f414762b05c7c77f6450336405ef030fbfa",
+    "node_id": "C_kwDOVi_BFNoAKGZlYjg1ZjQxNDc2MmIwNWM3Yzc3ZjY0NTAzMzY0MDVlZjAzMGZiZmE",
+    "commit": {
+      "author": {
+        "name": "Pushbuild",
+        "email": "hello@pushbuild.com",
+        "date": "2026-11-04T18:16:44Z"
+      },
+      "committer": {
+        "name": "Pushbuild",
+        "email": "hello@pushbuild.com",
+        "date": "2026-11-04T18:16:44Z"
+      },
+      "message": "README: API link",
+      "tree": {
+        "sha": "626251fa8fd3ba55018f6a71be24559d0efc3ca0",
+        "url": "https://api.github.com/repos/pushbuild/us-2026-election-results/git/trees/626251fa8fd3ba55018f6a71be24559d0efc3ca0"
+      },
+      "url": "https://api.github.com/repos/pushbuild/us-2026-election-results/git/commits/feb85f414762b05c7c77f6450336405ef030fbfa",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/pushbuild/us-2026-election-results/commits/feb85f414762b05c7c77f6450336405ef030fbfa",
+    "html_url": "https://github.com/pushbuild/us-2026-election-results/commit/feb85f414762b05c7c77f6450336405ef030fbfa",
+    "comments_url": "https://api.github.com/repos/pushbuild/us-2026-election-results/commits/feb85f414762b05c7c77f6450336405ef030fbfa/comments",
+    "author": null,
+    "committer": null,
+    "parents": [
+      {
+        "sha": "cdd285bc59f95a67308295c36f5d989360aa1e76",
+        "url": "https://api.github.com/repos/pushbuild/us-2026-election-results/commits/cdd285bc59f95a67308295c36f5d989360aa1e76",
+        "html_url": "https://github.com/pushbuild/us-2026-election-results/commit/cdd285bc59f95a67308295c36f5d989360aa1e76"
+      }
+    ]
+  },
+  {
+    "sha": "cdd285bc59f95a67308295c36f5d989360aa1e76",
+    "node_id": "C_kwDOVi_BFNoAKGNkZDI4NWJjNTlmOTVhNjczMDgyOTVjMzZmNWQ5ODkzNjBhYTFlNzY",
+    "commit": {
+      "author": {
+        "name": "Pushbuild",
+        "email": "hello@pushbuild.com",
+        "date": "2026-11-04T17:18:49Z"
+      },
+      "committer": {
+        "name": "Pushbuild",
+        "email": "hello@pushbuild.com",
+        "date": "2026-11-04T17:18:49Z"
+      },
+      "message": "CC0 1.0 license text",
+      "tree": {
+        "sha": "c3d30cc82b965bc3f8ba3842cb95fb214b10d1cf",
+        "url": "https://api.github.com/repos/pushbuild/us-2026-election-results/git/trees/c3d30cc82b965bc3f8ba3842cb95fb214b10d1cf"
+      },
+      "url": "https://api.github.com/repos/pushbuild/us-2026-election-results/git/commits/cdd285bc59f95a67308295c36f5d989360aa1e76",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/pushbuild/us-2026-election-results/commits/cdd285bc59f95a67308295c36f5d989360aa1e76",
+    "html_url": "https://github.com/pushbuild/us-2026-election-results/commit/cdd285bc59f95a67308295c36f5d989360aa1e76",
+    "comments_url": "https://api.github.com/repos/pushbuild/us-2026-election-results/commits/cdd285bc59f95a67308295c36f5d989360aa1e76/comments",
+    "author": null,
+    "committer": null,
+    "parents": [
+      {
+        "sha": "e942083adc31f8d2e07bf521ba8c970b9e11e668",
+        "url": "https://api.github.com/repos/pushbuild/us-2026-election-results/commits/e942083adc31f8d2e07bf521ba8c970b9e11e668",
+        "html_url": "https://github.com/pushbuild/us-2026-election-results/commit/e942083adc31f8d2e07bf521ba8c970b9e11e668"
+      }
+    ]
+  },
+  {
+    "sha": "e942083adc31f8d2e07bf521ba8c970b9e11e668",
+    "node_id": "C_kwDOVi_BFNoAKGU5NDIwODNhZGMzMWY4ZDJlMDdiZjUyMWJhOGM5NzBiOWUxMWU2Njg",
+    "commit": {
+      "author": {
+        "name": "Pushbuild",
+        "email": "hello@pushbuild.com",
+        "date": "2026-11-04T17:18:17Z"
+      },
+      "committer": {
+        "name": "Pushbuild",
+        "email": "hello@pushbuild.com",
+        "date": "2026-11-04T17:18:17Z"
+      },
+      "message": "Results as of November 4, 2026, 12:11 PM ET",
+      "tree": {
+        "sha": "6a1e6a957b02c341fcc16bf35ac9cde051d4b983",
+        "url": "https://api.github.com/repos/pushbuild/us-2026-election-results/git/trees/6a1e6a957b02c341fcc16bf35ac9cde051d4b983"
+      },
+      "url": "https://api.github.com/repos/pushbuild/us-2026-election-results/git/commits/e942083adc31f8d2e07bf521ba8c970b9e11e668",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/pushbuild/us-2026-election-results/commits/e942083adc31f8d2e07bf521ba8c970b9e11e668",
+    "html_url": "https://github.com/pushbuild/us-2026-election-results/commit/e942083adc31f8d2e07bf521ba8c970b9e11e668",
+    "comments_url": "https://api.github.com/repos/pushbuild/us-2026-election-results/commits/e942083adc31f8d2e07bf521ba8c970b9e11e668/comments",
+    "author": null,
+    "committer": null,
+    "parents": [
+
+    ]
+  }
+]
