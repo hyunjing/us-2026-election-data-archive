@@ -1,9 +1,0 @@
-20261128T150824Z,az_official,raw/20261128T150824Z_az_official.json,048229532dea01b85c7eb7368e633563794d9c10edb10d5c69714fca2645b480,72196127,https://app.enhancedvoting.com/cdn/results/Arizona/export-110326GeneralElection.json
-20261128T150824Z,ca_official,raw/20261128T150824Z_ca_official.jsonl,5910823c2ac45179b78eca1c8b3ee41c0d1f688966955521fa55af99ae103729,3112,https://api.sos.ca.gov/returns/<8 offices>
-20261128T150824Z,ga_official,raw/20261128T150824Z_ga_official.json,9633182c26773d1922407ca7dad3db960ab28011796ca7335aaa0403bb52d5b8,47465091,https://app.enhancedvoting.com/cdn/results/Georgia/export-11032026GeneralAndSpecialElection.json
-20261128T150824Z,pa_dashboard,raw/20261128T150824Z_pa_dashboard.pdf,f86c1b19703df2ab64bdbfc74f1bd68987e8c0ca2054e937c3a4162fe391c649,3448125,https://www.pa.gov/content/dam/copapwp-pagov/en/vote/elections/pados_enrsupplementalboard_2026general.pdf
-20261128T150824Z,pb_az,raw/20261128T150824Z_pb_az.csv,c3ce3a0507ef9c2f275a71c5f7de8f2731466864b6cb94ad243b94614b2dc256,544040,https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/data/az.csv
-20261128T150824Z,pb_ga,raw/20261128T150824Z_pb_ga.csv,8c346276cc7366554f7507537484d37b0f8788f65cd1ce160ce248608e76f61f,1719985,https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/data/ga.csv
-20261128T150824Z,pb_mi,raw/20261128T150824Z_pb_mi.csv,2b2bcf319a5cce46beea36a3f89fd7383f7bab960b6d1242db6343cb36e5e335,82586,https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/data/mi.csv
-20261128T150824Z,pb_nv,raw/20261128T150824Z_pb_nv.csv,543d3d9af485572aa22cf799195de51a22a0c9e511a0eff9a2ec36d340560ead,1053,https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/data/nv.csv
-20261128T150824Z,pb_pa,raw/20261128T150824Z_pb_pa.csv,9cda59b9fe00d7b1188a80db13dde080963f49b53b3fbe315baa9f7e7a612cfd,75604,https://raw.githubusercontent.com/pushbuild/us-2026-election-results/main/data/pa.csv
