@@ -1,6 +1,6 @@
 # US 2026 general election results: collected originals and converted CSV
 
-Personal archive of unofficial results for the November 3, 2026 US general election, collected from state election offices' public results feeds. Layout of the CSV files follows https://github.com/pushbuild/us-2026-election-results (CC0). The `data/` files are converted by us from the official originals in `raw/`, not copied from that repository. Its CSV files are kept separately in `third_party_pushbuild/` for comparison only.
+Personal archive of unofficial results for the November 3, 2026 US general election, collected from state election offices' public results feeds. Layout of the CSV files follows https://github.com/pushbuild/us-2026-election-results (CC0). The `data/` files are converted by us from the official originals in `raw/`, not copied from that repository. Its CSV files are kept separately in `third_party_pushbuild/` for comparison only. `third_party_pushbuild/historical_e942083a_20261104/` holds the full 40-state PushBuild snapshot at a fixed commit (see below).
 
 Latest capture: 2026-11-28 16:09 UTC (2026-11-29 01:09 KST). Counting continues after election night and states certify later, so these figures are unofficial and can change.
 
@@ -15,7 +15,19 @@ What was checked, and what was not: `provenance/occurrence_ledger.json` lists 25
 | `data/` | CSV converted from the official originals: `az.csv`, `ga.csv` (state and county rows), `ca.csv` (statewide only, 8 offices) |
 | `raw/` | Original public-source files as collected. AZ and GA are gzip-compressed copies of the exact bytes (SHA-256 of the uncompressed file is in `provenance/`). CA files are a JSONL we assembled from 8 API responses, so they are not single HTTP bodies. PA is the state's supplemental board PDF. Tarrant County PDF is the county reconciliation report. |
 | `third_party_pushbuild/` | CSV files from the PushBuild repository (AZ, GA, MI, NV, PA), kept only for comparison. These are third-party data, not our collection. NV has candidate names only and no votes. |
-| `provenance/` | Source URLs, capture times, SHA-256 hashes, which capture used which file (`occurrence_ledger.json`, with `sha256_to_repo_path.csv` to find the file in this repository), and the change log |
+| `third_party_pushbuild/historical_e942083a_20261104/` | PushBuild snapshot at commit e942083a (committed 2026-11-04 17:18 UTC): 40 state CSVs, 129,414 rows, with its README, LICENSE, per-file SHA-256 and row counts. Third-party, unofficial. Re-downloaded from that fixed commit on 2026-11-28 16:52 UTC; a 2026-11-17 recovery of the same commit was recorded earlier but that original ZIP was not available. Not a 2026-11-04 direct observation. Compared with PushBuild HEAD 6bc40209 (2026-11-14), 31 of the 40 files have different rows or vote values and 9 differ only in `fetchedAt`/`sourceUpdatedAt` (`provenance/pushbuild_historical_vs_head_6bc40209.csv`). The historical copy is kept as it was and is not the current data. See `HISTORICAL_SNAPSHOT_NOTE.md` there. |
+| `raw/historical/` | Earlier originals from our own collection, 2026-11-06 to 2026-11-26 (100 files: AZ and GA JSON gzip, CA combined JSONL, one PA PDF, one PushBuild commits API JSON). File names start with the collector's first-capture time (UTC). Files with identical bytes are stored once; later captures with the same bytes are listed in the `note` column of `provenance/historical_raw_index.csv`. |
+| `raw/historical_user_provided/` | Michigan county results TXT handed over by the repository owner, with `MI_NOTE.md`. Kept as a historical copy; a later official version exists and is not stored here. See the note for what is and is not verified. |
+| `provenance/` | `historical_raw_index.csv` (one row per file in `raw/historical/`: source URL, capture time, original SHA-256 and size), `pushbuild_historical_vs_head_6bc40209.csv`, source URLs, capture times, SHA-256 hashes, which capture used which file (`occurrence_ledger.json`, with `sha256_to_repo_path.csv` to find the file in this repository), and the change log |
+
+## Coverage of the historical originals
+
+- `raw/historical/` covers captures dated 2026-11-06 to 2026-11-26 (UTC, per the collector). Days with files: 11-06, 11-09 to 11-26. It is not hourly and has gaps; 11-07 and 11-08 have no originals here.
+- The 2026-11-10 23:16 UTC capture has no original SHA ledger, so its files are listed with that limit and are not treated as verified against one.
+- Some collected material was extract-only (no original file) and is not in this repository.
+- Time ranges between 2026-11-26 22:03 UTC and the first ledgered capture, and any captures not matched to a file, are not covered. This archive is not a complete record of all captures.
+- Internal working files (extraction/time-series/delta files, logs, manifests, recovery inventories) are not published.
+- A 2026-11-17 recovery and a 2026-11-28 re-download are recorded as such and are not 2026-11-04 observations.
 
 ## Columns of `data/*.csv`
 
@@ -42,5 +54,5 @@ What was checked, and what was not: `provenance/occurrence_ledger.json` lists 25
 
 - Collection is hourly with gaps. The scheduled 2026-11-25 09:21 KST and 2026-11-28 09:02 KST captures are missing, and changes between captures are not all guaranteed to be detected.
 - CA changed between captures. `raw/ca_official_combined_*.jsonl` has 3 distinct versions, the hash prefix is in the file name; times are in `provenance/source_time_hash*.csv`.
-- This is not complete coverage: AZ, GA, CA, PA (document only) and Tarrant County TX. Other states are not included.
+- `SHA256SUMS.txt` covers every file except itself and this README. This is not complete coverage of our own collection: AZ, GA, CA, PA (document only) and Tarrant County TX. The 40-state historical PushBuild snapshot is third-party data, not our collection.
 - Unofficial data. For official numbers use each state's results site.
