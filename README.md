@@ -20,6 +20,9 @@ What was checked, and what was not: `provenance/occurrence_ledger.json` lists 25
 | `derived_extracts/` | Text extractions derived from originals, kept apart from `raw/` and not a source of record: tar.gz bundles per source, plus `derived_extracts_manifest.csv` (3,623 unique extract files; capture time, extract SHA-256, linked raw SHA-256 when a ledger gave one, which extracts a delivery ledger ties to a raw object and which came as series files with no raw link; all are included as delivered, none re-parsed by us, and other times with identical content). See its README. |
 | `raw/historical_user_provided/` | Michigan county results TXT handed over by the repository owner, with `MI_NOTE.md`. Kept as a historical copy; a later official version exists and is not stored here. See the note for what is and is not verified. |
 | `provenance/` | `delivered_observation_ledger.csv` (3,443 capture observations from 2026-11-08 to 2026-11-28 with the original SHA-256 seen at each time and the file in this repository that holds those bytes), `historical_raw_index.csv` (one row per file in `raw/historical/`: source URL, capture time, original SHA-256 and size), `pushbuild_historical_vs_head_6bc40209.csv`, source URLs, capture times, SHA-256 hashes, which capture used which file (`occurrence_ledger.json`, with `sha256_to_repo_path.csv` to find the file in this repository), and the change log |
+| `raw/historical_recovered/` | Source documents recovered on 2026-11-29 from preserved attachments, kept separate from the derived files. `tarrant_tx_2026/`: two historical Tarrant County reconciliation PDFs (a preliminary unofficial totals report signed 2026-11-04, and a placeholder posted before the final report; the placeholder has no result totals and neither is the current final reconciliation). `ca_individual_responses/`: 8 individual CA API responses, not one combined hourly original. `supporting_official/`: Fort Bend (preliminary), Pima (hand audit) and GA Report 25-09 (an August 2026 voter-list examination, not November vote totals). `user_provided/`: Michigan county turnout aggregate handed over by the repository owner, a historical copy and not a current verified state total. Recovery time is not the original collection time. |
+| `derived_extracts/historical_recovered/` | Derived tables recovered on 2026-11-29 (`data/`, `henry_20261113/`, `series/`). They overlap earlier observations and must not be counted again as new events. Not a source of record. |
+| `provenance/historical_recovered_20261129/` | README, `file_manifest.json` (file, size, SHA-256, original URL, kind and capture time for the 52 files above; internal attachment links were removed) and `link_restoration_20261129.csv` (links from earlier extracts to the original files' SHA-256; `bytes_in_repo` says whether the bytes are in this repository). |
 
 ## Coverage of the historical originals
 
@@ -31,6 +34,10 @@ What was checked, and what was not: `provenance/occurrence_ledger.json` lists 25
 - Time ranges between 2026-11-26 22:03 UTC and the first ledgered capture, and any captures not matched to a file, are not covered. This archive is not a complete record of all captures.
 - Internal working files (logs, delivery manifests, recovery inventories, ID audits) are not published. Time-series and delta files are not published as such; their public extract content is in `derived_extracts/`.
 - A 2026-11-17 recovery and a 2026-11-28 re-download are recorded as such and are not 2026-11-04 observations.
+
+## Added on 2026-11-29 (historical recovery)
+
+59 files were added under the `historical_recovered` folders listed above and in `SHA256SUMS.txt`. Nothing existing was changed. These additions do not claim to recover originals that the coverage notes above list as not found, and they do not explain the historical vote-count decreases. A link in `link_restoration_20261129.csv` to an original SHA-256 whose `bytes_in_repo` is `no` records which original was seen; it does not mean the original was recovered. Tarrant: the final reconciliation PDF is `raw/tarrant_final_20261128T150841Z.pdf`; the two files in `raw/historical_recovered/tarrant_tx_2026/` are earlier documents with their own status.
 
 ## Columns of `data/*.csv`
 
@@ -57,5 +64,5 @@ What was checked, and what was not: `provenance/occurrence_ledger.json` lists 25
 
 - Collection is hourly with gaps. The scheduled 2026-11-25 09:21 KST and 2026-11-28 09:02 KST captures are missing, and changes between captures are not all guaranteed to be detected.
 - CA changed between captures. `raw/ca_official_combined_*.jsonl` has 3 distinct versions, the hash prefix is in the file name; times are in `provenance/source_time_hash*.csv`.
-- `SHA256SUMS.txt` covers every file except itself and this README. This is not complete coverage of our own collection: AZ, GA, CA, PA (document only) and Tarrant County TX. The 40-state historical PushBuild snapshot is third-party data, not our collection.
+- `SHA256SUMS.txt` covers every file except itself and this README (264 files). This is not complete coverage of our own collection: AZ, GA, CA, PA (document only) and Tarrant County TX. The 40-state historical PushBuild snapshot is third-party data, not our collection.
 - Unofficial data. For official numbers use each state's results site.
