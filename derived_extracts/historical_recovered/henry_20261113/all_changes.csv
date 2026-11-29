@@ -1,0 +1,60 @@
+direction,key,previous,current,delta
+increases,Henry County|Attorney General|Brian Strickland (Rep),28893,28898,5
+increases,Henry County|Attorney General|Tanya Miller (Dem),80776,80806,30
+increases,Henry County|Commissioner of Agriculture|Katherine E. Juhan-Arnold (Dem),79587,79616,29
+increases,Henry County|Commissioner of Agriculture|Tyler Harper (I) (Rep),29772,29777,5
+increases,Henry County|Commissioner of Insurance|John King (I) (Rep),28996,29002,6
+increases,Henry County|Commissioner of Insurance|Keisha Sean Waites (Dem),80289,80317,28
+increases,Henry County|Commissioner of Labor|Bárbara Rivera Holmes (I) (Rep),29116,29121,5
+increases,Henry County|Commissioner of Labor|Nikki Porcher (Dem),80063,80092,29
+increases,Henry County|FLOST|No,41793,41802,9
+increases,Henry County|FLOST|Yes,65830,65848,18
+increases,Henry County|Governor|Keisha Lance Bottoms (Dem),80272,80304,32
+increases,Henry County|Governor|Rick Jackson (Rep),29426,29431,5
+increases,Henry County|Lieutenant Governor|Greg Dolezal (Rep),28265,28269,4
+increases,Henry County|Lieutenant Governor|Josh McLaurin (Dem),80942,80974,32
+increases,Henry County|PSC - District 3|Fitz Johnson (Rep),28015,28020,5
+increases,Henry County|PSC - District 3|Peter Hubbard (I) (Dem),80866,80896,30
+increases,Henry County|PSC - District 5|Josh Tolbert (Rep),28487,28490,3
+increases,Henry County|PSC - District 5|Shelia Edwards (Dem),80675,80706,31
+increases,Henry County|Proposed Constitutional Amendment 1|No,57211,57213,2
+increases,Henry County|Proposed Constitutional Amendment 1|Yes,49189,49215,26
+increases,Henry County|Proposed Constitutional Amendment 2|No,38059,38070,11
+increases,Henry County|Proposed Constitutional Amendment 2|Yes,68401,68417,16
+increases,Henry County|Proposed Constitutional Amendment 3|No,26791,26808,17
+increases,Henry County|Proposed Constitutional Amendment 3|Yes,79809,79820,11
+increases,Henry County|Secretary of State|Penny Brown Reynolds (Dem),81111,81143,32
+increases,Henry County|Secretary of State|Tim Fleming (Rep),28294,28297,3
+increases,Henry County|Soil & Water Conservation Supervisor|George Patterson (I),79127,79147,20
+increases,Henry County|Soil & Water Conservation Supervisor|Kyrishia R. Johnson (I),88900,88923,23
+increases,Henry County|State House of Representatives - District 115|Darius L. Francis (Rep),3135,3137,2
+increases,Henry County|State House of Representatives - District 115|Regina Lewis-Ward (I) (Dem),11522,11525,3
+increases,Henry County|State House of Representatives - District 116|El-Mahdi Holly (I) (Dem),12052,12054,2
+increases,Henry County|State House of Representatives - District 117|Kim Thomas Smith (Dem),22818,22822,4
+increases,Henry County|State House of Representatives - District 78|Demetrius Douglas (I) (Dem),17096,17101,5
+increases,Henry County|State House of Representatives - District 81|Noelle Kahaian (I) (Rep),12689,12693,4
+increases,Henry County|State School Superintendent|Lydia Powell (Dem),80218,80247,29
+increases,Henry County|State School Superintendent|Richard Woods (I)(Rep),29141,29147,6
+increases,Henry County|State Senate - District 10|Furquan Stafford (Rep),4675,4680,5
+increases,Henry County|State Senate - District 10|Larry Johnson (Dem),17871,17880,9
+increases,Henry County|State Senate - District 17|Gail Davenport (I) (Dem),44861,44864,3
+increases,Henry County|State Senate - District 25|Rick A. Williams (I) (Rep),11846,11853,7
+increases,"Henry County|State Senate - District 42|Eric W. Lee, Sr. (Dem)",11928,11929,1
+increases,Henry County|TSPLOST|No,55180,55190,10
+increases,Henry County|TSPLOST|Yes,51659,51675,16
+increases,Henry County|US House of Representatives - District 10|Houston Gaines (Rep),16579,16581,2
+increases,"Henry County|US House of Representatives - District 10|Pamela ""Pam"" Delancy (Dem)",36262,36277,15
+increases,Henry County|US House of Representatives - District 13|Jasmine Clark (Dem),37719,37742,23
+increases,Henry County|US House of Representatives - District 13|Jonathan Chavez (Rep),8485,8494,9
+increases,Henry County|US House of Representatives - District 3|Maura Keller (Dem),7346,7348,2
+increases,Henry County|US Senate|Jon Ossoff (I) (Dem),83476,83523,47
+increases,Henry County|US Senate|Mike Collins (Rep),26102,26108,6
+decreases,"Henry County|County Commission - District 3|Derrell ""Dee"" Anglyn, III (I) (Rep)",9921,9919,-2
+decreases,Henry County|County Commission - District 4|Michael Price (I) (Dem),17926,17924,-2
+decreases,Henry County|Hampton Homestead Exemption (Special)|Yes,2902,2899,-3
+decreases,Henry County|McDonough Alcohol Package Sales|No,3643,3638,-5
+decreases,Henry County|McDonough Alcohol Package Sales|Yes,7936,7934,-2
+decreases,"Henry County|State House of Representatives - District 74|Robert Flournoy, Jr. (I) (Dem)",6206,6205,-1
+decreases,Henry County|State House of Representatives - District 81|Mishael White (Dem),14773,14771,-2
+decreases,Henry County|State Senate - District 42|Bret A. Dunn (Rep),6709,6708,-1
+decreases,Henry County|US House of Representatives - District 3|Brian Jack (I) (Rep),2988,2983,-5

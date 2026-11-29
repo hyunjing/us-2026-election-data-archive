@@ -1,0 +1,459 @@
+[
+  {
+    "race": "County Commission - District 3",
+    "option": "Derrell \"Dee\" Anglyn, III (I) (Rep)",
+    "id": [
+      "075",
+      "27",
+      "48"
+    ],
+    "before": 9921,
+    "after": 9919,
+    "changed_groups": {
+      "Absentee by Mail": [
+        220,
+        216,
+        -4
+      ],
+      "Provisional": [
+        0,
+        2,
+        2
+      ]
+    },
+    "changed_precincts": [
+      {
+        "id": "35",
+        "name": "McDonough",
+        "before": 405,
+        "after": 406
+      },
+      {
+        "id": "58",
+        "name": "Mt Bethel",
+        "before": 1183,
+        "after": 1184
+      },
+      {
+        "id": "60",
+        "name": "Lake Haven",
+        "before": 558,
+        "after": 559
+      },
+      {
+        "id": "61",
+        "name": "McDonough Central",
+        "before": 796,
+        "after": 791
+      }
+    ],
+    "other_options": [
+      {
+        "name": "Keisha Buchanan (Dem)",
+        "before": 14789,
+        "after": 14789
+      }
+    ],
+    "contest_selection_total": [
+      24710,
+      24708
+    ]
+  },
+  {
+    "race": "County Commission - District 4",
+    "option": "Michael Price (I) (Dem)",
+    "id": [
+      "075",
+      "28",
+      "50"
+    ],
+    "before": 17926,
+    "after": 17924,
+    "changed_groups": {
+      "Absentee by Mail": [
+        449,
+        445,
+        -4
+      ],
+      "Provisional": [
+        0,
+        2,
+        2
+      ]
+    },
+    "changed_precincts": [
+      {
+        "id": "28",
+        "name": "Westside",
+        "before": 1190,
+        "after": 1191
+      },
+      {
+        "id": "53",
+        "name": "Flippen",
+        "before": 2725,
+        "after": 2727
+      },
+      {
+        "id": "60",
+        "name": "Lake Haven",
+        "before": 794,
+        "after": 789
+      }
+    ],
+    "other_options": [],
+    "contest_selection_total": [
+      17926,
+      17924
+    ]
+  },
+  {
+    "race": "Hampton Homestead Exemption (Special)",
+    "option": "Yes",
+    "id": [
+      "075",
+      "35",
+      "58"
+    ],
+    "before": 2902,
+    "after": 2899,
+    "changed_groups": {
+      "Absentee by Mail": [
+        65,
+        62,
+        -3
+      ]
+    },
+    "changed_precincts": [
+      {
+        "id": "30",
+        "name": "South Hampton",
+        "before": 1647,
+        "after": 1644
+      }
+    ],
+    "other_options": [
+      {
+        "name": "No",
+        "before": 554,
+        "after": 554
+      }
+    ],
+    "contest_selection_total": [
+      3456,
+      3453
+    ]
+  },
+  {
+    "race": "McDonough Alcohol Package Sales",
+    "option": "No",
+    "id": [
+      "075",
+      "34",
+      "57"
+    ],
+    "before": 3643,
+    "after": 3638,
+    "changed_groups": {
+      "Absentee by Mail": [
+        132,
+        125,
+        -7
+      ],
+      "Provisional": [
+        0,
+        2,
+        2
+      ]
+    },
+    "changed_precincts": [
+      {
+        "id": "35",
+        "name": "McDonough",
+        "before": 624,
+        "after": 626
+      },
+      {
+        "id": "61",
+        "name": "McDonough Central",
+        "before": 867,
+        "after": 860
+      }
+    ],
+    "other_options": [
+      {
+        "name": "Yes",
+        "before": 7936,
+        "after": 7934
+      }
+    ],
+    "contest_selection_total": [
+      11579,
+      11572
+    ]
+  },
+  {
+    "race": "McDonough Alcohol Package Sales",
+    "option": "Yes",
+    "id": [
+      "075",
+      "34",
+      "56"
+    ],
+    "before": 7936,
+    "after": 7934,
+    "changed_groups": {
+      "Absentee by Mail": [
+        193,
+        188,
+        -5
+      ],
+      "Provisional": [
+        0,
+        3,
+        3
+      ]
+    },
+    "changed_precincts": [
+      {
+        "id": "29",
+        "name": "Lowes",
+        "before": 1003,
+        "after": 1004
+      },
+      {
+        "id": "35",
+        "name": "McDonough",
+        "before": 1277,
+        "after": 1278
+      },
+      {
+        "id": "61",
+        "name": "McDonough Central",
+        "before": 1533,
+        "after": 1529
+      }
+    ],
+    "other_options": [
+      {
+        "name": "No",
+        "before": 3643,
+        "after": 3638
+      }
+    ],
+    "contest_selection_total": [
+      11579,
+      11572
+    ]
+  },
+  {
+    "race": "State House of Representatives - District 74",
+    "option": "Robert Flournoy, Jr. (I) (Dem)",
+    "id": [
+      "075",
+      "SH74",
+      "39"
+    ],
+    "before": 6206,
+    "after": 6205,
+    "changed_groups": {
+      "Absentee by Mail": [
+        137,
+        135,
+        -2
+      ],
+      "Provisional": [
+        0,
+        1,
+        1
+      ]
+    },
+    "changed_precincts": [
+      {
+        "id": "30",
+        "name": "South Hampton",
+        "before": 2678,
+        "after": 2676
+      },
+      {
+        "id": "31",
+        "name": "North Hampton",
+        "before": 3528,
+        "after": 3529
+      }
+    ],
+    "other_options": [],
+    "contest_selection_total": [
+      6206,
+      6205
+    ]
+  },
+  {
+    "race": "State House of Representatives - District 81",
+    "option": "Mishael White (Dem)",
+    "id": [
+      "075",
+      "SH81",
+      "42"
+    ],
+    "before": 14773,
+    "after": 14771,
+    "changed_groups": {
+      "Absentee by Mail": [
+        420,
+        416,
+        -4
+      ],
+      "Provisional": [
+        0,
+        2,
+        2
+      ]
+    },
+    "changed_precincts": [
+      {
+        "id": "26",
+        "name": "Tussahaw",
+        "before": 561,
+        "after": 562
+      },
+      {
+        "id": "48",
+        "name": "Unity Grove",
+        "before": 1463,
+        "after": 1464
+      },
+      {
+        "id": "55",
+        "name": "Kelleytown",
+        "before": 1265,
+        "after": 1266
+      },
+      {
+        "id": "58",
+        "name": "Mt Bethel",
+        "before": 1041,
+        "after": 1039
+      },
+      {
+        "id": "60",
+        "name": "Lake Haven",
+        "before": 1633,
+        "after": 1630
+      }
+    ],
+    "other_options": [
+      {
+        "name": "Noelle Kahaian (I) (Rep)",
+        "before": 12689,
+        "after": 12693
+      }
+    ],
+    "contest_selection_total": [
+      27462,
+      27464
+    ]
+  },
+  {
+    "race": "State Senate - District 42",
+    "option": "Bret A. Dunn (Rep)",
+    "id": [
+      "075",
+      "SS42",
+      "33"
+    ],
+    "before": 6709,
+    "after": 6708,
+    "changed_groups": {
+      "Absentee by Mail": [
+        145,
+        143,
+        -2
+      ],
+      "Provisional": [
+        0,
+        1,
+        1
+      ]
+    },
+    "changed_precincts": [
+      {
+        "id": "35",
+        "name": "McDonough",
+        "before": 359,
+        "after": 360
+      },
+      {
+        "id": "60",
+        "name": "Lake Haven",
+        "before": 401,
+        "after": 402
+      },
+      {
+        "id": "61",
+        "name": "McDonough Central",
+        "before": 703,
+        "after": 700
+      }
+    ],
+    "other_options": [
+      {
+        "name": "Eric W. Lee, Sr. (Dem)",
+        "before": 11928,
+        "after": 11929
+      }
+    ],
+    "contest_selection_total": [
+      18637,
+      18637
+    ]
+  },
+  {
+    "race": "US House of Representatives - District 3",
+    "option": "Brian Jack (I) (Rep)",
+    "id": [
+      "075",
+      "USH3",
+      "23"
+    ],
+    "before": 2988,
+    "after": 2983,
+    "changed_groups": {
+      "Absentee by Mail": [
+        57,
+        51,
+        -6
+      ],
+      "Provisional": [
+        0,
+        1,
+        1
+      ]
+    },
+    "changed_precincts": [
+      {
+        "id": "30",
+        "name": "South Hampton",
+        "before": 1061,
+        "after": 1055
+      },
+      {
+        "id": "51",
+        "name": "Oakland",
+        "before": 903,
+        "after": 904
+      }
+    ],
+    "other_options": [
+      {
+        "name": "Maura Keller (Dem)",
+        "before": 7346,
+        "after": 7348
+      }
+    ],
+    "contest_selection_total": [
+      10334,
+      10331
+    ]
+  }
+]

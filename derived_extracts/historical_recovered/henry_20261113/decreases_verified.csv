@@ -1,0 +1,10 @@
+contest,option,previous,current,delta,county_id,contest_id,option_id,changed_groups_before_after_delta,contest_selection_sum_before,contest_selection_sum_after
+County Commission - District 3,"Derrell ""Dee"" Anglyn, III (I) (Rep)",9921,9919,-2,075,27,48,"{""Absentee by Mail"": [220, 216, -4], ""Provisional"": [0, 2, 2]}",24710,24708
+County Commission - District 4,Michael Price (I) (Dem),17926,17924,-2,075,28,50,"{""Absentee by Mail"": [449, 445, -4], ""Provisional"": [0, 2, 2]}",17926,17924
+Hampton Homestead Exemption (Special),Yes,2902,2899,-3,075,35,58,"{""Absentee by Mail"": [65, 62, -3]}",3456,3453
+McDonough Alcohol Package Sales,No,3643,3638,-5,075,34,57,"{""Absentee by Mail"": [132, 125, -7], ""Provisional"": [0, 2, 2]}",11579,11572
+McDonough Alcohol Package Sales,Yes,7936,7934,-2,075,34,56,"{""Absentee by Mail"": [193, 188, -5], ""Provisional"": [0, 3, 3]}",11579,11572
+State House of Representatives - District 74,"Robert Flournoy, Jr. (I) (Dem)",6206,6205,-1,075,SH74,39,"{""Absentee by Mail"": [137, 135, -2], ""Provisional"": [0, 1, 1]}",6206,6205
+State House of Representatives - District 81,Mishael White (Dem),14773,14771,-2,075,SH81,42,"{""Absentee by Mail"": [420, 416, -4], ""Provisional"": [0, 2, 2]}",27462,27464
+State Senate - District 42,Bret A. Dunn (Rep),6709,6708,-1,075,SS42,33,"{""Absentee by Mail"": [145, 143, -2], ""Provisional"": [0, 1, 1]}",18637,18637
+US House of Representatives - District 3,Brian Jack (I) (Rep),2988,2983,-5,075,USH3,23,"{""Absentee by Mail"": [57, 51, -6], ""Provisional"": [0, 1, 1]}",10334,10331
