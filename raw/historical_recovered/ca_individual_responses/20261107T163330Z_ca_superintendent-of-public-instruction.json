@@ -1,0 +1,21 @@
+{
+  "raceTitle": "Superintendent of Public Instruction - Statewide Results",
+  "Reporting": "100% (23,860 of 23,860) precincts reporting",
+  "ReportingTime": "November 6, 2026, 11:00 p.m.",
+  "candidates": [
+    {
+      "Name": "Richard Barrera",
+      "Party": "Non",
+      "Votes": "4,950,311",
+      "Percent": "58.6",
+      "incumbent": false
+    },
+    {
+      "Name": "Sonja Shaw",
+      "Party": "Non",
+      "Votes": "3,502,729",
+      "Percent": "41.4",
+      "incumbent": false
+    }
+  ]
+}

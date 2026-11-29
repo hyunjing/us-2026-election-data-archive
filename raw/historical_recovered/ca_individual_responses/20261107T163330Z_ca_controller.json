@@ -1,0 +1,21 @@
+{
+  "raceTitle": "Controller - Statewide Results",
+  "Reporting": "100% (23,860 of 23,860) precincts reporting",
+  "ReportingTime": "November 6, 2026, 11:00 p.m.",
+  "candidates": [
+    {
+      "Name": "Malia M. Cohen",
+      "Party": "Dem",
+      "Votes": "6,344,496",
+      "Percent": "65.1",
+      "incumbent": true
+    },
+    {
+      "Name": "Herb W Morgan",
+      "Party": "Rep",
+      "Votes": "3,398,104",
+      "Percent": "34.9",
+      "incumbent": false
+    }
+  ]
+}
