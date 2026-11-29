@@ -1,0 +1,17 @@
+#retrieved_utc=20261111T061129Z source=ca_sos_api unofficial
+Governor|Xavier Becerra (Dem)	7845657
+Governor|Steve Hilton (Rep)	4100514
+Lieutenant Governor|Fiona Ma (Dem)	7726002
+Lieutenant Governor|Gloria Romero (Rep)	4054882
+Secretary of State|Shirley N. Weber (Dem)	7832703
+Secretary of State|Donald P. (Don) Wagner (Rep)	3933108
+Controller|Malia M. Cohen (Dem)	7675389
+Controller|Herb W Morgan (Rep)	4029271
+Treasurer|Eleni Kounalakis (Dem)	7691565
+Treasurer|Jennifer Hawks (Rep)	4008125
+Attorney General|Rob Bonta (Dem)	7703439
+Attorney General|Michael E. Gates (Rep)	4052112
+Insurance Commissioner|Ben Allen (Dem)	4712849
+Insurance Commissioner|Jane Kim (Dem)	5532803
+Superintendent of Public Instruction|Richard Barrera (Non)	5973920
+Superintendent of Public Instruction|Sonja Shaw (Non)	4144412

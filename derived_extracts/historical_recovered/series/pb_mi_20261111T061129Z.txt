@@ -1,0 +1,387 @@
+#retrieved_utc=20261111T061129Z source=max_sourceUpdatedAt: max_fetchedAt:2026-11-07T04:32:59+00:00 thirdparty=pushbuild
+MI|county|Ottawa|Allegan County - Conservation District Millage Renewal Proposal|No	1097
+MI|county|Ottawa|Allegan County - Conservation District Millage Renewal Proposal|Yes	2274
+MI|county|Ottawa|Allendale Public Schools - Bond Proposal 2|No	5105
+MI|county|Ottawa|Allendale Public Schools - Bond Proposal 2|Yes	4084
+MI|county|Ottawa|Allendale Public Schools - School Safety, Facilities, Equipment and Site Improvements Bond Proposal 1|No	4187
+MI|county|Ottawa|Allendale Public Schools - School Safety, Facilities, Equipment and Site Improvements Bond Proposal 1|Yes	5016
+MI|county|Ottawa|Attorney General|Doug Dern	318
+MI|county|Ottawa|Attorney General|Doug Lloyd	90395
+MI|county|Ottawa|Attorney General|Eli Savit	63725
+MI|county|Ottawa|Attorney General|Jason Dye	2065
+MI|county|Ottawa|Attorney General|Jeff Polonowski	671
+MI|county|Ottawa|Attorney General|John Perry Ludtke Jr.	688
+MI|county|Ottawa|Board Member Allendale Public Schools|David Rhodea	3079
+MI|county|Ottawa|Board Member Allendale Public Schools|Dirk D. Kraai	3111
+MI|county|Ottawa|Board Member Allendale Public Schools|Kevin Holstege	3745
+MI|county|Ottawa|Board Member Allendale Public Schools|Matthew Engel	2403
+MI|county|Ottawa|Board Member Allendale Public Schools|Paul DeLeeuw	1924
+MI|county|Ottawa|Board Member Allendale Public Schools|Scott MacDonald	2193
+MI|county|Ottawa|Board Member Allendale Public Schools|Troy Lampen	3009
+MI|county|Ottawa|Board Member Coopersville Area Public Schools|Geoff Twietmeyer	2490
+MI|county|Ottawa|Board Member Coopersville Area Public Schools|Jill Buth	3591
+MI|county|Ottawa|Board Member Coopersville Area Public Schools|Lloyd Hemstreet	2665
+MI|county|Ottawa|Board Member Coopersville Area Public Schools|Ryan Post	3436
+MI|county|Ottawa|Board Member Fruitport Community Schools|Dave Hazekamp	1127
+MI|county|Ottawa|Board Member Fruitport Community Schools|J.B. Meeuwenberg	889
+MI|county|Ottawa|Board Member Fruitport Community Schools|Steve Kelly	990
+MI|county|Ottawa|Board Member Grand Haven Area Public Schools 6 Year Term|Abby Reenders Emmerich	9258
+MI|county|Ottawa|Board Member Grand Haven Area Public Schools 6 Year Term|Elaine D. Ebel	6145
+MI|county|Ottawa|Board Member Grand Haven Area Public Schools 6 Year Term|Heather Herrygers	8929
+MI|county|Ottawa|Board Member Grand Haven Area Public Schools 6 Year Term|Marc Eickholt	8250
+MI|county|Ottawa|Board Member Grand Haven Area Public Schools 6 Year Term|Michael D. Secrest	3568
+MI|county|Ottawa|Board Member Grand Haven Area Public Schools 6 Year Term|Steve Daitch	5452
+MI|county|Ottawa|Board Member Grand Haven Area Public Schools 6 Year Term|Zach Winterhalter	3378
+MI|county|Ottawa|Board Member Grand Haven Area Public Schools Partial Term Ending 12/31/2028|Brook Bisonet	11221
+MI|county|Ottawa|Board Member Grand Haven Area Public Schools Partial Term Ending 12/31/2028|Roberta J. Nauta	6662
+MI|county|Ottawa|Board Member Grandville Public Schools|Amy Campbell	999
+MI|county|Ottawa|Board Member Grandville Public Schools|Emily Berlin	882
+MI|county|Ottawa|Board Member Grandville Public Schools|Gregory D. Warsen	855
+MI|county|Ottawa|Board Member Grandville Public Schools|Nick Brock	912
+MI|county|Ottawa|Board Member Grandville Public Schools|Roger Whisman	735
+MI|county|Ottawa|Board Member Hamilton Community Schools|Chris Poll	152
+MI|county|Ottawa|Board Member Hamilton Community Schools|Deb Brower	193
+MI|county|Ottawa|Board Member Hamilton Community Schools|Morgan Maul	154
+MI|county|Ottawa|Board Member Holland Public Schools 6 Year Term|Mark Woltman	7747
+MI|county|Ottawa|Board Member Holland Public Schools 6 Year Term|Rebekah Schipper	9311
+MI|county|Ottawa|Board Member Holland Public Schools Partial Term Ending 12/31/2028|Martin Veliz	9588
+MI|county|Ottawa|Board Member Hudsonville Public Schools|Dawn L. Sneden	10670
+MI|county|Ottawa|Board Member Hudsonville Public Schools|Ken Hall	9083
+MI|county|Ottawa|Board Member Hudsonville Public Schools|Tyler Burke	14152
+MI|county|Ottawa|Board Member Jenison Public Schools|Chris Reed	4726
+MI|county|Ottawa|Board Member Jenison Public Schools|Diana Weyhmiller	1945
+MI|county|Ottawa|Board Member Jenison Public Schools|Eric R. Hartman	7771
+MI|county|Ottawa|Board Member Jenison Public Schools|Joel Buck	3586
+MI|county|Ottawa|Board Member Jenison Public Schools|Kristen Evans	3016
+MI|county|Ottawa|Board Member Jenison Public Schools|Laurie Burks	6544
+MI|county|Ottawa|Board Member Jenison Public Schools|Lisa Wilson	1501
+MI|county|Ottawa|Board Member Jenison Public Schools|Steve Kooy	4740
+MI|county|Ottawa|Board Member Kenowa Hills Public Schools|Angela Schultz	573
+MI|county|Ottawa|Board Member Kenowa Hills Public Schools|Danielle Roberts	547
+MI|county|Ottawa|Board Member Kenowa Hills Public Schools|Don Munn	599
+MI|county|Ottawa|Board Member Kenowa Hills Public Schools|Eric John Roberts	524
+MI|county|Ottawa|Board Member Kenowa Hills Public Schools|Shannon Robertson	480
+MI|county|Ottawa|Board Member Kenowa Hills Public Schools|Tracey Hart	491
+MI|county|Ottawa|Board Member Kent City Community Schools|Glenn A. Crabtree	34
+MI|county|Ottawa|Board Member Kent City Community Schools|Rick Stockhill	43
+MI|county|Ottawa|Board Member Kent City Community Schools|Sandra Vanderhyde-Volkers	38
+MI|county|Ottawa|Board Member Ravenna Public Schools|Fred Rosel Jr.	109
+MI|county|Ottawa|Board Member Ravenna Public Schools|Matthew Broton	132
+MI|county|Ottawa|Board Member Ravenna Public Schools|Michael J. Pierson	48
+MI|county|Ottawa|Board Member Ravenna Public Schools|Timothy Patterson	100
+MI|county|Ottawa|Board Member Ravenna Public Schools|Trevor Hall	78
+MI|county|Ottawa|Board Member Sparta Area Schools|Julie Johnston	140
+MI|county|Ottawa|Board Member Sparta Area Schools|Kim Eluskie	92
+MI|county|Ottawa|Board Member Sparta Area Schools|Mary Sanford	113
+MI|county|Ottawa|Board Member Sparta Area Schools|Timothy A. Driscoll	165
+MI|county|Ottawa|Board Member Spring Lake Public Schools|Christopher Beck	3259
+MI|county|Ottawa|Board Member Spring Lake Public Schools|Katie Bowen	4147
+MI|county|Ottawa|Board Member Spring Lake Public Schools|Paul Aldridge	3597
+MI|county|Ottawa|Board Member West Ottawa Public Schools|Charles Elwood	6671
+MI|county|Ottawa|Board Member West Ottawa Public Schools|Darrin Duistermars	10241
+MI|county|Ottawa|Board Member West Ottawa Public Schools|Jens Milobinski	8410
+MI|county|Ottawa|Board Member West Ottawa Public Schools|Kimberly Burmeister	8526
+MI|county|Ottawa|Board Member West Ottawa Public Schools|Kory Plockmeyer	7202
+MI|county|Ottawa|Board Member West Ottawa Public Schools|Randy Schipper	8991
+MI|county|Ottawa|Board Member West Ottawa Public Schools|Tiffany Berry	7282
+MI|county|Ottawa|Board Member Zeeland Public Schools|Abby Lucas	8060
+MI|county|Ottawa|Board Member Zeeland Public Schools|Chad Creevy	4854
+MI|county|Ottawa|Board Member Zeeland Public Schools|Derrick Muilenburg	4114
+MI|county|Ottawa|Board Member Zeeland Public Schools|Dianne Fikse	3980
+MI|county|Ottawa|Board Member Zeeland Public Schools|Eric Miller	6140
+MI|county|Ottawa|Board Member Zeeland Public Schools|Heidi Geerlings	7644
+MI|county|Ottawa|Board of Trustees Member Grand Rapids Community College 6 Year Term|Brandy Lovelady Mitchell	1172
+MI|county|Ottawa|Board of Trustees Member Grand Rapids Community College 6 Year Term|Jamie Gordon	1831
+MI|county|Ottawa|Board of Trustees Member Grand Rapids Community College 6 Year Term|Tim Russ	1506
+MI|county|Ottawa|Board of Trustees Member Grand Rapids Community College Partial Term Ending 12/31/2030|Adriana Almanza	2337
+MI|county|Ottawa|City of Ferrysburg - Proposal 1|No	791
+MI|county|Ottawa|City of Ferrysburg - Proposal 1|Yes	783
+MI|county|Ottawa|City of Ferrysburg - Proposal 2|No	833
+MI|county|Ottawa|City of Ferrysburg - Proposal 2|Yes	731
+MI|county|Ottawa|City of Ferrysburg - Street Millage Proposal|No	651
+MI|county|Ottawa|City of Ferrysburg - Street Millage Proposal|Yes	1080
+MI|county|Ottawa|Crockery Township Trustee (Partial Term Ending 12/01/2028)|David J. Willis	1685
+MI|county|Ottawa|Crockery Township Trustee (Partial Term Ending 12/01/2028)|John VanDoorn	1704
+MI|county|Ottawa|Governor and  Lieutenant Governor|Anthony Hudson and Beau Parmenter	1241
+MI|county|Ottawa|Governor and  Lieutenant Governor|Donna Brandenburg and Robert Donald Cowper II	471
+MI|county|Ottawa|Governor and  Lieutenant Governor|Douglas Campbell and Bobbie Clay	410
+MI|county|Ottawa|Governor and  Lieutenant Governor|Jocelyn Benson and Winnie Brinks	68184
+MI|county|Ottawa|Governor and  Lieutenant Governor|John James and Jay DeBoyer	89920
+MI|county|Ottawa|Governor of Wayne State University|Alex Avery	2547
+MI|county|Ottawa|Governor of Wayne State University|Andy Anuzis	83536
+MI|county|Ottawa|Governor of Wayne State University|Christa Murphy	85914
+MI|county|Ottawa|Governor of Wayne State University|Jami Van Alstine	2081
+MI|county|Ottawa|Governor of Wayne State University|Jeff McDonald	1410
+MI|county|Ottawa|Governor of Wayne State University|Kathleen Oakford	652
+MI|county|Ottawa|Governor of Wayne State University|Paul M. Ragan	1014
+MI|county|Ottawa|Governor of Wayne State University|Richard Mack	58094
+MI|county|Ottawa|Governor of Wayne State University|Shereef Akeel	56544
+MI|county|Ottawa|Governor of Wayne State University|Suzanne Roehrig	2350
+MI|county|Ottawa|Grand Haven Area Public Schools - Bond Proposal|No	10202
+MI|county|Ottawa|Grand Haven Area Public Schools - Bond Proposal|Yes	12887
+MI|county|Ottawa|Hudsonville Public Schools - Operating Millage Renewal Proposal|No	11895
+MI|county|Ottawa|Hudsonville Public Schools - Operating Millage Renewal Proposal|Yes	12926
+MI|county|Ottawa|Hudsonville Public Schools - Sinking Fund Millage Renewal Proposal|No	12595
+MI|county|Ottawa|Hudsonville Public Schools - Sinking Fund Millage Renewal Proposal|Yes	12202
+MI|county|Ottawa|Jamestown Township - Proposal No. 1 Millage Renewal Proposition 1.5000 Mills for Road Improvement Purposes|No	3292
+MI|county|Ottawa|Jamestown Township - Proposal No. 1 Millage Renewal Proposition 1.5000 Mills for Road Improvement Purposes|Yes	2417
+MI|county|Ottawa|Jamestown Township - Proposal No. 2 New Additional Millage Proposition 0.30 Mill for Fire Department Operating Purposes|No	2782
+MI|county|Ottawa|Jamestown Township - Proposal No. 2 New Additional Millage Proposition 0.30 Mill for Fire Department Operating Purposes|Yes	2934
+MI|county|Ottawa|Judge of Circuit Court 20th Circuit Incumbent Position|Jon Hulsing	93774
+MI|county|Ottawa|Judge of Circuit Court 48th Circuit Incumbent Position|Matt Antkoviak	2193
+MI|county|Ottawa|Judge of Court of Appeals 3rd District Incumbent Position|Daniel S. Korobkin	78974
+MI|county|Ottawa|Judge of Court of Appeals 3rd District Incumbent Position|Mark T. Boonstra	89680
+MI|county|Ottawa|Judge of District Court 58th District Incumbent Position|Anna White	79924
+MI|county|Ottawa|Judge of District Court 58th District Incumbent Position|Juanita F. Bocanegra	80162
+MI|county|Ottawa|Judge of District Court 58th District Incumbent Position|Paul Ledford	38180
+MI|county|Ottawa|Justice of Supreme Court|Casandra Morse-Bills	39353
+MI|county|Ottawa|Justice of Supreme Court|Jody White	13024
+MI|county|Ottawa|Justice of Supreme Court|Megan Kathleen Cavanagh	66600
+MI|county|Ottawa|Justice of Supreme Court|Michael Warren	43096
+MI|county|Ottawa|Justice of Supreme Court|Noah P. Hood	57660
+MI|county|Ottawa|Justice of Supreme Court|Thomas W. Howe	9623
+MI|county|Ottawa|Kenowa Hills Public Schools - Operating Millage Proposal|No	920
+MI|county|Ottawa|Kenowa Hills Public Schools - Operating Millage Proposal|Yes	641
+MI|county|Ottawa|Member of the  State Board of Education|Bree Moeggenberg	85582
+MI|county|Ottawa|Member of the  State Board of Education|Charles Essner	2824
+MI|county|Ottawa|Member of the  State Board of Education|Christine C. Schwartz	1328
+MI|county|Ottawa|Member of the  State Board of Education|Judith Pritchett	61597
+MI|county|Ottawa|Member of the  State Board of Education|Kelli Monroe	501
+MI|county|Ottawa|Member of the  State Board of Education|Mary Anne Hering	2552
+MI|county|Ottawa|Member of the  State Board of Education|Terence Collins	86668
+MI|county|Ottawa|Member of the  State Board of Education|Tiffany Tilley	61066
+MI|county|Ottawa|Member of the  State Board of Education|William Mohr II	1236
+MI|county|Ottawa|Member of the  State Board of Education|Wissam Charafeddine	858
+MI|county|Ottawa|Ottawa County - Parks and Open Space Millage Increase|No	65902
+MI|county|Ottawa|Ottawa County - Parks and Open Space Millage Increase|Yes	81724
+MI|county|Ottawa|Park Township - Parks and Recreation Millage Renewal and Increase|No	4330
+MI|county|Ottawa|Park Township - Parks and Recreation Millage Renewal and Increase|Yes	7000
+MI|county|Ottawa|Polkton Township Clerk (Partial Term Ending 12/01/2028)|Jamie Ten Brink	1204
+MI|county|Ottawa|Regent of the University of Michigan|Amir Makled	56870
+MI|county|Ottawa|Regent of the University of Michigan|Andrew Chadderdon	3902
+MI|county|Ottawa|Regent of the University of Michigan|Kyle Maas	3629
+MI|county|Ottawa|Regent of the University of Michigan|Lena Epstein	85459
+MI|county|Ottawa|Regent of the University of Michigan|Michael Schostak	86330
+MI|county|Ottawa|Regent of the University of Michigan|Paul Brown	61053
+MI|county|Ottawa|Representative in  State Legislature 86th District|Joseph McClusky	21098
+MI|county|Ottawa|Representative in  State Legislature 86th District|Nancy DeBoer	18819
+MI|county|Ottawa|Representative in Congress 2nd District|Ben Ambrose	267
+MI|county|Ottawa|Representative in Congress 2nd District|Charlotte Magoon	8
+MI|county|Ottawa|Representative in Congress 2nd District|John Moolenaar	788
+MI|county|Ottawa|Representative in Congress 2nd District|Richard Sills	3
+MI|county|Ottawa|Representative in Congress 3rd District|Hillary Scholten	24679
+MI|county|Ottawa|Representative in Congress 3rd District|Joe Jock	557
+MI|county|Ottawa|Representative in Congress 3rd District|Terri DeBoer	30407
+MI|county|Ottawa|Representative in Congress 4th District|Bill Huizenga	59846
+MI|county|Ottawa|Representative in Congress 4th District|Sean McCann	41978
+MI|county|Ottawa|Representative in Congress 4th District|Shafina Che Barnett	1042
+MI|county|Ottawa|Representative in State Legislature 43rd District|Alan Swank	758
+MI|county|Ottawa|Representative in State Legislature 43rd District|Rachelle Smit	2924
+MI|county|Ottawa|Representative in State Legislature 85th District|Bradley Slagh	32911
+MI|county|Ottawa|Representative in State Legislature 85th District|Richard Abraham	15843
+MI|county|Ottawa|Representative in State Legislature 88th District|Greg VanWoerkom	21572
+MI|county|Ottawa|Representative in State Legislature 88th District|Kiel Reid	17547
+MI|county|Ottawa|Representative in State Legislature 89th District|Joe Moss	16328
+MI|county|Ottawa|Representative in State Legislature 89th District|Meegan Zickus	9008
+MI|county|Ottawa|Robinson Township Clerk (Partial Term Ending 12/01/2028)|Steven A. Lewis	2555
+MI|county|Ottawa|Secretary of State|Anthony G. Forlini	88799
+MI|county|Ottawa|Secretary of State|Christine Sloan	2470
+MI|county|Ottawa|Secretary of State|Eric Borregard	578
+MI|county|Ottawa|Secretary of State|Garlin Gilchrist II	66178
+MI|county|Ottawa|Secretary of State|Scott E. Aughney	699
+MI|county|Ottawa|State Proposal 2026-1|No	114370
+MI|county|Ottawa|State Proposal 2026-1|Yes	34243
+MI|county|Ottawa|State Proposal 2026-2|No	32849
+MI|county|Ottawa|State Proposal 2026-2|Yes	116607
+MI|county|Ottawa|State Senator 30th District|Carol Glanville	7379
+MI|county|Ottawa|State Senator 30th District|Mark E. Huizenga	12707
+MI|county|Ottawa|State Senator 31st District|Chris Kleinjans	58041
+MI|county|Ottawa|State Senator 31st District|John Wetzel	78486
+MI|county|Ottawa|State Senator 33rd District|Gina Johnsen	791
+MI|county|Ottawa|State Senator 33rd District|Stan Opal	270
+MI|county|Ottawa|Trustee of Michigan State University|Brianna Scott	60173
+MI|county|Ottawa|Trustee of Michigan State University|Daniel R. Patterson	2446
+MI|county|Ottawa|Trustee of Michigan State University|Janet Sanger	1271
+MI|county|Ottawa|Trustee of Michigan State University|John Anthony La Pietra	1050
+MI|county|Ottawa|Trustee of Michigan State University|John Sanger	1080
+MI|county|Ottawa|Trustee of Michigan State University|Julie Maday	84764
+MI|county|Ottawa|Trustee of Michigan State University|Kelly Tebay Zemke	57050
+MI|county|Ottawa|Trustee of Michigan State University|Roger Victory	87699
+MI|county|Ottawa|Trustee of Michigan State University|Will Tyler White	1886
+MI|county|Ottawa|Trustee of Michigan State University|Yaz Ozbek	1408
+MI|county|Ottawa|United States Senator|Abdul El-Sayed	66215
+MI|county|Ottawa|United States Senator|Douglas P. Marsh	366
+MI|county|Ottawa|United States Senator|Lydia Christensen	1630
+MI|county|Ottawa|United States Senator|Mike Rogers	91408
+MI|county|Ottawa|United States Senator|Tim Long	615
+MI|county|Ottawa|United States Senator|Walter P. Kristy	157
+MI|county|Ottawa|Village of Spring Lake Council Member|Daniel Abbott	838
+MI|county|Ottawa|Village of Spring Lake Council Member|Lesley Van Leeuwen-Vega	871
+MI|county|Ottawa|Village of Spring Lake Council Member|Michael Cadieux	789
+MI|county|Ottawa|Village of Spring Lake President|Mark A. Powers	1024
+MI|county|Ottawa|Zeeland Township Clerk (Partial Term Ending 12/01/2028)|Brian VanDussen	4885
+MI|county|Ottawa|Zeeland Township Supervisor (Partial Term Ending 12/01/2028)|Dan Kerkstra	4893
+MI|county|Ottawa|Zeeland Township Trustee (Partial Term Ending 12/01/2028)|John Shrauger	4851
+MI|county|Roscommon|ATTORNEY GENERAL State|Doug Dern	46
+MI|county|Roscommon|ATTORNEY GENERAL State|Doug Lloyd	8205
+MI|county|Roscommon|ATTORNEY GENERAL State|Eli Savit	4461
+MI|county|Roscommon|ATTORNEY GENERAL State|Jason Dye	186
+MI|county|Roscommon|ATTORNEY GENERAL State|Jeff Polonowski	55
+MI|county|Roscommon|ATTORNEY GENERAL State|John Perry Ludtke, Jr.	117
+MI|county|Roscommon|ATTORNEY GENERAL State|Write-in	9
+MI|county|Roscommon|CLERK Backus Township|Theresa Downey	147
+MI|county|Roscommon|CLERK Backus Township|Write-in	0
+MI|county|Roscommon|CLERK Denton Township|Theresa M. Wagner	2172
+MI|county|Roscommon|CLERK Denton Township|Write-in	37
+MI|county|Roscommon|CLERK Richfield Township|Carolyn Minton	151
+MI|county|Roscommon|CLERK Richfield Township|Leah Crossley	900
+MI|county|Roscommon|CLERK Richfield Township|Pam Scott	815
+MI|county|Roscommon|CLERK Richfield Township|Write-in	5
+MI|county|Roscommon|CLERK Village of Roscommon|Frances Dawson	259
+MI|county|Roscommon|CLERK Village of Roscommon|Write-in	6
+MI|county|Roscommon|COMMUNITY COLLEGE BOARD OF TRUSTEES MEMBER Kirtland Comm|Alice J. Furstenau	4553
+MI|county|Roscommon|COMMUNITY COLLEGE BOARD OF TRUSTEES MEMBER Kirtland Comm|Edwin Pearen	3663
+MI|county|Roscommon|COMMUNITY COLLEGE BOARD OF TRUSTEES MEMBER Kirtland Comm|MaryAnn Ferrigan	6119
+MI|county|Roscommon|COMMUNITY COLLEGE BOARD OF TRUSTEES MEMBER Kirtland Comm|Write-in	164
+MI|county|Roscommon|COUNTY ROAD COMMISSIONER Roscommon County|Clint Stauffer	6573
+MI|county|Roscommon|COUNTY ROAD COMMISSIONER Roscommon County|Write-in	457
+MI|county|Roscommon|Constable Higgins Township|Tony Medina	518
+MI|county|Roscommon|Constable Higgins Township|Write-in	33
+MI|county|Roscommon|GOVERNOR AND LIEUTENANT GOVERNOR State|Anthony Hudson	245
+MI|county|Roscommon|GOVERNOR AND LIEUTENANT GOVERNOR State|Donna Brandenburg	50
+MI|county|Roscommon|GOVERNOR AND LIEUTENANT GOVERNOR State|Douglas Campbell	37
+MI|county|Roscommon|GOVERNOR AND LIEUTENANT GOVERNOR State|Jocelyn Benson	4942
+MI|county|Roscommon|GOVERNOR AND LIEUTENANT GOVERNOR State|John James	8015
+MI|county|Roscommon|GOVERNOR AND LIEUTENANT GOVERNOR State|Write-in	8
+MI|county|Roscommon|GOVERNOR OF WAYNE STATE UNIVERSITY State|Alex Avery	218
+MI|county|Roscommon|GOVERNOR OF WAYNE STATE UNIVERSITY State|Andy Anuzis	7259
+MI|county|Roscommon|GOVERNOR OF WAYNE STATE UNIVERSITY State|Christa Murphy	7673
+MI|county|Roscommon|GOVERNOR OF WAYNE STATE UNIVERSITY State|Jami Van Alstine	149
+MI|county|Roscommon|GOVERNOR OF WAYNE STATE UNIVERSITY State|Jeff McDonald	196
+MI|county|Roscommon|GOVERNOR OF WAYNE STATE UNIVERSITY State|Kathleen Oakford	91
+MI|county|Roscommon|GOVERNOR OF WAYNE STATE UNIVERSITY State|Paul M. Ragan	77
+MI|county|Roscommon|GOVERNOR OF WAYNE STATE UNIVERSITY State|Richard Mack	4220
+MI|county|Roscommon|GOVERNOR OF WAYNE STATE UNIVERSITY State|Shereef Akeel	3893
+MI|county|Roscommon|GOVERNOR OF WAYNE STATE UNIVERSITY State|Suzanne Roehrig	249
+MI|county|Roscommon|GOVERNOR OF WAYNE STATE UNIVERSITY State|Write-in	29
+MI|county|Roscommon|HLCS Sinking Fund Houghton Lake Community Schools|No	3823
+MI|county|Roscommon|HLCS Sinking Fund Houghton Lake Community Schools|Yes	3461
+MI|county|Roscommon|INTERMEDIATE SCHOOL DISTRICT BOARD MEMBER Crawford-Oscod|Alyssa Faulkner	8125
+MI|county|Roscommon|INTERMEDIATE SCHOOL DISTRICT BOARD MEMBER Crawford-Oscod|Write-in	296
+MI|county|Roscommon|INTERMEDIATE SCHOOL DISTRICT BOARD MEMBER PT Crawford-Os|Write-in	990
+MI|county|Roscommon|JUDGE OF COURT OF APPEALS 4th District|Allie Greenleaf Maldonado	5336
+MI|county|Roscommon|JUDGE OF COURT OF APPEALS 4th District|Michael J. Kelly	6832
+MI|county|Roscommon|JUDGE OF COURT OF APPEALS 4th District|Michelle M. Rick	5420
+MI|county|Roscommon|JUDGE OF COURT OF APPEALS 4th District|Write-in	192
+MI|county|Roscommon|JUDGE OF DISTRICT COURT 82nd District|Mary A. Beebe	8418
+MI|county|Roscommon|JUDGE OF DISTRICT COURT 82nd District|Write-in	180
+MI|county|Roscommon|JUSTICE OF SUPREME COURT Supreme Court|Casandra Morse-Bills	2313
+MI|county|Roscommon|JUSTICE OF SUPREME COURT Supreme Court|Jody White	1175
+MI|county|Roscommon|JUSTICE OF SUPREME COURT Supreme Court|Megan Kathleen Cavanagh	5582
+MI|county|Roscommon|JUSTICE OF SUPREME COURT Supreme Court|Michael Warren	2724
+MI|county|Roscommon|JUSTICE OF SUPREME COURT Supreme Court|Noah P. Hood	4195
+MI|county|Roscommon|JUSTICE OF SUPREME COURT Supreme Court|Thomas W. Howe	1105
+MI|county|Roscommon|JUSTICE OF SUPREME COURT Supreme Court|Write-in	116
+MI|county|Roscommon|LOCAL SCHOOL DISTRICT BOARD MEMBER Houghton Lake Communi|Chauncey Halliday	3570
+MI|county|Roscommon|LOCAL SCHOOL DISTRICT BOARD MEMBER Houghton Lake Communi|Mark Souder	3411
+MI|county|Roscommon|LOCAL SCHOOL DISTRICT BOARD MEMBER Houghton Lake Communi|Paula Whittington	3235
+MI|county|Roscommon|LOCAL SCHOOL DISTRICT BOARD MEMBER Houghton Lake Communi|Write-in	124
+MI|county|Roscommon|LOCAL SCHOOL DISTRICT BOARD MEMBER Roscommon Area Public|Jana Falsetta	1953
+MI|county|Roscommon|LOCAL SCHOOL DISTRICT BOARD MEMBER Roscommon Area Public|Janae R. Ostling	2370
+MI|county|Roscommon|LOCAL SCHOOL DISTRICT BOARD MEMBER Roscommon Area Public|Lauren Eva	2065
+MI|county|Roscommon|LOCAL SCHOOL DISTRICT BOARD MEMBER Roscommon Area Public|Megan Hutek-Van Wormer	2138
+MI|county|Roscommon|LOCAL SCHOOL DISTRICT BOARD MEMBER Roscommon Area Public|Michael Purkey	1828
+MI|county|Roscommon|LOCAL SCHOOL DISTRICT BOARD MEMBER Roscommon Area Public|Write-in	84
+MI|county|Roscommon|Local School District Board Member PT Roscommon Area Pub|Kurt Loll	2978
+MI|county|Roscommon|Local School District Board Member PT Roscommon Area Pub|Write-in	73
+MI|county|Roscommon|MEMBER OF THE STATE BOARD OF EDUCATION State|Bree Moeggenberg	7479
+MI|county|Roscommon|MEMBER OF THE STATE BOARD OF EDUCATION State|Charles Essner	199
+MI|county|Roscommon|MEMBER OF THE STATE BOARD OF EDUCATION State|Christine C. Schwartz	171
+MI|county|Roscommon|MEMBER OF THE STATE BOARD OF EDUCATION State|Judith Pritchett	4346
+MI|county|Roscommon|MEMBER OF THE STATE BOARD OF EDUCATION State|Kelli Monroe	71
+MI|county|Roscommon|MEMBER OF THE STATE BOARD OF EDUCATION State|Mary Anne Hering	238
+MI|county|Roscommon|MEMBER OF THE STATE BOARD OF EDUCATION State|Terence Collins	7656
+MI|county|Roscommon|MEMBER OF THE STATE BOARD OF EDUCATION State|Tiffany Tilley	4257
+MI|county|Roscommon|MEMBER OF THE STATE BOARD OF EDUCATION State|William Mohr, II	134
+MI|county|Roscommon|MEMBER OF THE STATE BOARD OF EDUCATION State|Wissam Charafeddine	45
+MI|county|Roscommon|MEMBER OF THE STATE BOARD OF EDUCATION State|Write-in	21
+MI|county|Roscommon|PRESIDENT Village of Roscommon|Brian Ludwig	248
+MI|county|Roscommon|PRESIDENT Village of Roscommon|Write-in	13
+MI|county|Roscommon|Prosecuting Attorney|Susan M. Dillon	9543
+MI|county|Roscommon|Prosecuting Attorney|Write-in	203
+MI|county|Roscommon|REGENT OF THE UNIVERSITY OF MICHIGAN State|Amir Makled	3919
+MI|county|Roscommon|REGENT OF THE UNIVERSITY OF MICHIGAN State|Andrew Chadderdon	297
+MI|county|Roscommon|REGENT OF THE UNIVERSITY OF MICHIGAN State|Kyle Maas	314
+MI|county|Roscommon|REGENT OF THE UNIVERSITY OF MICHIGAN State|Lena Epstein	7591
+MI|county|Roscommon|REGENT OF THE UNIVERSITY OF MICHIGAN State|Michael Schostak	7572
+MI|county|Roscommon|REGENT OF THE UNIVERSITY OF MICHIGAN State|Paul Brown	4390
+MI|county|Roscommon|REGENT OF THE UNIVERSITY OF MICHIGAN State|Write-in	24
+MI|county|Roscommon|REPRESENTATIVE IN CONGRESS Congressional District 1|Arnett Satterla	87
+MI|county|Roscommon|REPRESENTATIVE IN CONGRESS Congressional District 1|Callie Barr	4976
+MI|county|Roscommon|REPRESENTATIVE IN CONGRESS Congressional District 1|Doc Kovaly	25
+MI|county|Roscommon|REPRESENTATIVE IN CONGRESS Congressional District 1|Jack Bergman	8064
+MI|county|Roscommon|REPRESENTATIVE IN CONGRESS Congressional District 1|LaVeta Davenport	23
+MI|county|Roscommon|REPRESENTATIVE IN CONGRESS Congressional District 1|Liz Hakola	66
+MI|county|Roscommon|REPRESENTATIVE IN CONGRESS Congressional District 1|Write-in	8
+MI|county|Roscommon|REPRESENTATIVE IN CONGRESS Congressional District 1|Zebulon Featherly	17
+MI|county|Roscommon|REPRESENTATIVE IN STATE LEGISLATURE State Representative|Frank Tillman	195
+MI|county|Roscommon|REPRESENTATIVE IN STATE LEGISLATURE State Representative|Ken Borton	8356
+MI|county|Roscommon|REPRESENTATIVE IN STATE LEGISLATURE State Representative|Rachel Longendyke Teeter	4507
+MI|county|Roscommon|REPRESENTATIVE IN STATE LEGISLATURE State Representative|Write-in	10
+MI|county|Roscommon|Recall Clerk LAKE TWP 1|Andrea Grabowski	282
+MI|county|Roscommon|Recall Clerk LAKE TWP 1|Ashley Kraase	150
+MI|county|Roscommon|Recall Clerk LAKE TWP 1|Patricia Riss	248
+MI|county|Roscommon|Recall Clerk LAKE TWP 1|Write-in	1
+MI|county|Roscommon|Recall Supervisor LAKE TWP 1|John Hibbard	343
+MI|county|Roscommon|Recall Supervisor LAKE TWP 1|Pam Surprenant	348
+MI|county|Roscommon|Recall Supervisor LAKE TWP 1|Write-in	2
+MI|county|Roscommon|Recall Supervisor LYON TWP 1|Paul Bertrand	415
+MI|county|Roscommon|Recall Supervisor LYON TWP 1|Samuel V. Boodoian, Jr.	237
+MI|county|Roscommon|Recall Supervisor LYON TWP 1|Terry Cleeves	229
+MI|county|Roscommon|Recall Supervisor LYON TWP 1|Write-in	0
+MI|county|Roscommon|SECRETARY OF STATE State|Anthony G. Forlini	8073
+MI|county|Roscommon|SECRETARY OF STATE State|Christine Sloan	249
+MI|county|Roscommon|SECRETARY OF STATE State|Eric Borregard	43
+MI|county|Roscommon|SECRETARY OF STATE State|Garlin Gilchrist, II	4727
+MI|county|Roscommon|SECRETARY OF STATE State|Scott E. Aughney	85
+MI|county|Roscommon|SECRETARY OF STATE State|Write-in	7
+MI|county|Roscommon|STATE SENATOR State Senate District 36|Mark W. Yonkman	4553
+MI|county|Roscommon|STATE SENATOR State Senate District 36|Michele Hoitenga	8449
+MI|county|Roscommon|STATE SENATOR State Senate District 36|Write-in	23
+MI|county|Roscommon|SUPERVISOR Denton Township|Craig Cotterman	921
+MI|county|Roscommon|SUPERVISOR Denton Township|David R. DenBoer	1957
+MI|county|Roscommon|SUPERVISOR Denton Township|Write-in	5
+MI|county|Roscommon|State Proposal 2026-1|No	8900
+MI|county|Roscommon|State Proposal 2026-1|Yes	3262
+MI|county|Roscommon|State Proposal 2026-2|No	2513
+MI|county|Roscommon|State Proposal 2026-2|Yes	9772
+MI|county|Roscommon|TREASURER Village of Roscommon|Janet Deloge	243
+MI|county|Roscommon|TREASURER Village of Roscommon|Write-in	10
+MI|county|Roscommon|TRUSTEE OF MICHIGAN STATE UNIVERSITY State|Brianna Scott	4330
+MI|county|Roscommon|TRUSTEE OF MICHIGAN STATE UNIVERSITY State|Daniel R. Patterson	219
+MI|county|Roscommon|TRUSTEE OF MICHIGAN STATE UNIVERSITY State|Janet Sanger	184
+MI|county|Roscommon|TRUSTEE OF MICHIGAN STATE UNIVERSITY State|John Anthony La Pietra	67
+MI|county|Roscommon|TRUSTEE OF MICHIGAN STATE UNIVERSITY State|John Sanger	131
+MI|county|Roscommon|TRUSTEE OF MICHIGAN STATE UNIVERSITY State|Julie Maday	7505
+MI|county|Roscommon|TRUSTEE OF MICHIGAN STATE UNIVERSITY State|Kelly Tebay Zemke	4076
+MI|county|Roscommon|TRUSTEE OF MICHIGAN STATE UNIVERSITY State|Roger Victory	7504
+MI|county|Roscommon|TRUSTEE OF MICHIGAN STATE UNIVERSITY State|Will Tyler White	153
+MI|county|Roscommon|TRUSTEE OF MICHIGAN STATE UNIVERSITY State|Write-in	29
+MI|county|Roscommon|TRUSTEE OF MICHIGAN STATE UNIVERSITY State|Yaz Ozbek	122
+MI|county|Roscommon|TRUSTEE Roscommon Township|Ace B. Schwach	1331
+MI|county|Roscommon|TRUSTEE Roscommon Township|Anthony Bair	409
+MI|county|Roscommon|TRUSTEE Roscommon Township|Write-in	14
+MI|county|Roscommon|TRUSTEE Village of Roscommon|Dan Fishel	161
+MI|county|Roscommon|TRUSTEE Village of Roscommon|Maureen Ruddy	174
+MI|county|Roscommon|TRUSTEE Village of Roscommon|Natalie Bohdan	169
+MI|county|Roscommon|TRUSTEE Village of Roscommon|Tony Medina	145
+MI|county|Roscommon|TRUSTEE Village of Roscommon|Write-in	1
+MI|county|Roscommon|Trustee PT Village of Roscommon|Kassidy Moore	237
+MI|county|Roscommon|Trustee PT Village of Roscommon|Write-in	7
+MI|county|Roscommon|United States Senator|Abdul El-Sayed	4494
+MI|county|Roscommon|United States Senator|Douglas P. Marsh	44
+MI|county|Roscommon|United States Senator|Lydia Christensen	216
+MI|county|Roscommon|United States Senator|Mike Rogers	8406
+MI|county|Roscommon|United States Senator|Tim Long	104
+MI|county|Roscommon|United States Senator|Walter P. Kristy	23
+MI|county|Roscommon|United States Senator|Write-in	12

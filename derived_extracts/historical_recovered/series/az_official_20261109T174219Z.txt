@@ -1,0 +1,1609 @@
+#retrieved_utc=20261109T174219Z source_updated_at=2026-11-09T16:59:25.9558879Z rawfile=20261109T174219Z_az_official.json
+Apache County|Attorney General|Kris Mayes	17982
+Apache County|Attorney General|Unassigned Write-in	42
+Apache County|Attorney General|Unofficial Write-in	0
+Apache County|Attorney General|Warren Petersen	8612
+Apache County|Corporation Commissioner|Clara Pratte	13379
+Apache County|Corporation Commissioner|Jonathon Hill	14281
+Apache County|Corporation Commissioner|Kevin Thompson	7365
+Apache County|Corporation Commissioner|Mike Cease	670
+Apache County|Corporation Commissioner|Ralph Heap	6670
+Apache County|Corporation Commissioner|Unassigned Write-in	42
+Apache County|Corporation Commissioner|Unofficial Write-in	0
+Apache County|Governor and Lieutenant Governor|Alice Novoa 	0
+Apache County|Governor and Lieutenant Governor|Andy Biggs (REP) / Sine Kerr (REP)	7833
+Apache County|Governor and Lieutenant Governor|Gertritrude Gonzalez 	0
+Apache County|Governor and Lieutenant Governor|Katie Hobbs (DEM) / John Giles (PND)	18164
+Apache County|Governor and Lieutenant Governor|Risa Lombardo (GRN) / Lisa Castillo (GRN)	451
+Apache County|Governor and Lieutenant Governor|Teri Ann Hourihan (NOL) / Angela Harrolle Mohan (PND)	355
+Apache County|Governor and Lieutenant Governor|Unassigned Write-in	0
+Apache County|Governor and Lieutenant Governor|Unofficial Write-in	40
+Apache County|PROPOSITION 141|NO	14462
+Apache County|PROPOSITION 141|YES	10905
+Apache County|PROPOSITION 142|NO	15085
+Apache County|PROPOSITION 142|YES	10339
+Apache County|PROPOSITION 144|NO	13363
+Apache County|PROPOSITION 144|YES	12845
+Apache County|PROPOSITION 316|NO	13337
+Apache County|PROPOSITION 316|YES	12744
+Apache County|PROPOSITION 317|NO	10869
+Apache County|PROPOSITION 317|YES	15205
+Apache County|PROPOSITION 318|NO	11282
+Apache County|PROPOSITION 318|YES	14706
+Apache County|PROPOSITION 319|NO	12476
+Apache County|PROPOSITION 319|YES	13556
+Apache County|PROPOSITION 320|NO	13616
+Apache County|PROPOSITION 320|YES	12169
+Apache County|Secretary of State|Adrian Fontes	17498
+Apache County|Secretary of State|Alexander Kolodin	8107
+Apache County|Secretary of State|Duwayne Collier	867
+Apache County|Secretary of State|Unassigned Write-in	46
+Apache County|Secretary of State|Unofficial Write-in	0
+Apache County|Shall Justice John Lopez IV, Justice of the Supreme Court be retained in office?|Be retained NO	8238
+Apache County|Shall Justice John Lopez IV, Justice of the Supreme Court be retained in office?|Be retained YES	14860
+Apache County|State Mine Inspector|Brian Matlock	18075
+Apache County|State Mine Inspector|Unassigned Write-in	70
+Apache County|State Mine Inspector|Unofficial Write-in	0
+Apache County|State Mine Inspector|Walter "Les" Presmyk	8195
+Apache County|State Representative - District No.  6|Brendan Trachsel	3412
+Apache County|State Representative - District No.  6|Ian Teller	14394
+Apache County|State Representative - District No.  6|Mae Peshlakai	13958
+Apache County|State Representative - District No.  6|Royce "Rj" Mark Jenkins 	217
+Apache County|State Representative - District No.  6|Unassigned Write-in	0
+Apache County|State Representative - District No.  6|Unofficial Write-in	456
+Apache County|State Senator - District No.  6|Jamescita Peshlakai	18312
+Apache County|State Senator - District No.  6|Lloyd Johnson	8359
+Apache County|State Senator - District No.  6|Unassigned Write-in	58
+Apache County|State Senator - District No.  6|Unofficial Write-in	0
+Apache County|State Treasurer|Elijah Norton	8840
+Apache County|State Treasurer|Nick Mansour	17555
+Apache County|State Treasurer|Unassigned Write-in	62
+Apache County|State Treasurer|Unofficial Write-in	0
+Apache County|Superintendent of Public Instruction|Gerard Davis	2
+Apache County|Superintendent of Public Instruction|Kimberly Yee	8756
+Apache County|Superintendent of Public Instruction|Stephen Neal Jr. 	4
+Apache County|Superintendent of Public Instruction|Teresa Leyba Ruiz	17691
+Apache County|Superintendent of Public Instruction|Unassigned Write-in	0
+Apache County|Superintendent of Public Instruction|Unofficial Write-in	61
+Apache County|U.S. Representative in Congress - District No. 2|Curtis Goodwin	367
+Apache County|U.S. Representative in Congress - District No. 2|Eli Crane	7246
+Apache County|U.S. Representative in Congress - District No. 2|Jonathan Nez	19399
+Apache County|U.S. Representative in Congress - District No. 2|Unassigned Write-in	22
+Apache County|U.S. Representative in Congress - District No. 2|Unofficial Write-in	0
+Cochise County|Attorney General|Kris Mayes	20544
+Cochise County|Attorney General|Unassigned Write-in	0
+Cochise County|Attorney General|Unofficial Write-in	47
+Cochise County|Attorney General|Warren Petersen	25197
+Cochise County|Corporation Commissioner|Clara Pratte	18052
+Cochise County|Corporation Commissioner|Jonathon Hill	16641
+Cochise County|Corporation Commissioner|Kevin Thompson	24512
+Cochise County|Corporation Commissioner|Mike Cease	1584
+Cochise County|Corporation Commissioner|Ralph Heap	22516
+Cochise County|Corporation Commissioner|Unassigned Write-in	0
+Cochise County|Corporation Commissioner|Unofficial Write-in	46
+Cochise County|Governor and Lieutenant Governor|Alice Novoa 	5
+Cochise County|Governor and Lieutenant Governor|Andy Biggs (REP) / Sine Kerr (REP)	24091
+Cochise County|Governor and Lieutenant Governor|Gertritrude Gonzalez 	2
+Cochise County|Governor and Lieutenant Governor|Katie Hobbs (DEM) / John Giles (PND)	20916
+Cochise County|Governor and Lieutenant Governor|Risa Lombardo (GRN) / Lisa Castillo (GRN)	562
+Cochise County|Governor and Lieutenant Governor|Teri Ann Hourihan (NOL) / Angela Harrolle Mohan (PND)	545
+Cochise County|Governor and Lieutenant Governor|Unassigned Write-in	2
+Cochise County|Governor and Lieutenant Governor|Unofficial Write-in	39
+Cochise County|PROPOSITION 141|NO	17829
+Cochise County|PROPOSITION 141|YES	26817
+Cochise County|PROPOSITION 142|NO	23910
+Cochise County|PROPOSITION 142|YES	20735
+Cochise County|PROPOSITION 144|NO	19558
+Cochise County|PROPOSITION 144|YES	25408
+Cochise County|PROPOSITION 316|NO	13688
+Cochise County|PROPOSITION 316|YES	30954
+Cochise County|PROPOSITION 317|NO	14587
+Cochise County|PROPOSITION 317|YES	30095
+Cochise County|PROPOSITION 318|NO	13479
+Cochise County|PROPOSITION 318|YES	31069
+Cochise County|PROPOSITION 319|NO	15384
+Cochise County|PROPOSITION 319|YES	28791
+Cochise County|PROPOSITION 320|NO	19280
+Cochise County|PROPOSITION 320|YES	24503
+Cochise County|Secretary of State|Adrian Fontes	19756
+Cochise County|Secretary of State|Alexander Kolodin	25120
+Cochise County|Secretary of State|Duwayne Collier	897
+Cochise County|Secretary of State|Unassigned Write-in	0
+Cochise County|Secretary of State|Unofficial Write-in	37
+Cochise County|Shall Judge Christopher O’Neil, Judge of the Court of Appeals Division II, be retained in office?|Be retained NO	8010
+Cochise County|Shall Judge Christopher O’Neil, Judge of the Court of Appeals Division II, be retained in office?|Be retained YES	29201
+Cochise County|Shall Judge Karl Eppich, Judge of the Court of Appeals Division II, be retained in office?|Be retained NO	8788
+Cochise County|Shall Judge Karl Eppich, Judge of the Court of Appeals Division II, be retained in office?|Be retained YES	29412
+Cochise County|Shall Judge Lacey Stover Gard, Judge of the Court of Appeals Division II, be retained in office?|Be retained NO	8340
+Cochise County|Shall Judge Lacey Stover Gard, Judge of the Court of Appeals Division II, be retained in office?|Be retained YES	29185
+Cochise County|Shall Justice John Lopez IV, Justice of the Supreme Court be retained in office?|Be retained NO	9777
+Cochise County|Shall Justice John Lopez IV, Justice of the Supreme Court be retained in office?|Be retained YES	29092
+Cochise County|State Mine Inspector|Brian Matlock	19218
+Cochise County|State Mine Inspector|Unassigned Write-in	3
+Cochise County|State Mine Inspector|Unofficial Write-in	53
+Cochise County|State Mine Inspector|Walter "Les" Presmyk	26099
+Cochise County|State Representative - District No. 19|Aiden Nicholette Swallow	14190
+Cochise County|State Representative - District No. 19|David Gowan	23122
+Cochise County|State Representative - District No. 19|Jackie O'Donnell Anderson	14971
+Cochise County|State Representative - District No. 19|Lupe Diaz	21250
+Cochise County|State Representative - District No. 19|Unassigned Write-in	1
+Cochise County|State Representative - District No. 19|Unofficial Write-in	82
+Cochise County|State Representative - District No. 21|Christopher Kibbey	1555
+Cochise County|State Representative - District No. 21|Consuelo Hernandez	2283
+Cochise County|State Representative - District No. 21|Miranda Lopez	2357
+Cochise County|State Representative - District No. 21|Unassigned Write-in	1
+Cochise County|State Representative - District No. 21|Unofficial Write-in	20
+Cochise County|State Senator - District No. 19|Bob Karp	16484
+Cochise County|State Senator - District No. 19|Gail Griffin	24974
+Cochise County|State Senator - District No. 19|Unassigned Write-in	2
+Cochise County|State Senator - District No. 19|Unofficial Write-in	77
+Cochise County|State Senator - District No. 21|Esteban Flores	1549
+Cochise County|State Senator - District No. 21|Rosanna Gabaldón	2659
+Cochise County|State Senator - District No. 21|Unassigned Write-in	0
+Cochise County|State Senator - District No. 21|Unofficial Write-in	4
+Cochise County|State Treasurer|Elijah Norton	26016
+Cochise County|State Treasurer|Nick Mansour	19448
+Cochise County|State Treasurer|Unassigned Write-in	1
+Cochise County|State Treasurer|Unofficial Write-in	62
+Cochise County|Superintendent of Public Instruction|Gerard Davis	9
+Cochise County|Superintendent of Public Instruction|Kimberly Yee	26175
+Cochise County|Superintendent of Public Instruction|Stephen Neal Jr. 	17
+Cochise County|Superintendent of Public Instruction|Teresa Leyba Ruiz	19323
+Cochise County|Superintendent of Public Instruction|Unassigned Write-in	3
+Cochise County|Superintendent of Public Instruction|Unofficial Write-in	57
+Cochise County|U.S. Representative in Congress - District No. 6|Gary Swing	462
+Cochise County|U.S. Representative in Congress - District No. 6|Jereme Lance Peters	710
+Cochise County|U.S. Representative in Congress - District No. 6|JoAnna Mendoza	13380
+Cochise County|U.S. Representative in Congress - District No. 6|Juan Ciscomani	23131
+Cochise County|U.S. Representative in Congress - District No. 6|Michael Dorland 	21
+Cochise County|U.S. Representative in Congress - District No. 6|Unassigned Write-in	3
+Cochise County|U.S. Representative in Congress - District No. 6|Unofficial Write-in	38
+Cochise County|U.S. Representative in Congress - District No. 7|Adelita Grijalva	5733
+Cochise County|U.S. Representative in Congress - District No. 7|Daniel Francis Butierez Sr.	2572
+Cochise County|U.S. Representative in Congress - District No. 7|Unassigned Write-in	0
+Cochise County|U.S. Representative in Congress - District No. 7|Unofficial Write-in	25
+Coconino County|Attorney General|Kris Mayes	36917
+Coconino County|Attorney General|Unassigned Write-in	41
+Coconino County|Attorney General|Unofficial Write-in	0
+Coconino County|Attorney General|Warren Petersen	17208
+Coconino County|Corporation Commissioner|Clara Pratte	33054
+Coconino County|Corporation Commissioner|Jonathon Hill	32382
+Coconino County|Corporation Commissioner|Kevin Thompson	16312
+Coconino County|Corporation Commissioner|Mike Cease	2025
+Coconino County|Corporation Commissioner|Ralph Heap	14691
+Coconino County|Corporation Commissioner|Unassigned Write-in	0
+Coconino County|Corporation Commissioner|Unofficial Write-in	37
+Coconino County|Governor and Lieutenant Governor|Alice Novoa 	0
+Coconino County|Governor and Lieutenant Governor|Andy Biggs (REP) / Sine Kerr (REP)	16311
+Coconino County|Governor and Lieutenant Governor|Gertritrude Gonzalez 	0
+Coconino County|Governor and Lieutenant Governor|Katie Hobbs (DEM) / John Giles (PND)	37136
+Coconino County|Governor and Lieutenant Governor|Risa Lombardo (GRN) / Lisa Castillo (GRN)	733
+Coconino County|Governor and Lieutenant Governor|Teri Ann Hourihan (NOL) / Angela Harrolle Mohan (PND)	703
+Coconino County|Governor and Lieutenant Governor|Unassigned Write-in	0
+Coconino County|Governor and Lieutenant Governor|Unofficial Write-in	27
+Coconino County|PROPOSITION 141|NO	30873
+Coconino County|PROPOSITION 141|YES	22320
+Coconino County|PROPOSITION 142|NO	36399
+Coconino County|PROPOSITION 142|YES	16975
+Coconino County|PROPOSITION 144|NO	33926
+Coconino County|PROPOSITION 144|YES	19826
+Coconino County|PROPOSITION 316|NO	25448
+Coconino County|PROPOSITION 316|YES	27589
+Coconino County|PROPOSITION 317|NO	29443
+Coconino County|PROPOSITION 317|YES	24038
+Coconino County|PROPOSITION 318|NO	28807
+Coconino County|PROPOSITION 318|YES	24722
+Coconino County|PROPOSITION 319|NO	25196
+Coconino County|PROPOSITION 319|YES	27988
+Coconino County|PROPOSITION 320|NO	32564
+Coconino County|PROPOSITION 320|YES	20053
+Coconino County|Secretary of State|Adrian Fontes	36020
+Coconino County|Secretary of State|Alexander Kolodin	16665
+Coconino County|Secretary of State|Duwayne Collier	1209
+Coconino County|Secretary of State|Unassigned Write-in	25
+Coconino County|Secretary of State|Unofficial Write-in	0
+Coconino County|Shall Justice John Lopez IV, Justice of the Supreme Court be retained in office?|Be retained NO	18412
+Coconino County|Shall Justice John Lopez IV, Justice of the Supreme Court be retained in office?|Be retained YES	25772
+Coconino County|State Mine Inspector|Brian Matlock	35353
+Coconino County|State Mine Inspector|Unassigned Write-in	0
+Coconino County|State Mine Inspector|Unofficial Write-in	49
+Coconino County|State Mine Inspector|Walter "Les" Presmyk	17803
+Coconino County|State Representative - District No.  1|Charles "Charlie" Eakins 	0
+Coconino County|State Representative - District No.  1|Quang Huu Nguyen	455
+Coconino County|State Representative - District No.  1|Sandy Zalecki	812
+Coconino County|State Representative - District No.  1|Selina Bliss	553
+Coconino County|State Representative - District No.  1|Unassigned Write-in	0
+Coconino County|State Representative - District No.  1|Unofficial Write-in	6
+Coconino County|State Representative - District No.  6|Brendan Trachsel	5055
+Coconino County|State Representative - District No.  6|Ian Teller	19085
+Coconino County|State Representative - District No.  6|Mae Peshlakai	21185
+Coconino County|State Representative - District No.  6|Royce "Rj" Mark Jenkins 	326
+Coconino County|State Representative - District No.  6|Unassigned Write-in	1
+Coconino County|State Representative - District No.  6|Unofficial Write-in	424
+Coconino County|State Representative - District No.  7|David Cook Sr.	6499
+Coconino County|State Representative - District No.  7|Richard Grayson	3766
+Coconino County|State Representative - District No.  7|Samuel "Sam" Martin	11702
+Coconino County|State Representative - District No.  7|Unassigned Write-in	43
+Coconino County|State Representative - District No.  7|Unofficial Write-in	0
+Coconino County|State Representative - District No.  7|Walter "Walt" Blackman	7126
+Coconino County|State Senator - District No.  1|Christine Ellen Dargon	819
+Coconino County|State Senator - District No.  1|Mark Finchem	541
+Coconino County|State Senator - District No.  1|Unassigned Write-in	2
+Coconino County|State Senator - District No.  1|Unofficial Write-in	0
+Coconino County|State Senator - District No.  6|Jamescita Peshlakai	23867
+Coconino County|State Senator - District No.  6|Lloyd Johnson	9466
+Coconino County|State Senator - District No.  6|Unassigned Write-in	34
+Coconino County|State Senator - District No.  6|Unofficial Write-in	0
+Coconino County|State Senator - District No.  7|Michiel "Mike" Montiel	12024
+Coconino County|State Senator - District No.  7|Unassigned Write-in	29
+Coconino County|State Senator - District No.  7|Unofficial Write-in	0
+Coconino County|State Senator - District No.  7|Wendy Rogers	7226
+Coconino County|State Treasurer|Elijah Norton	17753
+Coconino County|State Treasurer|Nick Mansour	35921
+Coconino County|State Treasurer|Unassigned Write-in	39
+Coconino County|State Treasurer|Unofficial Write-in	0
+Coconino County|Superintendent of Public Instruction|Gerard Davis	3
+Coconino County|Superintendent of Public Instruction|Kimberly Yee	18169
+Coconino County|Superintendent of Public Instruction|Stephen Neal Jr. 	13
+Coconino County|Superintendent of Public Instruction|Teresa Leyba Ruiz	35856
+Coconino County|Superintendent of Public Instruction|Unassigned Write-in	0
+Coconino County|Superintendent of Public Instruction|Unofficial Write-in	39
+Coconino County|U.S. Representative in Congress - District No. 2|Curtis Goodwin	1008
+Coconino County|U.S. Representative in Congress - District No. 2|Eli Crane	16381
+Coconino County|U.S. Representative in Congress - District No. 2|Jonathan Nez	37496
+Coconino County|U.S. Representative in Congress - District No. 2|Unassigned Write-in	23
+Coconino County|U.S. Representative in Congress - District No. 2|Unofficial Write-in	0
+Gila County|Attorney General|Kris Mayes	7470
+Gila County|Attorney General|Unassigned Write-in	14
+Gila County|Attorney General|Unofficial Write-in	0
+Gila County|Attorney General|Warren Petersen	13188
+Gila County|Corporation Commissioner|Clara Pratte	6497
+Gila County|Corporation Commissioner|Jonathon Hill	6340
+Gila County|Corporation Commissioner|Kevin Thompson	12730
+Gila County|Corporation Commissioner|Mike Cease	585
+Gila County|Corporation Commissioner|Ralph Heap	11999
+Gila County|Corporation Commissioner|Unassigned Write-in	16
+Gila County|Corporation Commissioner|Unofficial Write-in	0
+Gila County|Governor and Lieutenant Governor|Alice Novoa 	0
+Gila County|Governor and Lieutenant Governor|Andy Biggs (REP) / Sine Kerr (REP)	12786
+Gila County|Governor and Lieutenant Governor|Gertritrude Gonzalez 	0
+Gila County|Governor and Lieutenant Governor|Katie Hobbs (DEM) / John Giles (PND)	7620
+Gila County|Governor and Lieutenant Governor|Risa Lombardo (GRN) / Lisa Castillo (GRN)	197
+Gila County|Governor and Lieutenant Governor|Teri Ann Hourihan (NOL) / Angela Harrolle Mohan (PND)	274
+Gila County|Governor and Lieutenant Governor|Unassigned Write-in	7
+Gila County|Governor and Lieutenant Governor|Unofficial Write-in	0
+Gila County|PROPOSITION 141|NO	7490
+Gila County|PROPOSITION 141|YES	12555
+Gila County|PROPOSITION 142|NO	9608
+Gila County|PROPOSITION 142|YES	10567
+Gila County|PROPOSITION 144|NO	7318
+Gila County|PROPOSITION 144|YES	13137
+Gila County|PROPOSITION 316|NO	5305
+Gila County|PROPOSITION 316|YES	15064
+Gila County|PROPOSITION 317|NO	5205
+Gila County|PROPOSITION 317|YES	15156
+Gila County|PROPOSITION 318|NO	4973
+Gila County|PROPOSITION 318|YES	15430
+Gila County|PROPOSITION 319|NO	6809
+Gila County|PROPOSITION 319|YES	13498
+Gila County|PROPOSITION 320|NO	7632
+Gila County|PROPOSITION 320|YES	12260
+Gila County|Secretary of State|Adrian Fontes	7334
+Gila County|Secretary of State|Alexander Kolodin	13047
+Gila County|Secretary of State|Duwayne Collier	349
+Gila County|Secretary of State|Unassigned Write-in	5
+Gila County|Secretary of State|Unofficial Write-in	0
+Gila County|Shall Judge Christopher O’Neil, Judge of the Court of Appeals Division II, be retained in office?|Be retained NO	3350
+Gila County|Shall Judge Christopher O’Neil, Judge of the Court of Appeals Division II, be retained in office?|Be retained YES	13342
+Gila County|Shall Judge Karl Eppich, Judge of the Court of Appeals Division II, be retained in office?|Be retained NO	3571
+Gila County|Shall Judge Karl Eppich, Judge of the Court of Appeals Division II, be retained in office?|Be retained YES	13262
+Gila County|Shall Judge Lacey Stover Gard, Judge of the Court of Appeals Division II, be retained in office?|Be retained NO	3497
+Gila County|Shall Judge Lacey Stover Gard, Judge of the Court of Appeals Division II, be retained in office?|Be retained YES	13338
+Gila County|Shall Justice John Lopez IV, Justice of the Supreme Court be retained in office?|Be retained NO	3819
+Gila County|Shall Justice John Lopez IV, Justice of the Supreme Court be retained in office?|Be retained YES	13335
+Gila County|State Mine Inspector|Brian Matlock	7004
+Gila County|State Mine Inspector|Unassigned Write-in	28
+Gila County|State Mine Inspector|Unofficial Write-in	0
+Gila County|State Mine Inspector|Walter "Les" Presmyk	13438
+Gila County|State Representative - District No.  6|Brendan Trachsel	80
+Gila County|State Representative - District No.  6|Ian Teller	706
+Gila County|State Representative - District No.  6|Mae Peshlakai	923
+Gila County|State Representative - District No.  6|Royce "Rj" Mark Jenkins 	0
+Gila County|State Representative - District No.  6|Unassigned Write-in	14
+Gila County|State Representative - District No.  6|Unofficial Write-in	0
+Gila County|State Representative - District No.  7|David Cook Sr.	12014
+Gila County|State Representative - District No.  7|Richard Grayson	2268
+Gila County|State Representative - District No.  7|Samuel "Sam" Martin	5787
+Gila County|State Representative - District No.  7|Unassigned Write-in	30
+Gila County|State Representative - District No.  7|Unofficial Write-in	0
+Gila County|State Representative - District No.  7|Walter "Walt" Blackman	12876
+Gila County|State Senator - District No.  6|Jamescita Peshlakai	1059
+Gila County|State Senator - District No.  6|Lloyd Johnson	149
+Gila County|State Senator - District No.  6|Unassigned Write-in	2
+Gila County|State Senator - District No.  6|Unofficial Write-in	0
+Gila County|State Senator - District No.  7|Michiel "Mike" Montiel	6120
+Gila County|State Senator - District No.  7|Unassigned Write-in	21
+Gila County|State Senator - District No.  7|Unofficial Write-in	0
+Gila County|State Senator - District No.  7|Wendy Rogers	13378
+Gila County|State Treasurer|Elijah Norton	13532
+Gila County|State Treasurer|Nick Mansour	7003
+Gila County|State Treasurer|Unassigned Write-in	25
+Gila County|State Treasurer|Unofficial Write-in	0
+Gila County|Superintendent of Public Instruction|Gerard Davis	0
+Gila County|Superintendent of Public Instruction|Kimberly Yee	13640
+Gila County|Superintendent of Public Instruction|Stephen Neal Jr. 	0
+Gila County|Superintendent of Public Instruction|Teresa Leyba Ruiz	6992
+Gila County|Superintendent of Public Instruction|Unassigned Write-in	25
+Gila County|Superintendent of Public Instruction|Unofficial Write-in	0
+Gila County|U.S. Representative in Congress - District No. 2|Curtis Goodwin	419
+Gila County|U.S. Representative in Congress - District No. 2|Eli Crane	13225
+Gila County|U.S. Representative in Congress - District No. 2|Jonathan Nez	7185
+Gila County|U.S. Representative in Congress - District No. 2|Unassigned Write-in	12
+Gila County|U.S. Representative in Congress - District No. 2|Unofficial Write-in	0
+Graham County|Attorney General|Kris Mayes	3348
+Graham County|Attorney General|Unassigned Write-in	8
+Graham County|Attorney General|Unofficial Write-in	6
+Graham County|Attorney General|Warren Petersen	6952
+Graham County|Corporation Commissioner|Clara Pratte	2788
+Graham County|Corporation Commissioner|Jonathon Hill	2763
+Graham County|Corporation Commissioner|Kevin Thompson	6649
+Graham County|Corporation Commissioner|Mike Cease	263
+Graham County|Corporation Commissioner|Ralph Heap	6255
+Graham County|Corporation Commissioner|Unassigned Write-in	6
+Graham County|Corporation Commissioner|Unofficial Write-in	8
+Graham County|Governor and Lieutenant Governor|Alice Novoa 	1
+Graham County|Governor and Lieutenant Governor|Andy Biggs (REP) / Sine Kerr (REP)	6651
+Graham County|Governor and Lieutenant Governor|Gertritrude Gonzalez 	1
+Graham County|Governor and Lieutenant Governor|Katie Hobbs (DEM) / John Giles (PND)	3504
+Graham County|Governor and Lieutenant Governor|Risa Lombardo (GRN) / Lisa Castillo (GRN)	101
+Graham County|Governor and Lieutenant Governor|Teri Ann Hourihan (NOL) / Angela Harrolle Mohan (PND)	125
+Graham County|Governor and Lieutenant Governor|Unassigned Write-in	1
+Graham County|Governor and Lieutenant Governor|Unofficial Write-in	11
+Graham County|PROPOSITION 141|NO	4084
+Graham County|PROPOSITION 141|YES	5942
+Graham County|PROPOSITION 142|NO	4936
+Graham County|PROPOSITION 142|YES	5078
+Graham County|PROPOSITION 144|NO	3406
+Graham County|PROPOSITION 144|YES	6700
+Graham County|PROPOSITION 316|NO	3077
+Graham County|PROPOSITION 316|YES	7109
+Graham County|PROPOSITION 317|NO	2457
+Graham County|PROPOSITION 317|YES	7663
+Graham County|PROPOSITION 318|NO	2325
+Graham County|PROPOSITION 318|YES	7885
+Graham County|PROPOSITION 319|NO	3652
+Graham County|PROPOSITION 319|YES	6470
+Graham County|PROPOSITION 320|NO	4618
+Graham County|PROPOSITION 320|YES	5437
+Graham County|Secretary of State|Adrian Fontes	3301
+Graham County|Secretary of State|Alexander Kolodin	6784
+Graham County|Secretary of State|Duwayne Collier	183
+Graham County|Secretary of State|Unassigned Write-in	2
+Graham County|Secretary of State|Unofficial Write-in	9
+Graham County|Shall Judge Christopher O’Neil, Judge of the Court of Appeals Division II, be retained in office?|Be retained NO	1711
+Graham County|Shall Judge Christopher O’Neil, Judge of the Court of Appeals Division II, be retained in office?|Be retained YES	6982
+Graham County|Shall Judge Karl Eppich, Judge of the Court of Appeals Division II, be retained in office?|Be retained NO	1887
+Graham County|Shall Judge Karl Eppich, Judge of the Court of Appeals Division II, be retained in office?|Be retained YES	6950
+Graham County|Shall Judge Lacey Stover Gard, Judge of the Court of Appeals Division II, be retained in office?|Be retained NO	1858
+Graham County|Shall Judge Lacey Stover Gard, Judge of the Court of Appeals Division II, be retained in office?|Be retained YES	6977
+Graham County|Shall Justice John Lopez IV, Justice of the Supreme Court be retained in office?|Be retained NO	1873
+Graham County|Shall Justice John Lopez IV, Justice of the Supreme Court be retained in office?|Be retained YES	7103
+Graham County|State Mine Inspector|Brian Matlock	3226
+Graham County|State Mine Inspector|Unassigned Write-in	1
+Graham County|State Mine Inspector|Unofficial Write-in	15
+Graham County|State Mine Inspector|Walter "Les" Presmyk	6935
+Graham County|State Representative - District No.  6|Brendan Trachsel	38
+Graham County|State Representative - District No.  6|Ian Teller	438
+Graham County|State Representative - District No.  6|Mae Peshlakai	542
+Graham County|State Representative - District No.  6|Royce "Rj" Mark Jenkins 	0
+Graham County|State Representative - District No.  6|Unassigned Write-in	3
+Graham County|State Representative - District No.  6|Unofficial Write-in	2
+Graham County|State Representative - District No. 19|Aiden Nicholette Swallow	2056
+Graham County|State Representative - District No. 19|David Gowan	6663
+Graham County|State Representative - District No. 19|Jackie O'Donnell Anderson	2308
+Graham County|State Representative - District No. 19|Lupe Diaz	6256
+Graham County|State Representative - District No. 19|Unassigned Write-in	5
+Graham County|State Representative - District No. 19|Unofficial Write-in	11
+Graham County|State Senator - District No.  6|Jamescita Peshlakai	666
+Graham County|State Senator - District No.  6|Lloyd Johnson	67
+Graham County|State Senator - District No.  6|Unassigned Write-in	1
+Graham County|State Senator - District No.  6|Unofficial Write-in	0
+Graham County|State Senator - District No. 19|Bob Karp	2376
+Graham County|State Senator - District No. 19|Gail Griffin	7245
+Graham County|State Senator - District No. 19|Unassigned Write-in	5
+Graham County|State Senator - District No. 19|Unofficial Write-in	7
+Graham County|State Treasurer|Elijah Norton	7060
+Graham County|State Treasurer|Nick Mansour	3138
+Graham County|State Treasurer|Unassigned Write-in	12
+Graham County|State Treasurer|Unofficial Write-in	12
+Graham County|Superintendent of Public Instruction|Gerard Davis	0
+Graham County|Superintendent of Public Instruction|Kimberly Yee	7087
+Graham County|Superintendent of Public Instruction|Stephen Neal Jr. 	6
+Graham County|Superintendent of Public Instruction|Teresa Leyba Ruiz	3234
+Graham County|Superintendent of Public Instruction|Unassigned Write-in	1
+Graham County|Superintendent of Public Instruction|Unofficial Write-in	11
+Graham County|U.S. Representative in Congress - District No. 2|Curtis Goodwin	13
+Graham County|U.S. Representative in Congress - District No. 2|Eli Crane	54
+Graham County|U.S. Representative in Congress - District No. 2|Jonathan Nez	664
+Graham County|U.S. Representative in Congress - District No. 2|Unassigned Write-in	1
+Graham County|U.S. Representative in Congress - District No. 2|Unofficial Write-in	0
+Graham County|U.S. Representative in Congress - District No. 6|Gary Swing	76
+Graham County|U.S. Representative in Congress - District No. 6|Jereme Lance Peters	168
+Graham County|U.S. Representative in Congress - District No. 6|JoAnna Mendoza	2483
+Graham County|U.S. Representative in Congress - District No. 6|Juan Ciscomani	6921
+Graham County|U.S. Representative in Congress - District No. 6|Michael Dorland 	2
+Graham County|U.S. Representative in Congress - District No. 6|Unassigned Write-in	0
+Graham County|U.S. Representative in Congress - District No. 6|Unofficial Write-in	11
+Greenlee County|Attorney General|Kris Mayes	876
+Greenlee County|Attorney General|Unassigned Write-in	2
+Greenlee County|Attorney General|Unofficial Write-in	0
+Greenlee County|Attorney General|Warren Petersen	1167
+Greenlee County|Corporation Commissioner|Clara Pratte	794
+Greenlee County|Corporation Commissioner|Jonathon Hill	727
+Greenlee County|Corporation Commissioner|Kevin Thompson	1114
+Greenlee County|Corporation Commissioner|Mike Cease	86
+Greenlee County|Corporation Commissioner|Ralph Heap	1025
+Greenlee County|Corporation Commissioner|Unassigned Write-in	2
+Greenlee County|Corporation Commissioner|Unofficial Write-in	0
+Greenlee County|Governor and Lieutenant Governor|Alice Novoa 	0
+Greenlee County|Governor and Lieutenant Governor|Andy Biggs (REP) / Sine Kerr (REP)	1116
+Greenlee County|Governor and Lieutenant Governor|Gertritrude Gonzalez 	0
+Greenlee County|Governor and Lieutenant Governor|Katie Hobbs (DEM) / John Giles (PND)	884
+Greenlee County|Governor and Lieutenant Governor|Risa Lombardo (GRN) / Lisa Castillo (GRN)	39
+Greenlee County|Governor and Lieutenant Governor|Teri Ann Hourihan (NOL) / Angela Harrolle Mohan (PND)	27
+Greenlee County|Governor and Lieutenant Governor|Unassigned Write-in	1
+Greenlee County|Governor and Lieutenant Governor|Unofficial Write-in	0
+Greenlee County|PROPOSITION 141|NO	912
+Greenlee County|PROPOSITION 141|YES	1083
+Greenlee County|PROPOSITION 142|NO	1133
+Greenlee County|PROPOSITION 142|YES	876
+Greenlee County|PROPOSITION 144|NO	902
+Greenlee County|PROPOSITION 144|YES	1135
+Greenlee County|PROPOSITION 316|NO	670
+Greenlee County|PROPOSITION 316|YES	1337
+Greenlee County|PROPOSITION 317|NO	645
+Greenlee County|PROPOSITION 317|YES	1385
+Greenlee County|PROPOSITION 318|NO	600
+Greenlee County|PROPOSITION 318|YES	1435
+Greenlee County|PROPOSITION 319|NO	762
+Greenlee County|PROPOSITION 319|YES	1266
+Greenlee County|PROPOSITION 320|NO	1023
+Greenlee County|PROPOSITION 320|YES	979
+Greenlee County|Secretary of State|Adrian Fontes	852
+Greenlee County|Secretary of State|Alexander Kolodin	1133
+Greenlee County|Secretary of State|Duwayne Collier	51
+Greenlee County|Secretary of State|Unassigned Write-in	0
+Greenlee County|Secretary of State|Unofficial Write-in	0
+Greenlee County|Shall Judge Christopher O’Neil, Judge of the Court of Appeals Division II, be retained in office?|Be retained NO	421
+Greenlee County|Shall Judge Christopher O’Neil, Judge of the Court of Appeals Division II, be retained in office?|Be retained YES	1314
+Greenlee County|Shall Judge Karl Eppich, Judge of the Court of Appeals Division II, be retained in office?|Be retained NO	448
+Greenlee County|Shall Judge Karl Eppich, Judge of the Court of Appeals Division II, be retained in office?|Be retained YES	1298
+Greenlee County|Shall Judge Lacey Stover Gard, Judge of the Court of Appeals Division II, be retained in office?|Be retained NO	444
+Greenlee County|Shall Judge Lacey Stover Gard, Judge of the Court of Appeals Division II, be retained in office?|Be retained YES	1301
+Greenlee County|Shall Justice John Lopez IV, Justice of the Supreme Court be retained in office?|Be retained NO	468
+Greenlee County|Shall Justice John Lopez IV, Justice of the Supreme Court be retained in office?|Be retained YES	1302
+Greenlee County|State Mine Inspector|Brian Matlock	831
+Greenlee County|State Mine Inspector|Unassigned Write-in	1
+Greenlee County|State Mine Inspector|Unofficial Write-in	0
+Greenlee County|State Mine Inspector|Walter "Les" Presmyk	1200
+Greenlee County|State Representative - District No. 19|Aiden Nicholette Swallow	697
+Greenlee County|State Representative - District No. 19|David Gowan	1125
+Greenlee County|State Representative - District No. 19|Jackie O'Donnell Anderson	777
+Greenlee County|State Representative - District No. 19|Lupe Diaz	1053
+Greenlee County|State Representative - District No. 19|Unassigned Write-in	4
+Greenlee County|State Representative - District No. 19|Unofficial Write-in	0
+Greenlee County|State Senator - District No. 19|Bob Karp	802
+Greenlee County|State Senator - District No. 19|Gail Griffin	1238
+Greenlee County|State Senator - District No. 19|Unassigned Write-in	3
+Greenlee County|State Senator - District No. 19|Unofficial Write-in	0
+Greenlee County|State Treasurer|Elijah Norton	1195
+Greenlee County|State Treasurer|Nick Mansour	827
+Greenlee County|State Treasurer|Unassigned Write-in	3
+Greenlee County|State Treasurer|Unofficial Write-in	0
+Greenlee County|Superintendent of Public Instruction|Gerard Davis	0
+Greenlee County|Superintendent of Public Instruction|Kimberly Yee	1174
+Greenlee County|Superintendent of Public Instruction|Stephen Neal Jr. 	0
+Greenlee County|Superintendent of Public Instruction|Teresa Leyba Ruiz	867
+Greenlee County|Superintendent of Public Instruction|Unassigned Write-in	2
+Greenlee County|Superintendent of Public Instruction|Unofficial Write-in	0
+Greenlee County|U.S. Representative in Congress - District No. 6|Gary Swing	21
+Greenlee County|U.S. Representative in Congress - District No. 6|Jereme Lance Peters	35
+Greenlee County|U.S. Representative in Congress - District No. 6|JoAnna Mendoza	824
+Greenlee County|U.S. Representative in Congress - District No. 6|Juan Ciscomani	1181
+Greenlee County|U.S. Representative in Congress - District No. 6|Michael Dorland 	0
+Greenlee County|U.S. Representative in Congress - District No. 6|Unassigned Write-in	1
+Greenlee County|U.S. Representative in Congress - District No. 6|Unofficial Write-in	0
+La Paz County|Attorney General|Kris Mayes	1726
+La Paz County|Attorney General|Unassigned Write-in	6
+La Paz County|Attorney General|Unofficial Write-in	0
+La Paz County|Attorney General|Warren Petersen	3508
+La Paz County|Corporation Commissioner|Clara Pratte	1485
+La Paz County|Corporation Commissioner|Jonathon Hill	1362
+La Paz County|Corporation Commissioner|Kevin Thompson	3214
+La Paz County|Corporation Commissioner|Mike Cease	161
+La Paz County|Corporation Commissioner|Ralph Heap	2927
+La Paz County|Corporation Commissioner|Unassigned Write-in	8
+La Paz County|Corporation Commissioner|Unofficial Write-in	0
+La Paz County|Governor and Lieutenant Governor|Alice Novoa 	0
+La Paz County|Governor and Lieutenant Governor|Andy Biggs (REP) / Sine Kerr (REP)	3392
+La Paz County|Governor and Lieutenant Governor|Gertritrude Gonzalez 	0
+La Paz County|Governor and Lieutenant Governor|Katie Hobbs (DEM) / John Giles (PND)	1758
+La Paz County|Governor and Lieutenant Governor|Risa Lombardo (GRN) / Lisa Castillo (GRN)	48
+La Paz County|Governor and Lieutenant Governor|Teri Ann Hourihan (NOL) / Angela Harrolle Mohan (PND)	74
+La Paz County|Governor and Lieutenant Governor|Unassigned Write-in	0
+La Paz County|Governor and Lieutenant Governor|Unofficial Write-in	5
+La Paz County|PROPOSITION 141|NO	1909
+La Paz County|PROPOSITION 141|YES	3072
+La Paz County|PROPOSITION 142|NO	2528
+La Paz County|PROPOSITION 142|YES	2402
+La Paz County|PROPOSITION 144|NO	1663
+La Paz County|PROPOSITION 144|YES	3459
+La Paz County|PROPOSITION 316|NO	1386
+La Paz County|PROPOSITION 316|YES	3664
+La Paz County|PROPOSITION 317|NO	1163
+La Paz County|PROPOSITION 317|YES	3948
+La Paz County|PROPOSITION 318|NO	1100
+La Paz County|PROPOSITION 318|YES	4004
+La Paz County|PROPOSITION 319|NO	1737
+La Paz County|PROPOSITION 319|YES	3329
+La Paz County|PROPOSITION 320|NO	1766
+La Paz County|PROPOSITION 320|YES	3150
+La Paz County|Secretary of State|Adrian Fontes	1667
+La Paz County|Secretary of State|Alexander Kolodin	3474
+La Paz County|Secretary of State|Duwayne Collier	98
+La Paz County|Secretary of State|Unassigned Write-in	5
+La Paz County|Secretary of State|Unofficial Write-in	0
+La Paz County|Shall Justice John Lopez IV, Justice of the Supreme Court be retained in office?|Be retained NO	1054
+La Paz County|Shall Justice John Lopez IV, Justice of the Supreme Court be retained in office?|Be retained YES	3059
+La Paz County|State Mine Inspector|Brian Matlock	1613
+La Paz County|State Mine Inspector|Unassigned Write-in	11
+La Paz County|State Mine Inspector|Unofficial Write-in	0
+La Paz County|State Mine Inspector|Walter "Les" Presmyk	3565
+La Paz County|State Representative - District No. 30|Brian McMahan	1658
+La Paz County|State Representative - District No. 30|David Rose	3114
+La Paz County|State Representative - District No. 30|Mike Gannuscio	2900
+La Paz County|State Representative - District No. 30|Unassigned Write-in	25
+La Paz County|State Representative - District No. 30|Unofficial Write-in	0
+La Paz County|State Senator - District No. 30|Leo Biasiucci	3933
+La Paz County|State Senator - District No. 30|Unassigned Write-in	102
+La Paz County|State Senator - District No. 30|Unofficial Write-in	0
+La Paz County|State Treasurer|Elijah Norton	3574
+La Paz County|State Treasurer|Nick Mansour	1637
+La Paz County|State Treasurer|Unassigned Write-in	8
+La Paz County|State Treasurer|Unofficial Write-in	0
+La Paz County|Superintendent of Public Instruction|Gerard Davis	1
+La Paz County|Superintendent of Public Instruction|Kimberly Yee	3577
+La Paz County|Superintendent of Public Instruction|Stephen Neal Jr. 	2
+La Paz County|Superintendent of Public Instruction|Teresa Leyba Ruiz	1624
+La Paz County|Superintendent of Public Instruction|Unassigned Write-in	0
+La Paz County|Superintendent of Public Instruction|Unofficial Write-in	10
+La Paz County|U.S. Representative in Congress - District No. 9|Danielle "Dani" Sterbinsky	1637
+La Paz County|U.S. Representative in Congress - District No. 9|G. Seville Hatch 	1
+La Paz County|U.S. Representative in Congress - District No. 9|Paul Gosar	3560
+La Paz County|U.S. Representative in Congress - District No. 9|Unassigned Write-in	0
+La Paz County|U.S. Representative in Congress - District No. 9|Unofficial Write-in	5
+La Paz County|U.S. Representative in Congress - District No. 9|William Perry	4
+Maricopa County|Attorney General|Kris Mayes	862142
+Maricopa County|Attorney General|Unassigned Write-in	0
+Maricopa County|Attorney General|Unofficial Write-in	1005
+Maricopa County|Attorney General|Warren Petersen	647113
+Maricopa County|Corporation Commissioner|Clara Pratte	782790
+Maricopa County|Corporation Commissioner|Jonathon Hill	755729
+Maricopa County|Corporation Commissioner|Kevin Thompson	629345
+Maricopa County|Corporation Commissioner|Mike Cease	41104
+Maricopa County|Corporation Commissioner|Ralph Heap	595272
+Maricopa County|Corporation Commissioner|Unassigned Write-in	0
+Maricopa County|Corporation Commissioner|Unofficial Write-in	1117
+Maricopa County|Governor and Lieutenant Governor|Alice Novoa 	7
+Maricopa County|Governor and Lieutenant Governor|Andy Biggs (REP) / Sine Kerr (REP)	627708
+Maricopa County|Governor and Lieutenant Governor|Gertritrude Gonzalez 	4
+Maricopa County|Governor and Lieutenant Governor|Katie Hobbs (DEM) / John Giles (PND)	875794
+Maricopa County|Governor and Lieutenant Governor|Risa Lombardo (GRN) / Lisa Castillo (GRN)	12750
+Maricopa County|Governor and Lieutenant Governor|Teri Ann Hourihan (NOL) / Angela Harrolle Mohan (PND)	12565
+Maricopa County|Governor and Lieutenant Governor|Unassigned Write-in	0
+Maricopa County|Governor and Lieutenant Governor|Unofficial Write-in	994
+Maricopa County|PROPOSITION 141|NO	722394
+Maricopa County|PROPOSITION 141|YES	715675
+Maricopa County|PROPOSITION 142|NO	873834
+Maricopa County|PROPOSITION 142|YES	571784
+Maricopa County|PROPOSITION 144|NO	810108
+Maricopa County|PROPOSITION 144|YES	660467
+Maricopa County|PROPOSITION 316|NO	566006
+Maricopa County|PROPOSITION 316|YES	894343
+Maricopa County|PROPOSITION 317|NO	664636
+Maricopa County|PROPOSITION 317|YES	802694
+Maricopa County|PROPOSITION 318|NO	633722
+Maricopa County|PROPOSITION 318|YES	838292
+Maricopa County|PROPOSITION 319|NO	531848
+Maricopa County|PROPOSITION 319|YES	931777
+Maricopa County|PROPOSITION 320|NO	758450
+Maricopa County|PROPOSITION 320|YES	679520
+Maricopa County|Secretary of State|Adrian Fontes	861920
+Maricopa County|Secretary of State|Alexander Kolodin	634939
+Maricopa County|Secretary of State|Duwayne Collier	20195
+Maricopa County|Secretary of State|Unassigned Write-in	0
+Maricopa County|Secretary of State|Unofficial Write-in	662
+Maricopa County|Shall Judge Andrew Jacobs, Judge of the Court of Appeals Division I, be retained in office?|Be retained NO	379960
+Maricopa County|Shall Judge Andrew Jacobs, Judge of the Court of Appeals Division I, be retained in office?|Be retained YES	641916
+Maricopa County|Shall Judge Anni Hill Foster, Judge of the Court of Appeals Division I, be retained in office?|Be retained NO	525834
+Maricopa County|Shall Judge Anni Hill Foster, Judge of the Court of Appeals Division I, be retained in office?|Be retained YES	521612
+Maricopa County|Shall Judge Daniel  Kiley , Judge of the Court of Appeals Division I, be retained in office?|Be retained NO	363526
+Maricopa County|Shall Judge Daniel  Kiley , Judge of the Court of Appeals Division I, be retained in office?|Be retained YES	625725
+Maricopa County|Shall Judge David Weinzweig, Judge of the Court of Appeals Division I, be retained in office?|Be retained NO	492072
+Maricopa County|Shall Judge David Weinzweig, Judge of the Court of Appeals Division I, be retained in office?|Be retained YES	549271
+Maricopa County|Shall Judge James Morse Jr., Judge of the Court of Appeals Division I, be retained in office?|Be retained NO	409102
+Maricopa County|Shall Judge James Morse Jr., Judge of the Court of Appeals Division I, be retained in office?|Be retained YES	599930
+Maricopa County|Shall Judge Jennifer Perkins, Judge of the Court of Appeals Division I, be retained in office?|Be retained NO	474404
+Maricopa County|Shall Judge Jennifer Perkins, Judge of the Court of Appeals Division I, be retained in office?|Be retained YES	573345
+Maricopa County|Shall Judge Michael Catlett, Judge of the Court of Appeals Division I, be retained in office?|Be retained NO	388267
+Maricopa County|Shall Judge Michael Catlett, Judge of the Court of Appeals Division I, be retained in office?|Be retained YES	628163
+Maricopa County|Shall Judge Randall Howe, Judge of the Court of Appeals Division I, be retained in office?|Be retained NO	301757
+Maricopa County|Shall Judge Randall Howe, Judge of the Court of Appeals Division I, be retained in office?|Be retained YES	686939
+Maricopa County|Shall Justice John Lopez IV, Justice of the Supreme Court be retained in office?|Be retained NO	519929
+Maricopa County|Shall Justice John Lopez IV, Justice of the Supreme Court be retained in office?|Be retained YES	618249
+Maricopa County|State Mine Inspector|Brian Matlock	793307
+Maricopa County|State Mine Inspector|Unassigned Write-in	0
+Maricopa County|State Mine Inspector|Unofficial Write-in	1483
+Maricopa County|State Mine Inspector|Walter "Les" Presmyk	674593
+Maricopa County|State Representative - District No.  2|Justin Wilmeth	32268
+Maricopa County|State Representative - District No.  2|Paul Carver	29770
+Maricopa County|State Representative - District No.  2|Stephanie Simacek	44096
+Maricopa County|State Representative - District No.  2|Unassigned Write-in	0
+Maricopa County|State Representative - District No.  2|Unofficial Write-in	364
+Maricopa County|State Representative - District No.  3|Cody Reim	72537
+Maricopa County|State Representative - District No.  3|George Khalaf	70570
+Maricopa County|State Representative - District No.  3|John Skirbst	1722
+Maricopa County|State Representative - District No.  3|Julie Gable	51489
+Maricopa County|State Representative - District No.  3|Richard "Rick" Robert Spargo	46560
+Maricopa County|State Representative - District No.  3|Unassigned Write-in	0
+Maricopa County|State Representative - District No.  3|Unofficial Write-in	96
+Maricopa County|State Representative - District No.  4|Karen Gresham	57950
+Maricopa County|State Representative - District No.  4|Matt Gress	54707
+Maricopa County|State Representative - District No.  4|Pamela Carter	50383
+Maricopa County|State Representative - District No.  4|Tammy Caputi	58212
+Maricopa County|State Representative - District No.  4|Unassigned Write-in	0
+Maricopa County|State Representative - District No.  4|Unofficial Write-in	99
+Maricopa County|State Representative - District No.  5|Aaron Márquez	51325
+Maricopa County|State Representative - District No.  5|Sarah Liguori	54077
+Maricopa County|State Representative - District No.  5|Unassigned Write-in	0
+Maricopa County|State Representative - District No.  5|Unofficial Write-in	1710
+Maricopa County|State Representative - District No.  8|Brian Garcia	41080
+Maricopa County|State Representative - District No.  8|Donald Hawker	19482
+Maricopa County|State Representative - District No.  8|Janeen Connolly	41518
+Maricopa County|State Representative - District No.  8|Unassigned Write-in	0
+Maricopa County|State Representative - District No.  8|Unofficial Write-in	291
+Maricopa County|State Representative - District No.  9|Bradley D. Bettencourt	23864
+Maricopa County|State Representative - District No.  9|Jacob D.  Martinez	33947
+Maricopa County|State Representative - District No.  9|Lorena Austin	34030
+Maricopa County|State Representative - District No.  9|Unassigned Write-in	0
+Maricopa County|State Representative - District No.  9|Unofficial Write-in	386
+Maricopa County|State Representative - District No. 10|Brian Calaway	33959
+Maricopa County|State Representative - District No. 10|David Scott	2842
+Maricopa County|State Representative - District No. 10|Helen Hunter	35791
+Maricopa County|State Representative - District No. 10|James Rogers	41927
+Maricopa County|State Representative - District No. 10|Justin Olson	42988
+Maricopa County|State Representative - District No. 10|Unassigned Write-in	0
+Maricopa County|State Representative - District No. 10|Unofficial Write-in	57
+Maricopa County|State Representative - District No. 11|Cesar Aleman	9589
+Maricopa County|State Representative - District No. 11|Joseph Charles Dailey	9737
+Maricopa County|State Representative - District No. 11|Junelle Cavero	40358
+Maricopa County|State Representative - District No. 11|Oscar De Los Santos	41893
+Maricopa County|State Representative - District No. 11|Unassigned Write-in	0
+Maricopa County|State Representative - District No. 11|Unofficial Write-in	76
+Maricopa County|State Representative - District No. 12|Armando Montero	55376
+Maricopa County|State Representative - District No. 12|David Richardson	34449
+Maricopa County|State Representative - District No. 12|Stacey Travers	56419
+Maricopa County|State Representative - District No. 12|Unassigned Write-in	0
+Maricopa County|State Representative - District No. 12|Unofficial Write-in	387
+Maricopa County|State Representative - District No. 13|Jacob Weinberg	46405
+Maricopa County|State Representative - District No. 13|Janet Weninger	37722
+Maricopa County|State Representative - District No. 13|Kevin Hartke	40754
+Maricopa County|State Representative - District No. 13|Racquel "Rockee" Armstrong	46945
+Maricopa County|State Representative - District No. 13|Unassigned Write-in	0
+Maricopa County|State Representative - District No. 13|Unofficial Write-in	85
+Maricopa County|State Representative - District No. 14|Laurin Hendrix	43582
+Maricopa County|State Representative - District No. 14|Mary Rose	46344
+Maricopa County|State Representative - District No. 14|Tyler Andrew Farnsworth	45190
+Maricopa County|State Representative - District No. 14|Unassigned Write-in	0
+Maricopa County|State Representative - District No. 14|Unofficial Write-in	464
+Maricopa County|State Representative - District No. 15|Michael Way	35267
+Maricopa County|State Representative - District No. 15|Neal Carter	33905
+Maricopa County|State Representative - District No. 15|Unassigned Write-in	0
+Maricopa County|State Representative - District No. 15|Unofficial Write-in	1619
+Maricopa County|State Representative - District No. 16|Chris Lopez	52
+Maricopa County|State Representative - District No. 16|Julia Romero Gusse	358
+Maricopa County|State Representative - District No. 16|Teresa Martinez	73
+Maricopa County|State Representative - District No. 16|Unassigned Write-in	0
+Maricopa County|State Representative - District No. 16|Unofficial Write-in	3
+Maricopa County|State Representative - District No. 22|Betsy Munoz	34079
+Maricopa County|State Representative - District No. 22|Elda Luna-Nájera	33335
+Maricopa County|State Representative - District No. 22|Unassigned Write-in	0
+Maricopa County|State Representative - District No. 22|Unofficial Write-in	1801
+Maricopa County|State Representative - District No. 23|Emilia Cortez	13541
+Maricopa County|State Representative - District No. 23|Gary Garcia Snyder	9563
+Maricopa County|State Representative - District No. 23|Mariana Sandoval	13701
+Maricopa County|State Representative - District No. 23|Michele Peña	10783
+Maricopa County|State Representative - District No. 23|Unassigned Write-in	0
+Maricopa County|State Representative - District No. 23|Unofficial Write-in	40
+Maricopa County|State Representative - District No. 24|Alberto Flores	26077
+Maricopa County|State Representative - District No. 24|Delores McLaughlin	9979
+Maricopa County|State Representative - District No. 24|Lisbeth Arescurenaga	25156
+Maricopa County|State Representative - District No. 24|Unassigned Write-in	0
+Maricopa County|State Representative - District No. 24|Unofficial Write-in	164
+Maricopa County|State Representative - District No. 25|Michael Carbone	31095
+Maricopa County|State Representative - District No. 25|Nickolas "Nick" Kupper	28825
+Maricopa County|State Representative - District No. 25|Tiffany Byrne	30050
+Maricopa County|State Representative - District No. 25|Unassigned Write-in	0
+Maricopa County|State Representative - District No. 25|Unofficial Write-in	309
+Maricopa County|State Representative - District No. 26|Cesar Aguilar	26294
+Maricopa County|State Representative - District No. 26|Frank Roberts	7354
+Maricopa County|State Representative - District No. 26|Hector Gomez	1283
+Maricopa County|State Representative - District No. 26|Jonathan McKenna	6953
+Maricopa County|State Representative - District No. 26|Quantá Crews	24039
+Maricopa County|State Representative - District No. 26|Unassigned Write-in	0
+Maricopa County|State Representative - District No. 26|Unofficial Write-in	34
+Maricopa County|State Representative - District No. 27|Deborah Howard	39878
+Maricopa County|State Representative - District No. 27|Lisa Fink	33541
+Maricopa County|State Representative - District No. 27|Tony Rivero	33223
+Maricopa County|State Representative - District No. 27|Unassigned Write-in	0
+Maricopa County|State Representative - District No. 27|Unofficial Write-in	381
+Maricopa County|State Representative - District No. 28|Barbara Fike	45474
+Maricopa County|State Representative - District No. 28|Beverly Pingerelli	61107
+Maricopa County|State Representative - District No. 28|David Livingston	61568
+Maricopa County|State Representative - District No. 28|Marc Graham	43836
+Maricopa County|State Representative - District No. 28|Unassigned Write-in	0
+Maricopa County|State Representative - District No. 28|Unofficial Write-in	96
+Maricopa County|State Representative - District No. 29|Christine Marie Scianna	44302
+Maricopa County|State Representative - District No. 29|James Taylor	41921
+Maricopa County|State Representative - District No. 29|Steve Montenegro	43319
+Maricopa County|State Representative - District No. 29|Unassigned Write-in	0
+Maricopa County|State Representative - District No. 29|Unofficial Write-in	464
+Maricopa County|State Representative - District No. 30|Brian McMahan	925
+Maricopa County|State Representative - District No. 30|David Rose	2097
+Maricopa County|State Representative - District No. 30|Mike Gannuscio	2324
+Maricopa County|State Representative - District No. 30|Unassigned Write-in	0
+Maricopa County|State Representative - District No. 30|Unofficial Write-in	15
+Maricopa County|State Senator - District No.  2|Amelia Gallitano	43581
+Maricopa County|State Senator - District No.  2|Shawnna Bolick	34197
+Maricopa County|State Senator - District No.  2|Unassigned Write-in	0
+Maricopa County|State Senator - District No.  2|Unofficial Write-in	76
+Maricopa County|State Senator - District No.  3|Frank Bertone	2
+Maricopa County|State Senator - District No.  3|Jeffrey Fortney	50768
+Maricopa County|State Senator - District No.  3|John Kavanagh	79118
+Maricopa County|State Senator - District No.  3|Unassigned Write-in	65
+Maricopa County|State Senator - District No.  3|Unofficial Write-in	29
+Maricopa County|State Senator - District No.  4|Aaron Lieberman	61490
+Maricopa County|State Senator - District No.  4|Carine Werner	55853
+Maricopa County|State Senator - District No.  4|Unassigned Write-in	0
+Maricopa County|State Senator - District No.  4|Unofficial Write-in	93
+Maricopa County|State Senator - District No.  5|Christine Marsh	60626
+Maricopa County|State Senator - District No.  5|Jason LaForest	10843
+Maricopa County|State Senator - District No.  5|Unassigned Write-in	0
+Maricopa County|State Senator - District No.  5|Unofficial Write-in	464
+Maricopa County|State Senator - District No.  8|Bill Loughrige	19523
+Maricopa County|State Senator - District No.  8|Lauren Kuby	45760
+Maricopa County|State Senator - District No.  8|Unassigned Write-in	0
+Maricopa County|State Senator - District No.  8|Unofficial Write-in	71
+Maricopa County|State Senator - District No.  9|Bridget Fitzgibbons	23905
+Maricopa County|State Senator - District No.  9|Kiana Maria Sears	36666
+Maricopa County|State Senator - District No.  9|Unassigned Write-in	0
+Maricopa County|State Senator - District No.  9|Unofficial Write-in	55
+Maricopa County|State Senator - District No. 10|Blair Moses	36516
+Maricopa County|State Senator - District No. 10|David Christian Farnsworth	44514
+Maricopa County|State Senator - District No. 10|Nick Fierro	3189
+Maricopa County|State Senator - District No. 10|Unassigned Write-in	0
+Maricopa County|State Senator - District No. 10|Unofficial Write-in	39
+Maricopa County|State Senator - District No. 11|Catherine Miranda	45478
+Maricopa County|State Senator - District No. 11|Joshua Ayala	10730
+Maricopa County|State Senator - District No. 11|Unassigned Write-in	0
+Maricopa County|State Senator - District No. 11|Unofficial Write-in	64
+Maricopa County|State Senator - District No. 12|Anthony Jason Ramirez	25319
+Maricopa County|State Senator - District No. 12|Gary Hatch	194
+Maricopa County|State Senator - District No. 12|Patricia "Patty" Contreras	61168
+Maricopa County|State Senator - District No. 12|Unassigned Write-in	0
+Maricopa County|State Senator - District No. 12|Unofficial Write-in	468
+Maricopa County|State Senator - District No. 13|Julie Willoughby	41224
+Maricopa County|State Senator - District No. 13|Kristie O'Brien	50337
+Maricopa County|State Senator - District No. 13|Unassigned Write-in	0
+Maricopa County|State Senator - District No. 13|Unofficial Write-in	59
+Maricopa County|State Senator - District No. 14|Mylie Biggs	46058
+Maricopa County|State Senator - District No. 14|Stephanie Walsh	47987
+Maricopa County|State Senator - District No. 14|Unassigned Write-in	0
+Maricopa County|State Senator - District No. 14|Unofficial Write-in	87
+Maricopa County|State Senator - District No. 15|Jake Hoffman	35745
+Maricopa County|State Senator - District No. 15|Jayme Accalia	26205
+Maricopa County|State Senator - District No. 15|Unassigned Write-in	0
+Maricopa County|State Senator - District No. 15|Unofficial Write-in	70
+Maricopa County|State Senator - District No. 16|Elaine Aldrete	360
+Maricopa County|State Senator - District No. 16|Thomas "T.J." Shope	51
+Maricopa County|State Senator - District No. 16|Unassigned Write-in	0
+Maricopa County|State Senator - District No. 16|Unofficial Write-in	2
+Maricopa County|State Senator - District No. 22|Eva Diaz	41425
+Maricopa County|State Senator - District No. 22|Unassigned Write-in	0
+Maricopa County|State Senator - District No. 22|Unofficial Write-in	1264
+Maricopa County|State Senator - District No. 23|Brian Fernandez	14756
+Maricopa County|State Senator - District No. 23|Michelle Altherr	11515
+Maricopa County|State Senator - District No. 23|Unassigned Write-in	0
+Maricopa County|State Senator - District No. 23|Unofficial Write-in	25
+Maricopa County|State Senator - District No. 24|Analise Ortiz	29257
+Maricopa County|State Senator - District No. 24|Frank Steele	9733
+Maricopa County|State Senator - District No. 24|Unassigned Write-in	0
+Maricopa County|State Senator - District No. 24|Unofficial Write-in	45
+Maricopa County|State Senator - District No. 25|Laura Huber	29879
+Maricopa County|State Senator - District No. 25|Timothy "Tim" Dunn	33720
+Maricopa County|State Senator - District No. 25|Unassigned Write-in	0
+Maricopa County|State Senator - District No. 25|Unofficial Write-in	45
+Maricopa County|State Senator - District No. 26|Flavio Bravo	27913
+Maricopa County|State Senator - District No. 26|Jim Bishop	7972
+Maricopa County|State Senator - District No. 26|Unassigned Write-in	0
+Maricopa County|State Senator - District No. 26|Unofficial Write-in	48
+Maricopa County|State Senator - District No. 27|Kevin Payne	35163
+Maricopa County|State Senator - District No. 27|Kyle Clayton	39694
+Maricopa County|State Senator - District No. 27|Unassigned Write-in	0
+Maricopa County|State Senator - District No. 27|Unofficial Write-in	77
+Maricopa County|State Senator - District No. 28|Frank Carroll	65361
+Maricopa County|State Senator - District No. 28|Michael Braun	47284
+Maricopa County|State Senator - District No. 28|Unassigned Write-in	0
+Maricopa County|State Senator - District No. 28|Unofficial Write-in	86
+Maricopa County|State Senator - District No. 29|Eric Stafford	44370
+Maricopa County|State Senator - District No. 29|Janae Shamp	46738
+Maricopa County|State Senator - District No. 29|Unassigned Write-in	0
+Maricopa County|State Senator - District No. 29|Unofficial Write-in	82
+Maricopa County|State Senator - District No. 30|Leo Biasiucci	2729
+Maricopa County|State Senator - District No. 30|Unassigned Write-in	0
+Maricopa County|State Senator - District No. 30|Unofficial Write-in	68
+Maricopa County|State Treasurer|Elijah Norton	664794
+Maricopa County|State Treasurer|Nick Mansour	827632
+Maricopa County|State Treasurer|Unassigned Write-in	0
+Maricopa County|State Treasurer|Unofficial Write-in	1129
+Maricopa County|Superintendent of Public Instruction|Gerard Davis	56
+Maricopa County|Superintendent of Public Instruction|Kimberly Yee	677474
+Maricopa County|Superintendent of Public Instruction|Stephen Neal Jr. 	323
+Maricopa County|Superintendent of Public Instruction|Teresa Leyba Ruiz	816371
+Maricopa County|Superintendent of Public Instruction|Unassigned Write-in	0
+Maricopa County|Superintendent of Public Instruction|Unofficial Write-in	1186
+Maricopa County|U.S. Representative in Congress - District No. 1|Amish Shah	184534
+Maricopa County|U.S. Representative in Congress - District No. 1|Dev Gupta 	12
+Maricopa County|U.S. Representative in Congress - District No. 1|Gage Dylan Thunder	10
+Maricopa County|U.S. Representative in Congress - District No. 1|Monica Alponte	7649
+Maricopa County|U.S. Representative in Congress - District No. 1|Thomas "Jay" Feely IV	160244
+Maricopa County|U.S. Representative in Congress - District No. 1|Unassigned Write-in	182
+Maricopa County|U.S. Representative in Congress - District No. 1|Unofficial Write-in	65
+Maricopa County|U.S. Representative in Congress - District No. 2|Curtis Goodwin	36
+Maricopa County|U.S. Representative in Congress - District No. 2|Eli Crane	43
+Maricopa County|U.S. Representative in Congress - District No. 2|Jonathan Nez	348
+Maricopa County|U.S. Representative in Congress - District No. 2|Unassigned Write-in	0
+Maricopa County|U.S. Representative in Congress - District No. 2|Unofficial Write-in	1
+Maricopa County|U.S. Representative in Congress - District No. 3|Alan Aversa	8998
+Maricopa County|U.S. Representative in Congress - District No. 3|David Redkey	7713
+Maricopa County|U.S. Representative in Congress - District No. 3|Jacob Parkman	1622
+Maricopa County|U.S. Representative in Congress - District No. 3|Unassigned Write-in	0
+Maricopa County|U.S. Representative in Congress - District No. 3|Unofficial Write-in	1655
+Maricopa County|U.S. Representative in Congress - District No. 3|Yassamin Ansari	129304
+Maricopa County|U.S. Representative in Congress - District No. 4|Greg Stanton	157987
+Maricopa County|U.S. Representative in Congress - District No. 4|Steven Sanders 	53
+Maricopa County|U.S. Representative in Congress - District No. 4|Tisha Benoit	5944
+Maricopa County|U.S. Representative in Congress - District No. 4|Unassigned Write-in	0
+Maricopa County|U.S. Representative in Congress - District No. 4|Unofficial Write-in	504
+Maricopa County|U.S. Representative in Congress - District No. 4|Zuhdi Jasser	89331
+Maricopa County|U.S. Representative in Congress - District No. 5|Elizabeth Lee	130772
+Maricopa County|U.S. Representative in Congress - District No. 5|Mark Lamb	132378
+Maricopa County|U.S. Representative in Congress - District No. 5|Unassigned Write-in	0
+Maricopa County|U.S. Representative in Congress - District No. 5|Unofficial Write-in	458
+Maricopa County|U.S. Representative in Congress - District No. 7|Adelita Grijalva	20397
+Maricopa County|U.S. Representative in Congress - District No. 7|Daniel Francis Butierez Sr.	6864
+Maricopa County|U.S. Representative in Congress - District No. 7|Unassigned Write-in	0
+Maricopa County|U.S. Representative in Congress - District No. 7|Unofficial Write-in	32
+Maricopa County|U.S. Representative in Congress - District No. 8|Abraham "Abe" Hamadeh	146302
+Maricopa County|U.S. Representative in Congress - District No. 8|Bernadette Greene-Placentia	139242
+Maricopa County|U.S. Representative in Congress - District No. 8|Unassigned Write-in	0
+Maricopa County|U.S. Representative in Congress - District No. 8|Unofficial Write-in	597
+Maricopa County|U.S. Representative in Congress - District No. 9|Danielle "Dani" Sterbinsky	91240
+Maricopa County|U.S. Representative in Congress - District No. 9|G. Seville Hatch 	14
+Maricopa County|U.S. Representative in Congress - District No. 9|Paul Gosar	87970
+Maricopa County|U.S. Representative in Congress - District No. 9|Unassigned Write-in	0
+Maricopa County|U.S. Representative in Congress - District No. 9|Unofficial Write-in	224
+Maricopa County|U.S. Representative in Congress - District No. 9|William Perry	20
+Mohave County|Attorney General|Kris Mayes	20556
+Mohave County|Attorney General|Unassigned Write-in	52
+Mohave County|Attorney General|Unofficial Write-in	0
+Mohave County|Attorney General|Warren Petersen	56827
+Mohave County|Corporation Commissioner|Clara Pratte	17884
+Mohave County|Corporation Commissioner|Jonathon Hill	16532
+Mohave County|Corporation Commissioner|Kevin Thompson	52700
+Mohave County|Corporation Commissioner|Mike Cease	1819
+Mohave County|Corporation Commissioner|Ralph Heap	48551
+Mohave County|Corporation Commissioner|Unassigned Write-in	61
+Mohave County|Corporation Commissioner|Unofficial Write-in	0
+Mohave County|Governor and Lieutenant Governor|Alice Novoa 	0
+Mohave County|Governor and Lieutenant Governor|Andy Biggs (REP) / Sine Kerr (REP)	55381
+Mohave County|Governor and Lieutenant Governor|Gertritrude Gonzalez 	0
+Mohave County|Governor and Lieutenant Governor|Katie Hobbs (DEM) / John Giles (PND)	21128
+Mohave County|Governor and Lieutenant Governor|Risa Lombardo (GRN) / Lisa Castillo (GRN)	798
+Mohave County|Governor and Lieutenant Governor|Teri Ann Hourihan (NOL) / Angela Harrolle Mohan (PND)	797
+Mohave County|Governor and Lieutenant Governor|Unassigned Write-in	0
+Mohave County|Governor and Lieutenant Governor|Unofficial Write-in	48
+Mohave County|PROPOSITION 141|NO	26985
+Mohave County|PROPOSITION 141|YES	47725
+Mohave County|PROPOSITION 142|NO	35776
+Mohave County|PROPOSITION 142|YES	39311
+Mohave County|PROPOSITION 144|NO	22044
+Mohave County|PROPOSITION 144|YES	53661
+Mohave County|PROPOSITION 316|NO	19316
+Mohave County|PROPOSITION 316|YES	56128
+Mohave County|PROPOSITION 317|NO	15857
+Mohave County|PROPOSITION 317|YES	60065
+Mohave County|PROPOSITION 318|NO	15131
+Mohave County|PROPOSITION 318|YES	60905
+Mohave County|PROPOSITION 319|NO	25387
+Mohave County|PROPOSITION 319|YES	50080
+Mohave County|PROPOSITION 320|NO	25535
+Mohave County|PROPOSITION 320|YES	48414
+Mohave County|Secretary of State|Adrian Fontes	19868
+Mohave County|Secretary of State|Alexander Kolodin	56500
+Mohave County|Secretary of State|Duwayne Collier	1165
+Mohave County|Secretary of State|Unassigned Write-in	39
+Mohave County|Secretary of State|Unofficial Write-in	0
+Mohave County|Shall Justice John Lopez IV, Justice of the Supreme Court be retained in office?|Be retained NO	11966
+Mohave County|Shall Justice John Lopez IV, Justice of the Supreme Court be retained in office?|Be retained YES	48419
+Mohave County|State Mine Inspector|Brian Matlock	19131
+Mohave County|State Mine Inspector|Unassigned Write-in	52
+Mohave County|State Mine Inspector|Unofficial Write-in	0
+Mohave County|State Mine Inspector|Walter "Les" Presmyk	57558
+Mohave County|State Representative - District No.  6|Brendan Trachsel	32
+Mohave County|State Representative - District No.  6|Ian Teller	122
+Mohave County|State Representative - District No.  6|Mae Peshlakai	151
+Mohave County|State Representative - District No.  6|Royce "Rj" Mark Jenkins 	2
+Mohave County|State Representative - District No.  6|Unassigned Write-in	0
+Mohave County|State Representative - District No.  6|Unofficial Write-in	0
+Mohave County|State Representative - District No. 30|Brian McMahan	20101
+Mohave County|State Representative - District No. 30|David Rose	46641
+Mohave County|State Representative - District No. 30|Mike Gannuscio	48951
+Mohave County|State Representative - District No. 30|Unassigned Write-in	231
+Mohave County|State Representative - District No. 30|Unofficial Write-in	0
+Mohave County|State Senator - District No.  6|Jamescita Peshlakai	183
+Mohave County|State Senator - District No.  6|Lloyd Johnson	67
+Mohave County|State Senator - District No.  6|Unassigned Write-in	0
+Mohave County|State Senator - District No.  6|Unofficial Write-in	0
+Mohave County|State Senator - District No. 30|Leo Biasiucci	61395
+Mohave County|State Senator - District No. 30|Unassigned Write-in	1132
+Mohave County|State Senator - District No. 30|Unofficial Write-in	0
+Mohave County|State Treasurer|Elijah Norton	57584
+Mohave County|State Treasurer|Nick Mansour	19434
+Mohave County|State Treasurer|Unassigned Write-in	76
+Mohave County|State Treasurer|Unofficial Write-in	0
+Mohave County|Superintendent of Public Instruction|Gerard Davis	3
+Mohave County|Superintendent of Public Instruction|Kimberly Yee	57574
+Mohave County|Superintendent of Public Instruction|Stephen Neal Jr. 	5
+Mohave County|Superintendent of Public Instruction|Teresa Leyba Ruiz	19448
+Mohave County|Superintendent of Public Instruction|Unassigned Write-in	0
+Mohave County|Superintendent of Public Instruction|Unofficial Write-in	88
+Mohave County|U.S. Representative in Congress - District No. 2|Curtis Goodwin	16
+Mohave County|U.S. Representative in Congress - District No. 2|Eli Crane	59
+Mohave County|U.S. Representative in Congress - District No. 2|Jonathan Nez	176
+Mohave County|U.S. Representative in Congress - District No. 2|Unassigned Write-in	1
+Mohave County|U.S. Representative in Congress - District No. 2|Unofficial Write-in	0
+Mohave County|U.S. Representative in Congress - District No. 9|Danielle "Dani" Sterbinsky	19646
+Mohave County|U.S. Representative in Congress - District No. 9|G. Seville Hatch 	4
+Mohave County|U.S. Representative in Congress - District No. 9|Paul Gosar	57744
+Mohave County|U.S. Representative in Congress - District No. 9|Unassigned Write-in	0
+Mohave County|U.S. Representative in Congress - District No. 9|Unofficial Write-in	66
+Mohave County|U.S. Representative in Congress - District No. 9|William Perry	13
+Navajo County|Attorney General|Kris Mayes	18653
+Navajo County|Attorney General|Unassigned Write-in	51
+Navajo County|Attorney General|Unofficial Write-in	0
+Navajo County|Attorney General|Warren Petersen	20433
+Navajo County|Corporation Commissioner|Clara Pratte	15143
+Navajo County|Corporation Commissioner|Jonathon Hill	15449
+Navajo County|Corporation Commissioner|Kevin Thompson	18998
+Navajo County|Corporation Commissioner|Mike Cease	1178
+Navajo County|Corporation Commissioner|Ralph Heap	17939
+Navajo County|Corporation Commissioner|Unassigned Write-in	49
+Navajo County|Corporation Commissioner|Unofficial Write-in	0
+Navajo County|Governor and Lieutenant Governor|Alice Novoa 	0
+Navajo County|Governor and Lieutenant Governor|Andy Biggs (REP) / Sine Kerr (REP)	19578
+Navajo County|Governor and Lieutenant Governor|Gertritrude Gonzalez 	0
+Navajo County|Governor and Lieutenant Governor|Katie Hobbs (DEM) / John Giles (PND)	18945
+Navajo County|Governor and Lieutenant Governor|Risa Lombardo (GRN) / Lisa Castillo (GRN)	535
+Navajo County|Governor and Lieutenant Governor|Teri Ann Hourihan (NOL) / Angela Harrolle Mohan (PND)	517
+Navajo County|Governor and Lieutenant Governor|Unassigned Write-in	2
+Navajo County|Governor and Lieutenant Governor|Unofficial Write-in	36
+Navajo County|PROPOSITION 141|NO	18296
+Navajo County|PROPOSITION 141|YES	20233
+Navajo County|PROPOSITION 142|NO	20707
+Navajo County|PROPOSITION 142|YES	17651
+Navajo County|PROPOSITION 144|NO	16614
+Navajo County|PROPOSITION 144|YES	22311
+Navajo County|PROPOSITION 316|NO	15149
+Navajo County|PROPOSITION 316|YES	23744
+Navajo County|PROPOSITION 317|NO	12944
+Navajo County|PROPOSITION 317|YES	26012
+Navajo County|PROPOSITION 318|NO	12752
+Navajo County|PROPOSITION 318|YES	26218
+Navajo County|PROPOSITION 319|NO	15874
+Navajo County|PROPOSITION 319|YES	22945
+Navajo County|PROPOSITION 320|NO	17779
+Navajo County|PROPOSITION 320|YES	19814
+Navajo County|Secretary of State|Adrian Fontes	18357
+Navajo County|Secretary of State|Alexander Kolodin	19721
+Navajo County|Secretary of State|Duwayne Collier	892
+Navajo County|Secretary of State|Unassigned Write-in	41
+Navajo County|Secretary of State|Unofficial Write-in	0
+Navajo County|Shall Justice John Lopez IV, Justice of the Supreme Court be retained in office?|Be retained NO	9570
+Navajo County|Shall Justice John Lopez IV, Justice of the Supreme Court be retained in office?|Be retained YES	23309
+Navajo County|State Mine Inspector|Brian Matlock	18066
+Navajo County|State Mine Inspector|Unassigned Write-in	91
+Navajo County|State Mine Inspector|Unofficial Write-in	0
+Navajo County|State Mine Inspector|Walter "Les" Presmyk	20474
+Navajo County|State Representative - District No.  6|Brendan Trachsel	1460
+Navajo County|State Representative - District No.  6|Ian Teller	9663
+Navajo County|State Representative - District No.  6|Mae Peshlakai	11199
+Navajo County|State Representative - District No.  6|Royce "Rj" Mark Jenkins 	40
+Navajo County|State Representative - District No.  6|Unassigned Write-in	213
+Navajo County|State Representative - District No.  6|Unofficial Write-in	60
+Navajo County|State Representative - District No.  7|David Cook Sr.	15588
+Navajo County|State Representative - District No.  7|Richard Grayson	2202
+Navajo County|State Representative - District No.  7|Samuel "Sam" Martin	5230
+Navajo County|State Representative - District No.  7|Unassigned Write-in	26
+Navajo County|State Representative - District No.  7|Unofficial Write-in	0
+Navajo County|State Representative - District No.  7|Walter "Walt" Blackman	16354
+Navajo County|State Senator - District No.  6|Jamescita Peshlakai	13150
+Navajo County|State Senator - District No.  6|Lloyd Johnson	3253
+Navajo County|State Senator - District No.  6|Unassigned Write-in	0
+Navajo County|State Senator - District No.  6|Unofficial Write-in	70
+Navajo County|State Senator - District No.  7|Michiel "Mike" Montiel	5681
+Navajo County|State Senator - District No.  7|Unassigned Write-in	0
+Navajo County|State Senator - District No.  7|Unofficial Write-in	30
+Navajo County|State Senator - District No.  7|Wendy Rogers	17232
+Navajo County|State Treasurer|Elijah Norton	20828
+Navajo County|State Treasurer|Nick Mansour	17923
+Navajo County|State Treasurer|Unassigned Write-in	75
+Navajo County|State Treasurer|Unofficial Write-in	0
+Navajo County|Superintendent of Public Instruction|Gerard Davis	0
+Navajo County|Superintendent of Public Instruction|Kimberly Yee	20887
+Navajo County|Superintendent of Public Instruction|Stephen Neal Jr. 	15
+Navajo County|Superintendent of Public Instruction|Teresa Leyba Ruiz	18033
+Navajo County|Superintendent of Public Instruction|Unassigned Write-in	12
+Navajo County|Superintendent of Public Instruction|Unofficial Write-in	53
+Navajo County|U.S. Representative in Congress - District No. 2|Curtis Goodwin	775
+Navajo County|U.S. Representative in Congress - District No. 2|Eli Crane	19733
+Navajo County|U.S. Representative in Congress - District No. 2|Jonathan Nez	19126
+Navajo County|U.S. Representative in Congress - District No. 2|Unassigned Write-in	28
+Navajo County|U.S. Representative in Congress - District No. 2|Unofficial Write-in	0
+Pima County|Attorney General|Kris Mayes	258065
+Pima County|Attorney General|Unassigned Write-in	359
+Pima County|Attorney General|Unofficial Write-in	0
+Pima County|Attorney General|Warren Petersen	142567
+Pima County|Corporation Commissioner|Clara Pratte	236778
+Pima County|Corporation Commissioner|Jonathon Hill	224236
+Pima County|Corporation Commissioner|Kevin Thompson	137850
+Pima County|Corporation Commissioner|Mike Cease	11219
+Pima County|Corporation Commissioner|Ralph Heap	124617
+Pima County|Corporation Commissioner|Unassigned Write-in	570
+Pima County|Corporation Commissioner|Unofficial Write-in	0
+Pima County|Governor and Lieutenant Governor|Alice Novoa 	1
+Pima County|Governor and Lieutenant Governor|Andy Biggs (REP) / Sine Kerr (REP)	135336
+Pima County|Governor and Lieutenant Governor|Gertritrude Gonzalez 	0
+Pima County|Governor and Lieutenant Governor|Katie Hobbs (DEM) / John Giles (PND)	261121
+Pima County|Governor and Lieutenant Governor|Risa Lombardo (GRN) / Lisa Castillo (GRN)	4484
+Pima County|Governor and Lieutenant Governor|Teri Ann Hourihan (NOL) / Angela Harrolle Mohan (PND)	3877
+Pima County|Governor and Lieutenant Governor|Unassigned Write-in	164
+Pima County|Governor and Lieutenant Governor|Unofficial Write-in	112
+Pima County|PROPOSITION 141|NO	204882
+Pima County|PROPOSITION 141|YES	181343
+Pima County|PROPOSITION 142|NO	256996
+Pima County|PROPOSITION 142|YES	132650
+Pima County|PROPOSITION 144|NO	240649
+Pima County|PROPOSITION 144|YES	152203
+Pima County|PROPOSITION 316|NO	166295
+Pima County|PROPOSITION 316|YES	222232
+Pima County|PROPOSITION 317|NO	197791
+Pima County|PROPOSITION 317|YES	189336
+Pima County|PROPOSITION 318|NO	191001
+Pima County|PROPOSITION 318|YES	198517
+Pima County|PROPOSITION 319|NO	164728
+Pima County|PROPOSITION 319|YES	222492
+Pima County|PROPOSITION 320|NO	223915
+Pima County|PROPOSITION 320|YES	158041
+Pima County|Secretary of State|Adrian Fontes	252579
+Pima County|Secretary of State|Alexander Kolodin	140773
+Pima County|Secretary of State|Duwayne Collier	6622
+Pima County|Secretary of State|Unassigned Write-in	237
+Pima County|Secretary of State|Unofficial Write-in	0
+Pima County|Shall Judge Jeffrey Sklar, Judge of the Court of Appeals Division II, be retained in office?|Be retained NO	112574
+Pima County|Shall Judge Jeffrey Sklar, Judge of the Court of Appeals Division II, be retained in office?|Be retained YES	205356
+Pima County|Shall Judge Michael Kelly, Judge of the Court of Appeals Division II, be retained in office?|Be retained NO	111308
+Pima County|Shall Judge Michael Kelly, Judge of the Court of Appeals Division II, be retained in office?|Be retained YES	206194
+Pima County|Shall Judge Sean Brearcliffe, Judge of the Court of Appeals Division II, be retained in office?|Be retained NO	147209
+Pima County|Shall Judge Sean Brearcliffe, Judge of the Court of Appeals Division II, be retained in office?|Be retained YES	179244
+Pima County|Shall Justice John Lopez IV, Justice of the Supreme Court be retained in office?|Be retained NO	142497
+Pima County|Shall Justice John Lopez IV, Justice of the Supreme Court be retained in office?|Be retained YES	187413
+Pima County|State Mine Inspector|Brian Matlock	243922
+Pima County|State Mine Inspector|Unassigned Write-in	501
+Pima County|State Mine Inspector|Unofficial Write-in	0
+Pima County|State Mine Inspector|Walter "Les" Presmyk	151545
+Pima County|State Representative - District No. 16|Chris Lopez	6252
+Pima County|State Representative - District No. 16|Julia Romero Gusse	9356
+Pima County|State Representative - District No. 16|Teresa Martinez	6135
+Pima County|State Representative - District No. 16|Unassigned Write-in	84
+Pima County|State Representative - District No. 16|Unofficial Write-in	0
+Pima County|State Representative - District No. 17|Hollace "Holly" Lyon	59591
+Pima County|State Representative - District No. 17|John Winchester	51398
+Pima County|State Representative - District No. 17|Kevin Volk	60175
+Pima County|State Representative - District No. 17|Rachel "Jones" Keshel	49169
+Pima County|State Representative - District No. 17|Unassigned Write-in	144
+Pima County|State Representative - District No. 17|Unofficial Write-in	0
+Pima County|State Representative - District No. 18|Bob Dohse	35108
+Pima County|State Representative - District No. 18|Chris Mathis	61440
+Pima County|State Representative - District No. 18|Nancy Gutierrez	65786
+Pima County|State Representative - District No. 18|Unassigned Write-in	523
+Pima County|State Representative - District No. 18|Unofficial Write-in	0
+Pima County|State Representative - District No. 19|Aiden Nicholette Swallow	16578
+Pima County|State Representative - District No. 19|David Gowan	17543
+Pima County|State Representative - District No. 19|Jackie O'Donnell Anderson	17347
+Pima County|State Representative - District No. 19|Lupe Diaz	16110
+Pima County|State Representative - District No. 19|Unassigned Write-in	52
+Pima County|State Representative - District No. 19|Unofficial Write-in	0
+Pima County|State Representative - District No. 20|Betty Villegas	41772
+Pima County|State Representative - District No. 20|Sally Ann Gonzales	42432
+Pima County|State Representative - District No. 20|Unassigned Write-in	1729
+Pima County|State Representative - District No. 20|Unofficial Write-in	0
+Pima County|State Representative - District No. 21|Christopher Kibbey	15936
+Pima County|State Representative - District No. 21|Consuelo Hernandez	28463
+Pima County|State Representative - District No. 21|Miranda Lopez	30079
+Pima County|State Representative - District No. 21|Unassigned Write-in	384
+Pima County|State Representative - District No. 21|Unofficial Write-in	0
+Pima County|State Representative - District No. 23|Emilia Cortez	7441
+Pima County|State Representative - District No. 23|Gary Garcia Snyder	2905
+Pima County|State Representative - District No. 23|Mariana Sandoval	7509
+Pima County|State Representative - District No. 23|Michele Peña	3012
+Pima County|State Representative - District No. 23|Unassigned Write-in	20
+Pima County|State Representative - District No. 23|Unofficial Write-in	0
+Pima County|State Senator - District No. 16|Elaine Aldrete	9234
+Pima County|State Senator - District No. 16|Thomas "T.J." Shope	6791
+Pima County|State Senator - District No. 16|Unassigned Write-in	16
+Pima County|State Senator - District No. 16|Unofficial Write-in	0
+Pima County|State Senator - District No. 17|Christopher King	53537
+Pima County|State Senator - District No. 17|Edgar Soto	64498
+Pima County|State Senator - District No. 17|Unassigned Write-in	133
+Pima County|State Senator - District No. 17|Unofficial Write-in	0
+Pima County|State Senator - District No. 18|Douglas Everett	35387
+Pima County|State Senator - District No. 18|Priya Sundareshan	69362
+Pima County|State Senator - District No. 18|Unassigned Write-in	131
+Pima County|State Senator - District No. 18|Unofficial Write-in	0
+Pima County|State Senator - District No. 19|Bob Karp	18283
+Pima County|State Senator - District No. 19|Gail Griffin	18652
+Pima County|State Senator - District No. 19|Unassigned Write-in	36
+Pima County|State Senator - District No. 19|Unofficial Write-in	0
+Pima County|State Senator - District No. 20|Alma Hernandez	47471
+Pima County|State Senator - District No. 20|Unassigned Write-in	2267
+Pima County|State Senator - District No. 20|Unofficial Write-in	0
+Pima County|State Senator - District No. 21|Esteban Flores	15733
+Pima County|State Senator - District No. 21|Rosanna Gabaldón	33865
+Pima County|State Senator - District No. 21|Unassigned Write-in	94
+Pima County|State Senator - District No. 21|Unofficial Write-in	0
+Pima County|State Senator - District No. 23|Brian Fernandez	8368
+Pima County|State Senator - District No. 23|Michelle Altherr	3333
+Pima County|State Senator - District No. 23|Unassigned Write-in	17
+Pima County|State Senator - District No. 23|Unofficial Write-in	0
+Pima County|State Treasurer|Elijah Norton	147519
+Pima County|State Treasurer|Nick Mansour	250752
+Pima County|State Treasurer|Unassigned Write-in	384
+Pima County|State Treasurer|Unofficial Write-in	0
+Pima County|Superintendent of Public Instruction|Gerard Davis	12
+Pima County|Superintendent of Public Instruction|Kimberly Yee	150366
+Pima County|Superintendent of Public Instruction|Stephen Neal Jr. 	35
+Pima County|Superintendent of Public Instruction|Teresa Leyba Ruiz	248047
+Pima County|Superintendent of Public Instruction|Unassigned Write-in	269
+Pima County|Superintendent of Public Instruction|Unofficial Write-in	216
+Pima County|U.S. Representative in Congress - District No. 6|Gary Swing	2405
+Pima County|U.S. Representative in Congress - District No. 6|Jereme Lance Peters	3205
+Pima County|U.S. Representative in Congress - District No. 6|JoAnna Mendoza	155834
+Pima County|U.S. Representative in Congress - District No. 6|Juan Ciscomani	111896
+Pima County|U.S. Representative in Congress - District No. 6|Michael Dorland 	26
+Pima County|U.S. Representative in Congress - District No. 6|Unassigned Write-in	167
+Pima County|U.S. Representative in Congress - District No. 6|Unofficial Write-in	104
+Pima County|U.S. Representative in Congress - District No. 7|Adelita Grijalva	94318
+Pima County|U.S. Representative in Congress - District No. 7|Daniel Francis Butierez Sr.	35901
+Pima County|U.S. Representative in Congress - District No. 7|Unassigned Write-in	257
+Pima County|U.S. Representative in Congress - District No. 7|Unofficial Write-in	0
+Pinal County|Attorney General|Kris Mayes	74978
+Pinal County|Attorney General|Unassigned Write-in	0
+Pinal County|Attorney General|Unofficial Write-in	122
+Pinal County|Attorney General|Warren Petersen	82918
+Pinal County|Corporation Commissioner|Clara Pratte	66126
+Pinal County|Corporation Commissioner|Jonathon Hill	61810
+Pinal County|Corporation Commissioner|Kevin Thompson	78518
+Pinal County|Corporation Commissioner|Mike Cease	4565
+Pinal County|Corporation Commissioner|Ralph Heap	73861
+Pinal County|Corporation Commissioner|Unassigned Write-in	0
+Pinal County|Corporation Commissioner|Unofficial Write-in	176
+Pinal County|Governor and Lieutenant Governor|Alice Novoa 	0
+Pinal County|Governor and Lieutenant Governor|Andy Biggs (REP) / Sine Kerr (REP)	80133
+Pinal County|Governor and Lieutenant Governor|Gertritrude Gonzalez 	0
+Pinal County|Governor and Lieutenant Governor|Katie Hobbs (DEM) / John Giles (PND)	75541
+Pinal County|Governor and Lieutenant Governor|Risa Lombardo (GRN) / Lisa Castillo (GRN)	1645
+Pinal County|Governor and Lieutenant Governor|Teri Ann Hourihan (NOL) / Angela Harrolle Mohan (PND)	1577
+Pinal County|Governor and Lieutenant Governor|Unassigned Write-in	0
+Pinal County|Governor and Lieutenant Governor|Unofficial Write-in	123
+Pinal County|PROPOSITION 141|NO	64860
+Pinal County|PROPOSITION 141|YES	87079
+Pinal County|PROPOSITION 142|NO	83723
+Pinal County|PROPOSITION 142|YES	68521
+Pinal County|PROPOSITION 144|NO	70419
+Pinal County|PROPOSITION 144|YES	84506
+Pinal County|PROPOSITION 316|NO	45893
+Pinal County|PROPOSITION 316|YES	107426
+Pinal County|PROPOSITION 317|NO	52233
+Pinal County|PROPOSITION 317|YES	101711
+Pinal County|PROPOSITION 318|NO	49177
+Pinal County|PROPOSITION 318|YES	104534
+Pinal County|PROPOSITION 319|NO	53214
+Pinal County|PROPOSITION 319|YES	100150
+Pinal County|PROPOSITION 320|NO	68937
+Pinal County|PROPOSITION 320|YES	82783
+Pinal County|Secretary of State|Adrian Fontes	73479
+Pinal County|Secretary of State|Alexander Kolodin	81455
+Pinal County|Secretary of State|Duwayne Collier	2653
+Pinal County|Secretary of State|Unassigned Write-in	0
+Pinal County|Secretary of State|Unofficial Write-in	98
+Pinal County|Shall Judge Christopher O’Neil, Judge of the Court of Appeals Division II, be retained in office?|Be retained NO	34578
+Pinal County|Shall Judge Christopher O’Neil, Judge of the Court of Appeals Division II, be retained in office?|Be retained YES	96625
+Pinal County|Shall Judge Karl Eppich, Judge of the Court of Appeals Division II, be retained in office?|Be retained NO	37664
+Pinal County|Shall Judge Karl Eppich, Judge of the Court of Appeals Division II, be retained in office?|Be retained YES	93370
+Pinal County|Shall Judge Lacey Stover Gard, Judge of the Court of Appeals Division II, be retained in office?|Be retained NO	37308
+Pinal County|Shall Judge Lacey Stover Gard, Judge of the Court of Appeals Division II, be retained in office?|Be retained YES	93744
+Pinal County|Shall Justice John Lopez IV, Justice of the Supreme Court be retained in office?|Be retained NO	43014
+Pinal County|Shall Justice John Lopez IV, Justice of the Supreme Court be retained in office?|Be retained YES	90920
+Pinal County|State Mine Inspector|Brian Matlock	70081
+Pinal County|State Mine Inspector|Unassigned Write-in	0
+Pinal County|State Mine Inspector|Unofficial Write-in	157
+Pinal County|State Mine Inspector|Walter "Les" Presmyk	85153
+Pinal County|State Representative - District No.  6|Brendan Trachsel	0
+Pinal County|State Representative - District No.  6|Ian Teller	0
+Pinal County|State Representative - District No.  6|Mae Peshlakai	0
+Pinal County|State Representative - District No.  6|Royce "Rj" Mark Jenkins 	0
+Pinal County|State Representative - District No.  6|Unassigned Write-in	0
+Pinal County|State Representative - District No.  6|Unofficial Write-in	0
+Pinal County|State Representative - District No.  7|David Cook Sr.	19853
+Pinal County|State Representative - District No.  7|Richard Grayson	5104
+Pinal County|State Representative - District No.  7|Samuel "Sam" Martin	14926
+Pinal County|State Representative - District No.  7|Unassigned Write-in	0
+Pinal County|State Representative - District No.  7|Unofficial Write-in	52
+Pinal County|State Representative - District No.  7|Walter "Walt" Blackman	20026
+Pinal County|State Representative - District No. 10|Brian Calaway	1243
+Pinal County|State Representative - District No. 10|David Scott	115
+Pinal County|State Representative - District No. 10|Helen Hunter	1378
+Pinal County|State Representative - District No. 10|James Rogers	1831
+Pinal County|State Representative - District No. 10|Justin Olson	1792
+Pinal County|State Representative - District No. 10|Unassigned Write-in	0
+Pinal County|State Representative - District No. 10|Unofficial Write-in	5
+Pinal County|State Representative - District No. 15|Michael Way	20016
+Pinal County|State Representative - District No. 15|Neal Carter	24352
+Pinal County|State Representative - District No. 15|Unassigned Write-in	0
+Pinal County|State Representative - District No. 15|Unofficial Write-in	1442
+Pinal County|State Representative - District No. 16|Chris Lopez	28699
+Pinal County|State Representative - District No. 16|Julia Romero Gusse	32740
+Pinal County|State Representative - District No. 16|Teresa Martinez	30746
+Pinal County|State Representative - District No. 16|Unassigned Write-in	0
+Pinal County|State Representative - District No. 16|Unofficial Write-in	428
+Pinal County|State Representative - District No. 17|Hollace "Holly" Lyon	5012
+Pinal County|State Representative - District No. 17|John Winchester	5374
+Pinal County|State Representative - District No. 17|Kevin Volk	4738
+Pinal County|State Representative - District No. 17|Rachel "Jones" Keshel	5176
+Pinal County|State Representative - District No. 17|Unassigned Write-in	0
+Pinal County|State Representative - District No. 17|Unofficial Write-in	3
+Pinal County|State Representative - District No. 23|Emilia Cortez	67
+Pinal County|State Representative - District No. 23|Gary Garcia Snyder	5
+Pinal County|State Representative - District No. 23|Mariana Sandoval	67
+Pinal County|State Representative - District No. 23|Michele Peña	5
+Pinal County|State Representative - District No. 23|Unassigned Write-in	0
+Pinal County|State Representative - District No. 23|Unofficial Write-in	0
+Pinal County|State Senator - District No.  6|Jamescita Peshlakai	0
+Pinal County|State Senator - District No.  6|Lloyd Johnson	0
+Pinal County|State Senator - District No.  6|Unassigned Write-in	0
+Pinal County|State Senator - District No.  6|Unofficial Write-in	0
+Pinal County|State Senator - District No.  7|Michiel "Mike" Montiel	15228
+Pinal County|State Senator - District No.  7|Unassigned Write-in	0
+Pinal County|State Senator - District No.  7|Unofficial Write-in	31
+Pinal County|State Senator - District No.  7|Wendy Rogers	21814
+Pinal County|State Senator - District No. 10|Blair Moses	1395
+Pinal County|State Senator - District No. 10|David Christian Farnsworth	1972
+Pinal County|State Senator - District No. 10|Nick Fierro	150
+Pinal County|State Senator - District No. 10|Unassigned Write-in	0
+Pinal County|State Senator - District No. 10|Unofficial Write-in	2
+Pinal County|State Senator - District No. 15|Jake Hoffman	23595
+Pinal County|State Senator - District No. 15|Jayme Accalia	17083
+Pinal County|State Senator - District No. 15|Unassigned Write-in	0
+Pinal County|State Senator - District No. 15|Unofficial Write-in	36
+Pinal County|State Senator - District No. 16|Elaine Aldrete	31477
+Pinal County|State Senator - District No. 16|Thomas "T.J." Shope	32185
+Pinal County|State Senator - District No. 16|Unassigned Write-in	0
+Pinal County|State Senator - District No. 16|Unofficial Write-in	98
+Pinal County|State Senator - District No. 17|Christopher King	5639
+Pinal County|State Senator - District No. 17|Edgar Soto	5094
+Pinal County|State Senator - District No. 17|Unassigned Write-in	0
+Pinal County|State Senator - District No. 17|Unofficial Write-in	3
+Pinal County|State Senator - District No. 23|Brian Fernandez	81
+Pinal County|State Senator - District No. 23|Michelle Altherr	4
+Pinal County|State Senator - District No. 23|Unassigned Write-in	0
+Pinal County|State Senator - District No. 23|Unofficial Write-in	0
+Pinal County|State Treasurer|Elijah Norton	84911
+Pinal County|State Treasurer|Nick Mansour	71818
+Pinal County|State Treasurer|Unassigned Write-in	0
+Pinal County|State Treasurer|Unofficial Write-in	195
+Pinal County|Superintendent of Public Instruction|Gerard Davis	0
+Pinal County|Superintendent of Public Instruction|Kimberly Yee	85853
+Pinal County|Superintendent of Public Instruction|Stephen Neal Jr. 	0
+Pinal County|Superintendent of Public Instruction|Teresa Leyba Ruiz	71482
+Pinal County|Superintendent of Public Instruction|Unassigned Write-in	0
+Pinal County|Superintendent of Public Instruction|Unofficial Write-in	221
+Pinal County|U.S. Representative in Congress - District No. 2|Curtis Goodwin	1325
+Pinal County|U.S. Representative in Congress - District No. 2|Eli Crane	31906
+Pinal County|U.S. Representative in Congress - District No. 2|Jonathan Nez	30640
+Pinal County|U.S. Representative in Congress - District No. 2|Unassigned Write-in	50
+Pinal County|U.S. Representative in Congress - District No. 2|Unofficial Write-in	0
+Pinal County|U.S. Representative in Congress - District No. 5|Elizabeth Lee	25174
+Pinal County|U.S. Representative in Congress - District No. 5|Mark Lamb	34681
+Pinal County|U.S. Representative in Congress - District No. 5|Unassigned Write-in	0
+Pinal County|U.S. Representative in Congress - District No. 5|Unofficial Write-in	106
+Pinal County|U.S. Representative in Congress - District No. 6|Gary Swing	249
+Pinal County|U.S. Representative in Congress - District No. 6|Jereme Lance Peters	345
+Pinal County|U.S. Representative in Congress - District No. 6|JoAnna Mendoza	15616
+Pinal County|U.S. Representative in Congress - District No. 6|Juan Ciscomani	16474
+Pinal County|U.S. Representative in Congress - District No. 6|Michael Dorland 	0
+Pinal County|U.S. Representative in Congress - District No. 6|Unassigned Write-in	0
+Pinal County|U.S. Representative in Congress - District No. 6|Unofficial Write-in	36
+Pinal County|U.S. Representative in Congress - District No. 7|Adelita Grijalva	761
+Pinal County|U.S. Representative in Congress - District No. 7|Daniel Francis Butierez Sr.	1039
+Pinal County|U.S. Representative in Congress - District No. 7|Unassigned Write-in	0
+Pinal County|U.S. Representative in Congress - District No. 7|Unofficial Write-in	6
+Santa Cruz County|Attorney General|Kris Mayes	9872
+Santa Cruz County|Attorney General|Unassigned Write-in	0
+Santa Cruz County|Attorney General|Unofficial Write-in	17
+Santa Cruz County|Attorney General|Warren Petersen	3741
+Santa Cruz County|Corporation Commissioner|Clara Pratte	8690
+Santa Cruz County|Corporation Commissioner|Jonathon Hill	8020
+Santa Cruz County|Corporation Commissioner|Kevin Thompson	3509
+Santa Cruz County|Corporation Commissioner|Mike Cease	365
+Santa Cruz County|Corporation Commissioner|Ralph Heap	3042
+Santa Cruz County|Corporation Commissioner|Unassigned Write-in	0
+Santa Cruz County|Corporation Commissioner|Unofficial Write-in	6
+Santa Cruz County|Governor and Lieutenant Governor|Alice Novoa 	0
+Santa Cruz County|Governor and Lieutenant Governor|Andy Biggs (REP) / Sine Kerr (REP)	3593
+Santa Cruz County|Governor and Lieutenant Governor|Gertritrude Gonzalez 	0
+Santa Cruz County|Governor and Lieutenant Governor|Katie Hobbs (DEM) / John Giles (PND)	9783
+Santa Cruz County|Governor and Lieutenant Governor|Risa Lombardo (GRN) / Lisa Castillo (GRN)	220
+Santa Cruz County|Governor and Lieutenant Governor|Teri Ann Hourihan (NOL) / Angela Harrolle Mohan (PND)	99
+Santa Cruz County|Governor and Lieutenant Governor|Unassigned Write-in	0
+Santa Cruz County|Governor and Lieutenant Governor|Unofficial Write-in	9
+Santa Cruz County|PROPOSITION 141|NO	6695
+Santa Cruz County|PROPOSITION 141|YES	6369
+Santa Cruz County|PROPOSITION 142|NO	8601
+Santa Cruz County|PROPOSITION 142|YES	4483
+Santa Cruz County|PROPOSITION 144|NO	7981
+Santa Cruz County|PROPOSITION 144|YES	5167
+Santa Cruz County|PROPOSITION 316|NO	5287
+Santa Cruz County|PROPOSITION 316|YES	7939
+Santa Cruz County|PROPOSITION 317|NO	6172
+Santa Cruz County|PROPOSITION 317|YES	7095
+Santa Cruz County|PROPOSITION 318|NO	5698
+Santa Cruz County|PROPOSITION 318|YES	7556
+Santa Cruz County|PROPOSITION 319|NO	5719
+Santa Cruz County|PROPOSITION 319|YES	7307
+Santa Cruz County|PROPOSITION 320|NO	6978
+Santa Cruz County|PROPOSITION 320|YES	5929
+Santa Cruz County|Secretary of State|Adrian Fontes	9970
+Santa Cruz County|Secretary of State|Alexander Kolodin	3536
+Santa Cruz County|Secretary of State|Duwayne Collier	181
+Santa Cruz County|Secretary of State|Unassigned Write-in	0
+Santa Cruz County|Secretary of State|Unofficial Write-in	4
+Santa Cruz County|Shall Judge Christopher O’Neil, Judge of the Court of Appeals Division II, be retained in office?|Be retained NO	3540
+Santa Cruz County|Shall Judge Christopher O’Neil, Judge of the Court of Appeals Division II, be retained in office?|Be retained YES	8215
+Santa Cruz County|Shall Judge Karl Eppich, Judge of the Court of Appeals Division II, be retained in office?|Be retained NO	3887
+Santa Cruz County|Shall Judge Karl Eppich, Judge of the Court of Appeals Division II, be retained in office?|Be retained YES	8006
+Santa Cruz County|Shall Judge Lacey Stover Gard, Judge of the Court of Appeals Division II, be retained in office?|Be retained NO	3608
+Santa Cruz County|Shall Judge Lacey Stover Gard, Judge of the Court of Appeals Division II, be retained in office?|Be retained YES	8134
+Santa Cruz County|Shall Justice John Lopez IV, Justice of the Supreme Court be retained in office?|Be retained NO	3900
+Santa Cruz County|Shall Justice John Lopez IV, Justice of the Supreme Court be retained in office?|Be retained YES	8190
+Santa Cruz County|State Mine Inspector|Brian Matlock	9608
+Santa Cruz County|State Mine Inspector|Unassigned Write-in	0
+Santa Cruz County|State Mine Inspector|Unofficial Write-in	6
+Santa Cruz County|State Mine Inspector|Walter "Les" Presmyk	3825
+Santa Cruz County|State Representative - District No. 19|Aiden Nicholette Swallow	737
+Santa Cruz County|State Representative - District No. 19|David Gowan	765
+Santa Cruz County|State Representative - District No. 19|Jackie O'Donnell Anderson	742
+Santa Cruz County|State Representative - District No. 19|Lupe Diaz	688
+Santa Cruz County|State Representative - District No. 19|Unassigned Write-in	0
+Santa Cruz County|State Representative - District No. 19|Unofficial Write-in	0
+Santa Cruz County|State Representative - District No. 21|Christopher Kibbey	3052
+Santa Cruz County|State Representative - District No. 21|Consuelo Hernandez	7413
+Santa Cruz County|State Representative - District No. 21|Miranda Lopez	7373
+Santa Cruz County|State Representative - District No. 21|Unassigned Write-in	0
+Santa Cruz County|State Representative - District No. 21|Unofficial Write-in	46
+Santa Cruz County|State Senator - District No. 19|Bob Karp	805
+Santa Cruz County|State Senator - District No. 19|Gail Griffin	805
+Santa Cruz County|State Senator - District No. 19|Unassigned Write-in	0
+Santa Cruz County|State Senator - District No. 19|Unofficial Write-in	0
+Santa Cruz County|State Senator - District No. 21|Esteban Flores	3096
+Santa Cruz County|State Senator - District No. 21|Rosanna Gabaldón	8955
+Santa Cruz County|State Senator - District No. 21|Unassigned Write-in	0
+Santa Cruz County|State Senator - District No. 21|Unofficial Write-in	9
+Santa Cruz County|State Treasurer|Elijah Norton	3958
+Santa Cruz County|State Treasurer|Nick Mansour	9650
+Santa Cruz County|State Treasurer|Unassigned Write-in	0
+Santa Cruz County|State Treasurer|Unofficial Write-in	12
+Santa Cruz County|Superintendent of Public Instruction|Gerard Davis	2
+Santa Cruz County|Superintendent of Public Instruction|Kimberly Yee	3864
+Santa Cruz County|Superintendent of Public Instruction|Stephen Neal Jr. 	3
+Santa Cruz County|Superintendent of Public Instruction|Teresa Leyba Ruiz	9725
+Santa Cruz County|Superintendent of Public Instruction|Unassigned Write-in	0
+Santa Cruz County|Superintendent of Public Instruction|Unofficial Write-in	6
+Santa Cruz County|U.S. Representative in Congress - District No. 7|Adelita Grijalva	9869
+Santa Cruz County|U.S. Representative in Congress - District No. 7|Daniel Francis Butierez Sr.	3830
+Santa Cruz County|U.S. Representative in Congress - District No. 7|Unassigned Write-in	0
+Santa Cruz County|U.S. Representative in Congress - District No. 7|Unofficial Write-in	14
+Yavapai County|Attorney General|Kris Mayes	44982
+Yavapai County|Attorney General|Unassigned Write-in	0
+Yavapai County|Attorney General|Unofficial Write-in	87
+Yavapai County|Attorney General|Warren Petersen	73110
+Yavapai County|Corporation Commissioner|Clara Pratte	39851
+Yavapai County|Corporation Commissioner|Jonathon Hill	38501
+Yavapai County|Corporation Commissioner|Kevin Thompson	70511
+Yavapai County|Corporation Commissioner|Mike Cease	2961
+Yavapai County|Corporation Commissioner|Ralph Heap	66085
+Yavapai County|Corporation Commissioner|Unassigned Write-in	0
+Yavapai County|Corporation Commissioner|Unofficial Write-in	115
+Yavapai County|Governor and Lieutenant Governor|Alice Novoa 	0
+Yavapai County|Governor and Lieutenant Governor|Andy Biggs (REP) / Sine Kerr (REP)	72101
+Yavapai County|Governor and Lieutenant Governor|Gertritrude Gonzalez 	0
+Yavapai County|Governor and Lieutenant Governor|Katie Hobbs (DEM) / John Giles (PND)	45898
+Yavapai County|Governor and Lieutenant Governor|Risa Lombardo (GRN) / Lisa Castillo (GRN)	935
+Yavapai County|Governor and Lieutenant Governor|Teri Ann Hourihan (NOL) / Angela Harrolle Mohan (PND)	1281
+Yavapai County|Governor and Lieutenant Governor|Unassigned Write-in	0
+Yavapai County|Governor and Lieutenant Governor|Unofficial Write-in	68
+Yavapai County|PROPOSITION 141|NO	45093
+Yavapai County|PROPOSITION 141|YES	70715
+Yavapai County|PROPOSITION 142|NO	59461
+Yavapai County|PROPOSITION 142|YES	55953
+Yavapai County|PROPOSITION 144|NO	46625
+Yavapai County|PROPOSITION 144|YES	69647
+Yavapai County|PROPOSITION 316|NO	34036
+Yavapai County|PROPOSITION 316|YES	81503
+Yavapai County|PROPOSITION 317|NO	34925
+Yavapai County|PROPOSITION 317|YES	80731
+Yavapai County|PROPOSITION 318|NO	32197
+Yavapai County|PROPOSITION 318|YES	83883
+Yavapai County|PROPOSITION 319|NO	41452
+Yavapai County|PROPOSITION 319|YES	73831
+Yavapai County|PROPOSITION 320|NO	48385
+Yavapai County|PROPOSITION 320|YES	65306
+Yavapai County|Secretary of State|Adrian Fontes	43997
+Yavapai County|Secretary of State|Alexander Kolodin	72673
+Yavapai County|Secretary of State|Duwayne Collier	1724
+Yavapai County|Secretary of State|Unassigned Write-in	0
+Yavapai County|Secretary of State|Unofficial Write-in	62
+Yavapai County|Shall Justice John Lopez IV, Justice of the Supreme Court be retained in office?|Be retained NO	19060
+Yavapai County|Shall Justice John Lopez IV, Justice of the Supreme Court be retained in office?|Be retained YES	72547
+Yavapai County|State Mine Inspector|Brian Matlock	40836
+Yavapai County|State Mine Inspector|Unassigned Write-in	0
+Yavapai County|State Mine Inspector|Unofficial Write-in	99
+Yavapai County|State Mine Inspector|Walter "Les" Presmyk	75161
+Yavapai County|State Representative - District No.  1|Charles "Charlie" Eakins 	108
+Yavapai County|State Representative - District No.  1|Quang Huu Nguyen	65486
+Yavapai County|State Representative - District No.  1|Sandy Zalecki	41859
+Yavapai County|State Representative - District No.  1|Selina Bliss	68675
+Yavapai County|State Representative - District No.  1|Unassigned Write-in	0
+Yavapai County|State Representative - District No.  1|Unofficial Write-in	354
+Yavapai County|State Representative - District No. 30|Brian McMahan	371
+Yavapai County|State Representative - District No. 30|David Rose	945
+Yavapai County|State Representative - District No. 30|Mike Gannuscio	1044
+Yavapai County|State Representative - District No. 30|Unassigned Write-in	0
+Yavapai County|State Representative - District No. 30|Unofficial Write-in	0
+Yavapai County|State Senator - District No.  1|Christine Ellen Dargon	44163
+Yavapai County|State Senator - District No.  1|Mark Finchem	73120
+Yavapai County|State Senator - District No.  1|Unassigned Write-in	0
+Yavapai County|State Senator - District No.  1|Unofficial Write-in	130
+Yavapai County|State Senator - District No. 30|Leo Biasiucci	1184
+Yavapai County|State Senator - District No. 30|Unassigned Write-in	0
+Yavapai County|State Senator - District No. 30|Unofficial Write-in	13
+Yavapai County|State Treasurer|Elijah Norton	74911
+Yavapai County|State Treasurer|Nick Mansour	42046
+Yavapai County|State Treasurer|Unassigned Write-in	0
+Yavapai County|State Treasurer|Unofficial Write-in	105
+Yavapai County|Superintendent of Public Instruction|Gerard Davis	5
+Yavapai County|Superintendent of Public Instruction|Kimberly Yee	75346
+Yavapai County|Superintendent of Public Instruction|Stephen Neal Jr. 	13
+Yavapai County|Superintendent of Public Instruction|Teresa Leyba Ruiz	41955
+Yavapai County|Superintendent of Public Instruction|Unassigned Write-in	0
+Yavapai County|Superintendent of Public Instruction|Unofficial Write-in	100
+Yavapai County|U.S. Representative in Congress - District No. 2|Curtis Goodwin	2020
+Yavapai County|U.S. Representative in Congress - District No. 2|Eli Crane	74106
+Yavapai County|U.S. Representative in Congress - District No. 2|Jonathan Nez	43885
+Yavapai County|U.S. Representative in Congress - District No. 2|Unassigned Write-in	0
+Yavapai County|U.S. Representative in Congress - District No. 2|Unofficial Write-in	60
+Yuma County|Attorney General|Kris Mayes	18924
+Yuma County|Attorney General|Unassigned Write-in	30
+Yuma County|Attorney General|Unofficial Write-in	0
+Yuma County|Attorney General|Warren Petersen	17842
+Yuma County|Corporation Commissioner|Clara Pratte	17149
+Yuma County|Corporation Commissioner|Jonathon Hill	15653
+Yuma County|Corporation Commissioner|Kevin Thompson	16692
+Yuma County|Corporation Commissioner|Mike Cease	1182
+Yuma County|Corporation Commissioner|Ralph Heap	15382
+Yuma County|Corporation Commissioner|Unassigned Write-in	43
+Yuma County|Corporation Commissioner|Unofficial Write-in	0
+Yuma County|Governor and Lieutenant Governor|Alice Novoa 	0
+Yuma County|Governor and Lieutenant Governor|Andy Biggs (REP) / Sine Kerr (REP)	16853
+Yuma County|Governor and Lieutenant Governor|Gertritrude Gonzalez 	0
+Yuma County|Governor and Lieutenant Governor|Katie Hobbs (DEM) / John Giles (PND)	19310
+Yuma County|Governor and Lieutenant Governor|Risa Lombardo (GRN) / Lisa Castillo (GRN)	635
+Yuma County|Governor and Lieutenant Governor|Teri Ann Hourihan (NOL) / Angela Harrolle Mohan (PND)	337
+Yuma County|Governor and Lieutenant Governor|Unassigned Write-in	2
+Yuma County|Governor and Lieutenant Governor|Unofficial Write-in	22
+Yuma County|PROPOSITION 141|NO	16361
+Yuma County|PROPOSITION 141|YES	19281
+Yuma County|PROPOSITION 142|NO	20783
+Yuma County|PROPOSITION 142|YES	14789
+Yuma County|PROPOSITION 144|NO	17033
+Yuma County|PROPOSITION 144|YES	18675
+Yuma County|PROPOSITION 316|NO	11842
+Yuma County|PROPOSITION 316|YES	23237
+Yuma County|PROPOSITION 317|NO	12377
+Yuma County|PROPOSITION 317|YES	23337
+Yuma County|PROPOSITION 318|NO	11598
+Yuma County|PROPOSITION 318|YES	24235
+Yuma County|PROPOSITION 319|NO	14873
+Yuma County|PROPOSITION 319|YES	20844
+Yuma County|PROPOSITION 320|NO	16715
+Yuma County|PROPOSITION 320|YES	18492
+Yuma County|Secretary of State|Adrian Fontes	18724
+Yuma County|Secretary of State|Alexander Kolodin	17535
+Yuma County|Secretary of State|Duwayne Collier	653
+Yuma County|Secretary of State|Unassigned Write-in	15
+Yuma County|Secretary of State|Unofficial Write-in	0
+Yuma County|Shall Justice John Lopez IV, Justice of the Supreme Court be retained in office?|Be retained NO	8061
+Yuma County|Shall Justice John Lopez IV, Justice of the Supreme Court be retained in office?|Be retained YES	23418
+Yuma County|State Mine Inspector|Brian Matlock	18297
+Yuma County|State Mine Inspector|Unassigned Write-in	43
+Yuma County|State Mine Inspector|Unofficial Write-in	0
+Yuma County|State Mine Inspector|Walter "Les" Presmyk	18055
+Yuma County|State Representative - District No. 23|Emilia Cortez	9623
+Yuma County|State Representative - District No. 23|Gary Garcia Snyder	4260
+Yuma County|State Representative - District No. 23|Mariana Sandoval	9451
+Yuma County|State Representative - District No. 23|Michele Peña	4666
+Yuma County|State Representative - District No. 23|Unassigned Write-in	23
+Yuma County|State Representative - District No. 23|Unofficial Write-in	0
+Yuma County|State Representative - District No. 25|Michael Carbone	11342
+Yuma County|State Representative - District No. 25|Nickolas "Nick" Kupper	10957
+Yuma County|State Representative - District No. 25|Tiffany Byrne	7946
+Yuma County|State Representative - District No. 25|Unassigned Write-in	80
+Yuma County|State Representative - District No. 25|Unofficial Write-in	0
+Yuma County|State Senator - District No. 23|Brian Fernandez	10970
+Yuma County|State Senator - District No. 23|Michelle Altherr	5090
+Yuma County|State Senator - District No. 23|Unassigned Write-in	22
+Yuma County|State Senator - District No. 23|Unofficial Write-in	0
+Yuma County|State Senator - District No. 25|Laura Huber	7680
+Yuma County|State Senator - District No. 25|Timothy "Tim" Dunn	13266
+Yuma County|State Senator - District No. 25|Unassigned Write-in	15
+Yuma County|State Senator - District No. 25|Unofficial Write-in	0
+Yuma County|State Treasurer|Elijah Norton	18201
+Yuma County|State Treasurer|Nick Mansour	18433
+Yuma County|State Treasurer|Unassigned Write-in	22
+Yuma County|State Treasurer|Unofficial Write-in	0
+Yuma County|Superintendent of Public Instruction|Gerard Davis	2
+Yuma County|Superintendent of Public Instruction|Kimberly Yee	18131
+Yuma County|Superintendent of Public Instruction|Stephen Neal Jr. 	7
+Yuma County|Superintendent of Public Instruction|Teresa Leyba Ruiz	18631
+Yuma County|Superintendent of Public Instruction|Unassigned Write-in	0
+Yuma County|Superintendent of Public Instruction|Unofficial Write-in	24
+Yuma County|U.S. Representative in Congress - District No. 7|Adelita Grijalva	11284
+Yuma County|U.S. Representative in Congress - District No. 7|Daniel Francis Butierez Sr.	5222
+Yuma County|U.S. Representative in Congress - District No. 7|Unassigned Write-in	21
+Yuma County|U.S. Representative in Congress - District No. 7|Unofficial Write-in	0
+Yuma County|U.S. Representative in Congress - District No. 9|Danielle "Dani" Sterbinsky	7658
+Yuma County|U.S. Representative in Congress - District No. 9|G. Seville Hatch 	0
+Yuma County|U.S. Representative in Congress - District No. 9|Paul Gosar	12725
+Yuma County|U.S. Representative in Congress - District No. 9|Unassigned Write-in	0
+Yuma County|U.S. Representative in Congress - District No. 9|Unofficial Write-in	21
+Yuma County|U.S. Representative in Congress - District No. 9|William Perry	3
