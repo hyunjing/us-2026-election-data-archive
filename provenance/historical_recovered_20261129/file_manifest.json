@@ -1,0 +1,418 @@
+[
+  {
+    "file": "raw/ca_individual_responses/20261107T163330Z_ca_attorney-general.json",
+    "bytes": 478,
+    "sha256": "ed48a87ab37f9b2b8da83a4988b3f661bb04239027f131019c67d9f51f16efd4",
+    "original_url": "https://api.sos.ca.gov/returns/attorney-general",
+    "kind": "official API individual JSON response preserved; not a combined jsonl",
+    "original_capture_utc": "20261107T163330Z"
+  },
+  {
+    "file": "raw/ca_individual_responses/20261107T163330Z_ca_controller.json",
+    "bytes": 474,
+    "sha256": "45c91b35967c559332de004331f81cb662ef6c9fd58b206e32ba8cb27e076a6b",
+    "original_url": "https://api.sos.ca.gov/returns/controller",
+    "kind": "official API individual JSON response preserved; not a combined jsonl",
+    "original_capture_utc": "20261107T163330Z"
+  },
+  {
+    "file": "raw/ca_individual_responses/20261107T163330Z_ca_governor.json",
+    "bytes": 472,
+    "sha256": "b6f03cf38e06d79d0afcf04adcafac1d89a0741b97bac2fe85d6aeb638dc625f",
+    "original_url": "https://api.sos.ca.gov/returns/governor",
+    "kind": "official API individual JSON response preserved; not a combined jsonl",
+    "original_capture_utc": "20261107T163330Z"
+  },
+  {
+    "file": "raw/ca_individual_responses/20261107T163330Z_ca_insurance-commissioner.json",
+    "bytes": 477,
+    "sha256": "4232dbe1b50f78f9ad7161e1d2ff809490d483631c1f5f70c5209b42d0d88936",
+    "original_url": "https://api.sos.ca.gov/returns/insurance-commissioner",
+    "kind": "official API individual JSON response preserved; not a combined jsonl",
+    "original_capture_utc": "20261107T163330Z"
+  },
+  {
+    "file": "raw/ca_individual_responses/20261107T163330Z_ca_lieutenant-governor.json",
+    "bytes": 478,
+    "sha256": "9aab86c3aab4d807ed67a50fc31888c8ab6f1cc18ae6ac8f9d919e5d76d86d3a",
+    "original_url": "https://api.sos.ca.gov/returns/lieutenant-governor",
+    "kind": "official API individual JSON response preserved; not a combined jsonl",
+    "original_capture_utc": "20261107T163330Z"
+  },
+  {
+    "file": "raw/ca_individual_responses/20261107T163330Z_ca_secretary-of-state.json",
+    "bytes": 493,
+    "sha256": "2394ea4205b73b4376c04751fb18880ff5fbbb161004a2cb867476ed124c6fb4",
+    "original_url": "https://api.sos.ca.gov/returns/secretary-of-state",
+    "kind": "official API individual JSON response preserved; not a combined jsonl",
+    "original_capture_utc": "20261107T163330Z"
+  },
+  {
+    "file": "raw/ca_individual_responses/20261107T163330Z_ca_superintendent-of-public-instruction.json",
+    "bytes": 499,
+    "sha256": "2e466e79514de1a1a8d5a13f3cfde31034585d0e8dcc051dfeb865d188e485b9",
+    "original_url": "https://api.sos.ca.gov/returns/superintendent-of-public-instruction",
+    "kind": "official API individual JSON response preserved; not a combined jsonl",
+    "original_capture_utc": "20261107T163330Z"
+  },
+  {
+    "file": "raw/ca_individual_responses/20261107T163330Z_ca_treasurer.json",
+    "bytes": 477,
+    "sha256": "32eb551e98d65f2bfb2c44023cf6543b771fadfc83780131d0e55149fe3c7981",
+    "original_url": "https://api.sos.ca.gov/returns/treasurer",
+    "kind": "official API individual JSON response preserved; not a combined jsonl",
+    "original_capture_utc": "20261107T163330Z"
+  },
+  {
+    "file": "raw/user_provided/mi_county_turnout_historical.txt",
+    "bytes": 2147,
+    "sha256": "69ea39cdf0f86f62fe7dbf5a2a476ac53cbe7432d9480a02c722849d7c7274d7",
+    "original_url": "https://mvic.sos.state.mi.us/VoteHistory/GetVoterTurnoutFile?electionId=707",
+    "kind": "user-provided historical file; official-source format, not current independent download",
+    "original_capture_utc": "not independently recovered"
+  },
+  {
+    "file": "raw/supporting_official/nc_current.json",
+    "bytes": 192552,
+    "sha256": "d7f2bee44b0f2882dee1fd24ee072846cd2133903b8a591b9a2c507b108625f1",
+    "original_url": "https://er.ncsbe.gov/enr/20261103/data/results_0.txt",
+    "kind": "historical official-source document preserved in supporting archive; source attribution from archived source list",
+    "original_capture_utc": "not independently recovered"
+  },
+  {
+    "file": "raw/supporting_official/SC_midnight.xlsx",
+    "bytes": 276710,
+    "sha256": "afb6aae5a649dd9720d25842ac46c15f345e96eb26705add30b02591c47e0a8f",
+    "original_url": "https://scvotes.gov/wp-content/uploads/2026/11/2026-11-03-12AM-General-Election-Results.xlsx",
+    "kind": "historical official-source document preserved in supporting archive; source attribution from archived source list",
+    "original_capture_utc": "not independently recovered"
+  },
+  {
+    "file": "raw/supporting_official/FortBend_preliminary.pdf",
+    "bytes": 69988,
+    "sha256": "4d5ecea1811ed44bb229fbd1bce2e936293033d9b2b97197343c83b6f5367180",
+    "original_url": "https://www.fortbendcountytx.gov/sites/default/files/document-central/document-central/elections-documents/statistics/2026/PER.pdf",
+    "kind": "historical official-source document preserved in supporting archive; source attribution from archived source list",
+    "original_capture_utc": "not independently recovered"
+  },
+  {
+    "file": "raw/supporting_official/Pima_hand_audit.pdf",
+    "bytes": 369507,
+    "sha256": "7e76a19b196ff4474193ea1ae4c2890b785df3837d894ec62cc18c257f212119",
+    "original_url": "https://content.civicplus.com/api/assets/az-pimacounty/ee11b222-29f2-4da2-a6b4-38f3d783214d",
+    "kind": "historical official-source document preserved in supporting archive; source attribution from archived source list",
+    "original_capture_utc": "not independently recovered"
+  },
+  {
+    "file": "raw/supporting_official/GA_audit_25_09.pdf",
+    "bytes": 1970842,
+    "sha256": "78608f9b13dc5ff8cd133be2cd55be7571e344e45fd163b997171506cdd64b0a",
+    "original_url": "https://open.ga.gov/openga/report/downloadFile?rid=34351",
+    "kind": "historical official-source document preserved in supporting archive; source attribution from archived source list",
+    "original_capture_utc": "not independently recovered"
+  },
+  {
+    "file": "derived/data/official_decreases_60.csv",
+    "bytes": 23845,
+    "sha256": "d93319fd940a1dd5091cef8ba851473fc7261e0ffa8ab36df96351d6fd3fa75b",
+    "original_url": "",
+    "kind": "historical derived data, not raw official source; keep separate from current cumulative counts",
+    "original_capture_utc": "not independently recovered"
+  },
+  {
+    "file": "derived/data/all_observed_changes.csv",
+    "bytes": 3179275,
+    "sha256": "ea921fbced51b588f08a44071ef46f1cd144aaead154bab0e0b1e8c83ed816e0",
+    "original_url": "",
+    "kind": "historical derived data, not raw official source; keep separate from current cumulative counts",
+    "original_capture_utc": "not independently recovered"
+  },
+  {
+    "file": "derived/data/ga_current_sums.json",
+    "bytes": 312,
+    "sha256": "b33ad383dd9b33986a9ef66621646f89fb73925da07d8b7a5a2dc92eb28e2e94",
+    "original_url": "",
+    "kind": "historical derived data, not raw official source; keep separate from current cumulative counts",
+    "original_capture_utc": "not independently recovered"
+  },
+  {
+    "file": "derived/series/az_official_20261107T011429Z.txt",
+    "bytes": 110419,
+    "sha256": "fe76c3506aed9e0a0705220bdcfb0d17646b85f8b28384a098febf761b21b70c",
+    "original_url": "",
+    "kind": "historical derived data, not raw official source; keep separate from current cumulative counts",
+    "original_capture_utc": "not independently recovered"
+  },
+  {
+    "file": "derived/series/az_official_20261107T022046Z.txt",
+    "bytes": 110435,
+    "sha256": "63a8124ef4616d7afdeb7086e204af883a9dbc81d3cac5d6665cf14d0cb904f9",
+    "original_url": "",
+    "kind": "historical derived data, not raw official source; keep separate from current cumulative counts",
+    "original_capture_utc": "not independently recovered"
+  },
+  {
+    "file": "derived/series/az_official_20261107T032035Z.txt",
+    "bytes": 110435,
+    "sha256": "e25a0017dcf968102758d8534235f0d3d860542fe898884cf51c24157da8c99f",
+    "original_url": "",
+    "kind": "historical derived data, not raw official source; keep separate from current cumulative counts",
+    "original_capture_utc": "not independently recovered"
+  },
+  {
+    "file": "derived/series/az_official_20261109T174219Z.txt",
+    "bytes": 110403,
+    "sha256": "5a2f519f2eb8672e1bf901f1db11f9a15e18f4bdc6ee7fc6ebb2651e3914cb50",
+    "original_url": "",
+    "kind": "historical derived data, not raw official source; keep separate from current cumulative counts",
+    "original_capture_utc": "not independently recovered"
+  },
+  {
+    "file": "derived/series/az_official_20261109T184240Z.txt",
+    "bytes": 110404,
+    "sha256": "7a9ac66c0e4326a9ac74bdb8c05e3346e08e1623f6126e5e7bdd40e2561dfc9f",
+    "original_url": "",
+    "kind": "historical derived data, not raw official source; keep separate from current cumulative counts",
+    "original_capture_utc": "not independently recovered"
+  },
+  {
+    "file": "derived/series/ga_official_20261109T184240Z.txt",
+    "bytes": 470388,
+    "sha256": "99218a9c78d9b4640b135f1b5bdee902d9971d7b1668cfbf845df6fd631c18d3",
+    "original_url": "",
+    "kind": "historical derived data, not raw official source; keep separate from current cumulative counts",
+    "original_capture_utc": "not independently recovered"
+  },
+  {
+    "file": "derived/series/ga_official_20261109T194302Z.txt",
+    "bytes": 470394,
+    "sha256": "f2daa3c38845bc0cfa537a5682d33a554e6cd6f22167d122833e1104fbfc4028",
+    "original_url": "",
+    "kind": "historical derived data, not raw official source; keep separate from current cumulative counts",
+    "original_capture_utc": "not independently recovered"
+  },
+  {
+    "file": "derived/series/az_official_20261109T214343Z.txt",
+    "bytes": 110407,
+    "sha256": "7d56f101ca5a4f6b970f501484783b05b26715e91ab29c9e22db688b3430f012",
+    "original_url": "",
+    "kind": "historical derived data, not raw official source; keep separate from current cumulative counts",
+    "original_capture_utc": "not independently recovered"
+  },
+  {
+    "file": "derived/series/ga_official_20261109T214343Z.txt",
+    "bytes": 470396,
+    "sha256": "46e526ca4c4ffbe81a0dd386f0e846207a5873fff6a2f7a72c77f17950356cbd",
+    "original_url": "",
+    "kind": "historical derived data, not raw official source; keep separate from current cumulative counts",
+    "original_capture_utc": "not independently recovered"
+  },
+  {
+    "file": "derived/series/az_official_20261109T224403Z.txt",
+    "bytes": 110406,
+    "sha256": "b925740c5c46262a9bbea565a22dcafca032185533c9665b936b8f142dc9218e",
+    "original_url": "",
+    "kind": "historical derived data, not raw official source; keep separate from current cumulative counts",
+    "original_capture_utc": "not independently recovered"
+  },
+  {
+    "file": "derived/series/ga_official_20261109T224403Z.txt",
+    "bytes": 470402,
+    "sha256": "467fbeef47d68613c14635d1f0e40e13761d9461c1f1c7530c57d602978dd6a0",
+    "original_url": "",
+    "kind": "historical derived data, not raw official source; keep separate from current cumulative counts",
+    "original_capture_utc": "not independently recovered"
+  },
+  {
+    "file": "derived/series/az_official_20261109T234427Z.txt",
+    "bytes": 110406,
+    "sha256": "c5af4715d24a16898dabdf197d824e11324888b7ed199109beb4dc776b13234f",
+    "original_url": "",
+    "kind": "historical derived data, not raw official source; keep separate from current cumulative counts",
+    "original_capture_utc": "not independently recovered"
+  },
+  {
+    "file": "derived/series/az_official_20261110T004447Z.txt",
+    "bytes": 110403,
+    "sha256": "3d9240d6283395ccc1c4d46f852038ca17af728961f214572ac18ad8655ea42f",
+    "original_url": "",
+    "kind": "historical derived data, not raw official source; keep separate from current cumulative counts",
+    "original_capture_utc": "not independently recovered"
+  },
+  {
+    "file": "derived/series/az_official_20261110T034557Z.txt",
+    "bytes": 110403,
+    "sha256": "f6a127e103dbd0df5d60308b8263a45a518eec822ff8af7f40ac0d180ab28450",
+    "original_url": "",
+    "kind": "historical derived data, not raw official source; keep separate from current cumulative counts",
+    "original_capture_utc": "not independently recovered"
+  },
+  {
+    "file": "derived/series/az_official_20261110T044733Z.txt",
+    "bytes": 110401,
+    "sha256": "80c611a60f05b3b94ef1998197a70285d031e1e1c811552c25f7495beab37625",
+    "original_url": "",
+    "kind": "historical derived data, not raw official source; keep separate from current cumulative counts",
+    "original_capture_utc": "not independently recovered"
+  },
+  {
+    "file": "derived/series/az_official_20261111T005319Z.txt",
+    "bytes": 110403,
+    "sha256": "5024781e17dab2f627cedde0062c788ef8f6a4281021cb25c10c113c1b93844a",
+    "original_url": "",
+    "kind": "historical derived data, not raw official source; keep separate from current cumulative counts",
+    "original_capture_utc": "not independently recovered"
+  },
+  {
+    "file": "derived/series/az_official_20261111T015341Z.txt",
+    "bytes": 110403,
+    "sha256": "d998e804b59224c14a1fe24ed97e8d1ee6633b8f137b016bb11a0c1e15dc0baf",
+    "original_url": "",
+    "kind": "historical derived data, not raw official source; keep separate from current cumulative counts",
+    "original_capture_utc": "not independently recovered"
+  },
+  {
+    "file": "derived/series/az_official_20261111T025402Z.txt",
+    "bytes": 110405,
+    "sha256": "731dcf5452f4895359c284b072e5d0e98173dc4191937c0118b665091193bbb6",
+    "original_url": "",
+    "kind": "historical derived data, not raw official source; keep separate from current cumulative counts",
+    "original_capture_utc": "not independently recovered"
+  },
+  {
+    "file": "derived/series/az_official_20261111T061129Z.txt",
+    "bytes": 110405,
+    "sha256": "62d370bba915a9b7fe311afca2f93c19fcaba30769313b75f39afc7ea28ef628",
+    "original_url": "",
+    "kind": "historical derived data, not raw official source; keep separate from current cumulative counts",
+    "original_capture_utc": "not independently recovered"
+  },
+  {
+    "file": "derived/series/ca_official_20261111T061129Z.txt",
+    "bytes": 802,
+    "sha256": "646fded2813bc93a2e49ccb3ac58a608a25dd72030b213ac62536b8c86964bc4",
+    "original_url": "",
+    "kind": "historical derived data, not raw official source; keep separate from current cumulative counts",
+    "original_capture_utc": "not independently recovered"
+  },
+  {
+    "file": "derived/series/ga_official_20261111T061129Z.txt",
+    "bytes": 470248,
+    "sha256": "8fb2ffb0417825176f2845e105dd8dee31fd079fe8930baf2a0444ab98bcfc7f",
+    "original_url": "",
+    "kind": "historical derived data, not raw official source; keep separate from current cumulative counts",
+    "original_capture_utc": "not independently recovered"
+  },
+  {
+    "file": "derived/series/pa_dashboard_20261111T061129Z.txt",
+    "bytes": 14482,
+    "sha256": "c878e86f52f635345c1f5d3d76c7b5b11ee8dcc7deea798c7f0136844a82c0e3",
+    "original_url": "",
+    "kind": "historical derived data, not raw official source; keep separate from current cumulative counts",
+    "original_capture_utc": "not independently recovered"
+  },
+  {
+    "file": "derived/series/pb_az_20261111T061129Z.txt",
+    "bytes": 156407,
+    "sha256": "a3da5a594c6c0e8d80664bddb74c36c0cc37c27a758292b68b1d881c97e37f15",
+    "original_url": "",
+    "kind": "historical derived data, not raw official source; keep separate from current cumulative counts",
+    "original_capture_utc": "not independently recovered"
+  },
+  {
+    "file": "derived/series/pb_ga_20261111T061129Z.txt",
+    "bytes": 479576,
+    "sha256": "5424cb1de61759aa553e09cd145a6bc7485b6e241b6acca7d7ed13855f63cd6e",
+    "original_url": "",
+    "kind": "historical derived data, not raw official source; keep separate from current cumulative counts",
+    "original_capture_utc": "not independently recovered"
+  },
+  {
+    "file": "derived/series/pb_mi_20261111T061129Z.txt",
+    "bytes": 29848,
+    "sha256": "8da3041244fbe3d8f2578a5acbca583578c28d113c1aa08966c9deb95727c133",
+    "original_url": "",
+    "kind": "historical derived data, not raw official source; keep separate from current cumulative counts",
+    "original_capture_utc": "not independently recovered"
+  },
+  {
+    "file": "derived/series/pb_nv_20261111T061129Z.txt",
+    "bytes": 121,
+    "sha256": "f810b410e9a5ed38cd06c47dad5c65b0f4df6ad122f7f5a9a740a3457ec9f0b0",
+    "original_url": "",
+    "kind": "historical derived data, not raw official source; keep separate from current cumulative counts",
+    "original_capture_utc": "not independently recovered"
+  },
+  {
+    "file": "derived/series/pb_pa_20261111T061129Z.txt",
+    "bytes": 28141,
+    "sha256": "bf26e6e06f85d57b483a1e9aa0e9ddc4270a4d2403da35f2d920ac1b71572309",
+    "original_url": "",
+    "kind": "historical derived data, not raw official source; keep separate from current cumulative counts",
+    "original_capture_utc": "not independently recovered"
+  },
+  {
+    "file": "derived/henry_20261113/ga_official_20261113T131541Z.txt",
+    "bytes": 470159,
+    "sha256": "f667eacf7ee952b4f036c88f207894cbee7009b15b97be231924e308de0403db",
+    "original_url": "https://app.enhancedvoting.com/cdn/results/Georgia/export-11032026GeneralAndSpecialElection.json",
+    "kind": "historical derived extraction or comparison, not full original JSON",
+    "original_capture_utc": "not independently recovered"
+  },
+  {
+    "file": "derived/henry_20261113/ga_official_20261113T141552Z.txt",
+    "bytes": 470159,
+    "sha256": "18d5731e68229b7c9d5924c7509ac47651775486f55ddbc3067584082fb77518",
+    "original_url": "https://app.enhancedvoting.com/cdn/results/Georgia/export-11032026GeneralAndSpecialElection.json",
+    "kind": "historical derived extraction or comparison, not full original JSON",
+    "original_capture_utc": "not independently recovered"
+  },
+  {
+    "file": "derived/henry_20261113/henry_extract_20261113T131541Z.json",
+    "bytes": 733027,
+    "sha256": "3e8158687805c8f536013f6de846448427637b036259fbaa352e0c4c2b8e386f",
+    "original_url": "https://app.enhancedvoting.com/cdn/results/Georgia/export-11032026GeneralAndSpecialElection.json",
+    "kind": "historical derived extraction or comparison, not full original JSON",
+    "original_capture_utc": "not independently recovered"
+  },
+  {
+    "file": "derived/henry_20261113/henry_extract_20261113T141552Z.json",
+    "bytes": 737293,
+    "sha256": "f074e14ce2b0afa28959d9a1d6975669ad7df7ce452cc07b09616b5d99bde3f4",
+    "original_url": "https://app.enhancedvoting.com/cdn/results/Georgia/export-11032026GeneralAndSpecialElection.json",
+    "kind": "historical derived extraction or comparison, not full original JSON",
+    "original_capture_utc": "not independently recovered"
+  },
+  {
+    "file": "derived/henry_20261113/all_field_changes.json",
+    "bytes": 556027,
+    "sha256": "1f0adeddc768743b8138178b7199e3da31ed08d38234be4c5e1eec9389d5be36",
+    "original_url": "https://app.enhancedvoting.com/cdn/results/Georgia/export-11032026GeneralAndSpecialElection.json",
+    "kind": "historical derived extraction or comparison, not full original JSON",
+    "original_capture_utc": "not independently recovered"
+  },
+  {
+    "file": "derived/henry_20261113/decrease_details.json",
+    "bytes": 7781,
+    "sha256": "b6b013b28209fa6133d34ffd68b2d78138427c0ba7a16a6c24997db1db141e7e",
+    "original_url": "https://app.enhancedvoting.com/cdn/results/Georgia/export-11032026GeneralAndSpecialElection.json",
+    "kind": "historical derived extraction or comparison, not full original JSON",
+    "original_capture_utc": "not independently recovered"
+  },
+  {
+    "file": "derived/henry_20261113/all_changes.csv",
+    "bytes": 5098,
+    "sha256": "3dca370da2688d01fe2f82b5540067c15cf1bf2229fa166915125ccbbccbeebf",
+    "original_url": "https://app.enhancedvoting.com/cdn/results/Georgia/export-11032026GeneralAndSpecialElection.json",
+    "kind": "historical derived extraction or comparison, not full original JSON",
+    "original_capture_utc": "not independently recovered"
+  },
+  {
+    "file": "derived/henry_20261113/decreases_verified.csv",
+    "bytes": 1572,
+    "sha256": "12b0f130155b3d4f0affa68ef1346d4eaa2ad209d437a08e3f854e4046765c07",
+    "original_url": "https://app.enhancedvoting.com/cdn/results/Georgia/export-11032026GeneralAndSpecialElection.json",
+    "kind": "historical derived extraction or comparison, not full original JSON",
+    "original_capture_utc": "not independently recovered"
+  }
+]
