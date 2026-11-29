@@ -1,0 +1,22 @@
+[
+  {
+    "file": "tarrant_preliminary_unofficial_totals_historical.pdf",
+    "bytes": 306976,
+    "sha256": "5babb33c5a00e97571f24a977a0e4f6695313cc5b4055fed4d53b7a7e7f042fb",
+    "document_status": "historical unofficial preliminary totals",
+    "original_url": "https://www.tarrantcountytx.gov/content/dam/main/elections/2026/1126/audit/SOS_Preliminary_Reconciliation_Report.pdf",
+    "original_capture_time": "not independently recovered",
+    "recovered_utc": "2026-11-29T02:20:29.439463+00:00",
+    "recovered_utc_note": "time this copy was recovered from a preserved attachment, not the original collection time"
+  },
+  {
+    "file": "tarrant_official_totals_placeholder_historical.pdf",
+    "bytes": 77465,
+    "sha256": "969257fa5f817cc790841e498b24132317441ca332f9ae220b37c13f807f4143",
+    "document_status": "historical not-yet-posted placeholder, not an election result",
+    "original_url": "https://www.tarrantcountytx.gov/content/dam/main/elections/2026/1126/audit/SOS_Reconciliation_Report.pdf",
+    "original_capture_time": "not independently recovered",
+    "recovered_utc": "2026-11-29T02:20:29.439677+00:00",
+    "recovered_utc_note": "time this copy was recovered from a preserved attachment, not the original collection time"
+  }
+]
