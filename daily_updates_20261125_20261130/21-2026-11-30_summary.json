@@ -1,0 +1,18 @@
+{
+  "start": "20261128T220228Z",
+  "end": "20261129T220229Z",
+  "points": 25,
+  "raw_observations": 225,
+  "extracts": 225,
+  "sources": 9,
+  "numeric_series": 8,
+  "pairs": 192,
+  "changes": 0,
+  "increases": 0,
+  "decreases": 0,
+  "increase_sum": 0,
+  "key_additions": 0,
+  "key_removals": 0,
+  "duplicate_keys": 0,
+  "segments": []
+}

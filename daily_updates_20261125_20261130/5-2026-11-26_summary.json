@@ -1,0 +1,24 @@
+{
+  "start": "20261124T220422Z",
+  "end": "20261125T220240Z",
+  "points": 25,
+  "sources": 9,
+  "numeric_series": 8,
+  "pairs": 192,
+  "changes": 64,
+  "increases": 64,
+  "decreases": 0,
+  "increase_sum": 63656,
+  "key_additions": 0,
+  "key_removals": 0,
+  "duplicate_keys": 0,
+  "bytime": {
+    "20261124T232130Z": 16,
+    "20261125T002324Z": 16,
+    "20261125T012222Z": 16,
+    "20261125T183232Z": 16
+  },
+  "by_source": {
+    "ca_official": 64
+  }
+}

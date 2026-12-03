@@ -1,0 +1,28 @@
+{
+  "start": "20261127T220208Z",
+  "end": "20261128T220228Z",
+  "points": 25,
+  "raw_observations": 225,
+  "extracts": 225,
+  "sources": 9,
+  "numeric_series": 8,
+  "pairs": 192,
+  "changes": 7,
+  "increases": 7,
+  "decreases": 0,
+  "increase_sum": 8,
+  "key_additions": 0,
+  "key_removals": 0,
+  "duplicate_keys": 0,
+  "segments": [
+    {
+      "source": "ca_official",
+      "previous": "20261127T220208Z",
+      "current": "20261127T230228Z",
+      "count": 7,
+      "sum": 8,
+      "minimum": 1,
+      "maximum": 2
+    }
+  ]
+}

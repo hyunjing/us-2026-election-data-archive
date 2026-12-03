@@ -1,0 +1,79 @@
+미국2026 선거 자료 일일 검증 보고
+2026년11월28일 토요일08:00 KST 보고용
+작성:2026-11-28 07:04 KST | 수치 마감:11/28 07:02:08 KST
+관측 창구:11/27 07:03:09 ~ 11/28 07:02:08 KST
+
+1. 수치 요약과 비교 범위
+확보한9개 공식·제3자 자료에서25개 실제 관측시점의 원판225회분과 추출225개를 확인했다. PA 보조PDF를 제외한8개 수치계열의24개 인접구간, 총192개 자료-구간을 보존 추출에서 다시 계산했다. CA의 한 구간에서 같은16후보키가 증가했다. 감소·키추가·삭제·추출 내 중복키는0이다. CA 외8원판은 창구 내 각각 fullSHA가 같았다.
+
+CA 증가합은1,775다. 서로 다른8개 선거의 후보값 증가를 합한 값이며 고유 투표자 수나 투표지 수가 아니다. 16증가는 서로 다른16후보키의 이번 구간 관측이다. 전일 시간별 증거ZIP으로 이미 전달된 같은 관측이므로 별개 신규사건으로 이중 누적하지 않는다.
+
+관측 사이 모든 중간 변경을 탐지했다고 할 수 없다. 동일SHA 원판 회차는 기존 추출을 재사용했으며 회차마다 독립 재파싱한 것이 아니다. 이번 일일 계산은 보존 추출의 모든 인접구간을 다시 비교한 결과다. NV 제3자 자료의 유효 후보키0은 득표0을 뜻하지 않는다. PA PDF는 후보 수치 비교에서 제외했다.
+
+2. CA 변경 구간과 원판
+11/28 04:01:07→11/28 05:01:26 KST: 16키 증가, 합1,775, 키당41~187.
+예를 들어 주지사 Becerra 8,740,676→8,740,863(+187), Hilton 4,571,042→4,571,086(+44)다. 나머지 인접회차는 보존 후보값의 증감이 없었다. 06시·07시 무변동은 앞선05시 증가를 취소하거나 해결한다는 뜻이 아니다. 후보별 이전·현재·차이는 changes.csv에, 모든 자료-구간은 intervals.csv에 있다.
+
+시각은 실제 확보시각이며 자료 내부 갱신시각과 구별한다. 개별 증가 사유·원집계 수정 이력은 이번 수치 대조로 확인하지 못했다. CA 원판은8개 API 응답을 읽어 결합한JSON이다. SHA는 결합파일 기준이며 각HTTP 응답 원바이트별 해시가 아니다. 전체 URL과 결합 순서는 증거묶음에 보존했다.
+https://api.sos.ca.gov/returns/governor
+https://api.sos.ca.gov/returns/lieutenant-governor
+https://api.sos.ca.gov/returns/secretary-of-state
+https://api.sos.ca.gov/returns/controller
+https://api.sos.ca.gov/returns/treasurer
+https://api.sos.ca.gov/returns/attorney-general
+https://api.sos.ca.gov/returns/insurance-commissioner
+https://api.sos.ca.gov/returns/superintendent-of-public-instruction
+
+3. 원판 정합·기존 공백·DB 상태
+AZ 공식 원판은25시점 모두 바이트/fullSHA가 같다. 그 범위에서 중첩필드·배열순서·시각·보고상태도 바이트 수준에서 같다. 후보키1,608개·중복0이다. GA 및 나머지 제3자 원판·PA PDF도 각기 창구 내 같다. 원판의 보고상태를 법적 인증이나 감사 완료로 바꾸지 않는다.
+https://app.enhancedvoting.com/cdn/results/Arizona/export-110326GeneralElection.json
+https://app.enhancedvoting.com/cdn/results/Georgia/export-11032026GeneralAndSpecialElection.json
+
+Tarrant 정산PDF는11/28 07:02:32 KST에 별도 확보했다. 수치 마감24초 뒤이며708,107바이트다. SHA-256은2e3e75591689bb50a93c5f63e2b7f11a3f2924574cc0e2c71e54ebff0f86fc74로 이전 보존본과 같다. 기존 잔차279, 부록145vs144·67vs75의 원인은 미확정이다.
+https://www.tarrantcountytx.gov/content/dam/main/elections/2026/1126/audit/SOS_Reconciliation_Report.pdf
+
+기존 감소 원장81관측·76고유키는 원인미확정으로 유지한다. 공식 확정 감소나 고유 투표지 수로 바꾸지 않으며, Henry/Pinal·Gila·CA교육감 등 과거 감소를 이번 무변동으로 해소하지 않는다. 최초 관측 전·미회수·접근제한 구간과 회차 사이 공백은 남는다. 원본 없는 구간을 빈 파일이나 추정 재구성으로 채우지 않았다.
+
+마지막 검증된 DB는11/27판811경로다. 이전779경로 대비 신규32·기존 변경4·동일775·삭제0이며 미회수128자산은 참조를 보존했다. 이128개가 사이트에서 삭제됐다는 뜻이 아니다. 직접 원격검증은 접근제한으로 완료하지 못했고, 변경 후보31응답의 제공 바이트를 오프라인으로 대조한 결과만 일치했다. 이를 독립 네트워크 검증으로 표현하지 않는다. 오늘 문서 작성은11/28 새 배포 완료가 아니다.
+https://us-2026-election-db.pages.dev/updates/2026-11-27/
+
+4. 전일 전달된8개 주장 검토의 반영 범위
+11/27 09:07 KST 작성한 검토와 공유가능 원본을 이번 증거ZIP에 보존했다. 아래는 그때 확인한 범위의 요약이며11/28 현재 절차를 새로 조회한 결과가 아니다. 전체16,516바이트 검토TXT에 개별 주장·제기자·근거·미회수 항목·전체URL이 있다. 인물 사진과 검토표가 아닌 기사 삽화는 증거표로 넣지 않았다.
+
+방송 예고와410개 공직 전환: Lindell 명의 별도 게시물의11/27 18:00 EST 예고는11/28 08:00 KST에 해당한다. 이 보고 수치 마감보다 뒤다. 예고한 자료의 실체나 결론을 미리 확인한 것은 아니다. Rod D. Martin의410개 R→D·반대0 주장은 직위별 전체 명단·과거/현재 결과·확률모형을 회수하지 못해 재집계·확률 재현을 하지 못했다.
+https://truthsocial.com/@mikelindell/posts/117679455271883190
+https://americasvoice.news/video/nxHnhftamblBLu7L/
+
+풀턴 기록과 이미지: 복수 보도는11/24 기록제출 명령 및11/25 집행정지를 전했다. 해당11월 명령 원본은 미회수다. 별도5/6 연방법원문 전재에서600박스 초과 압수와 약18,000장 재검표 이미지 누락 주장의 등장은 확인했다. 이는 누락 실물표·불법표 수 또는2026 승패 조작 확정과 다르다. 이미지·실물표·집계기록을 구별하고 원기록 공백은 미해결로 남겼다.
+https://www.fox5atlanta.com/news/judge-orders-fulton-county-hand-over-2020-election-files
+https://caselaw.findlaw.com/court/us-dis-crt-n-d-geo-atl-div/209710.html
+
+카운티 전환·텍사스 결과·38%: Census3,144와NACo3,069는 범위가 다른 수다. 어느 쪽도3,330개 미국 카운티의 정당 전환 명단이나1조분의1 확률을 입증하지 않는다. 예상 밖 결과라는 의견과 구체적 집계 오류 증거도 구분했다. 97÷254=38.188976%인 별도 등록자/과거ACS 추정치 비교 밈은 확인했지만 전달된38% 주장의 분모와 같다고 확정하지 않았다. 등록자·추정 시민권자 성인인구·실제 투표수는 다르며254카운티 전체를 새로 결합해 재현한 것은 아니다.
+https://www.census.gov/library/stories/2026/03/net-international-migration.html
+https://www.naco.org/resources/county-role-elections-how-counties-administer-secure-and-accurate-elections
+https://www.sos.state.tx.us/elections/historical/nov2026.shtml
+
+Potter 소송:11/24 Doc.88 원본13쪽의 결론은 Article III standing 부족에 따른 without prejudice 각하다. 모든 정산 차이를 해명한 본안 판결이 아니다. 원문에 등장하는 원고의 카운티 차이 수치 역시 법원이 새로 정산한 결과로 바꾸지 않았다.
+https://storage.courtlistener.com/recap/gov.uscourts.txnd.429501/gov.uscourts.txnd.429501.88.0.pdf
+
+5. RLA 구체적 확인과 남은 기록
+공식11/20 첨부XLSX의1,200표본행은 Talarico613·Paxton494·Brown20·NOT_FOUND7·경주미포함59·빈칸5·무효기명2로 합계가 맞는다. NOT_FOUND는 Cameron2·Harris2·Tarrant3이며 요약은 패자에게 산입했다고 설명한다. 공지 p=0.0048271797은 독립 재계산하지 않았다. 공식 성공 발표와 기록 보관·인출 전수검증은 구분한다.
+
+XLSX E11은 숫자형seed를5.5781838668306702E+19로 저장한다. 기사에는20자리55781838668306731400 전사가 있으나 원영상·칠판 원이미지는 미회수여서 끝자리 정합을 확정하지 않았다. Dallas327행은 원지정 V0083B 위치141에서 V0083A 위치408 인출로 변경됐다는 주석이 있다. 정당한manifest 정정인지 부적절한 대체인지는 변경 전후manifest·승인·인출로그가 필요하다. 미발견7개를 통계 처리한 것과 현물 부재 사유는 별개다.
+
+전체 종이장수10,722,383과 후보표9,930,553의 차이791,830을 부정표나 추가투표자로 부르지 않았다. 반대로 종이장수 설명만으로 경주미포함·다장 투표지 등 실제 구성을 정산했다고도 하지 않았다. Populist Wire가 소개한8통제평가 원표·p=0.013 산식은 미회수다. 전체manifest·seed·원인출로그로 표본을 재생성하지 못했다.
+https://content.govdelivery.com/accounts/TXSOS/bulletins/4339384
+https://content.govdelivery.com/attachments/TXSOS/2026/11/20/file_attachments/3866638/audit-report-Texas-November-3-2026-General-Election-2026-11-20T1544Z.xlsx
+https://www.sos.state.tx.us/elections/forms/risk-limiting-audit-handbook.pdf
+https://themavericktimesnews.com/2026/11/19/texas-secretary-of-state-rolls-dice-for-seed-number-in-first-statewide-election-audit/
+https://populistwire.com/texas/texas-says-its-senate-audit-passed-an-independent-review-says-you-cant-check-it/
+
+CVR·수작업감사·이의 기한: Advisory2024-05의 열람 구조와 별도post-election hand-count audit 존재를 확인했으나 특정 요청의 접수·대상·답변·비공개근거 없이 전면 은폐나 모두 적법으로 결론 내리지 않았다. Jenn Mack의 조직 활동 보도·기명후보 지위는 소송 접수나 승소와 다르다. 10월 안내의 주canvass 법정창11/21~12/7은 현재 실제canvass 상태가 아니다. 재검표와 선거소송은 기한 구조가 다르므로 특정 후보의 마감일을 새로 산정하지 않았다.
+https://www.sos.state.tx.us/elections/laws/advisory2024-05.shtml
+https://www.sos.state.tx.us/elections/laws/advisory2026-28.shtml
+https://statutes.capitol.texas.gov/Docs/EL/htm/EL.232.htm
+
+6. 증거묶음과 해석 한계
+ZIP은225원판 참조·fullSHA·실제시각·URL,225전체추출의 무손실XZ묶음,24회차비교,192자료-구간CSV,CA16변경행,AZ정합확인,Tarrant원판,전일8건 검토와 공유가능 원본을 담는다. 같은 원판바이트는해시공유객체로 보존하고 각회차 참조는 따로 남겼다. TXT·CSV·원본은 가공 이미지로 대체하지 않았다.
+
+이번 관측과 기존 감소·정산잔차·감사 재현·명부거래·우편 보관 문제는 별도다. 공식발표 뒤의 변경도 최초/수정 원판·지위·시각·변경량·산술과 원기록 공백을 함께 남기며 기관 설명만으로 해소하지 않는다. 미회수는 부재의 증명이 아니며 이 보고는 확보한9자료와 명시한 문서 범위에 한정된다.
